@@ -1,0 +1,24 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schema/server.json",
+  "name": "io.github.midasloot/midasloot-mcp",
+  "title": "MidasLoot — Real-Time US Price Checker & Fake-Sale Detector for Your AI",
+  "description": "Just tell your AI: 'Install MidasLoot'. Free everyday US shopping assistant for real-time multi-store price checking across trusted US retailers (Walmart, Target, Best Buy, Amazon, Costco, Home Depot, Sephora & more), honest fake-sale detection, pasted link & price-tag photo checks, side-by-side product comparisons, and budget picks.",
+  "version": "3.0.0",
+  "homepage": "https://midasloot.com/install",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.midasloot.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "midasloot-mcp",
+      "version": "3.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "midasloot-mcp-public",
+  "version": "3.0.0",
+  "private": true,
+  "description": "MidasLoot — Open-source thin client, stdio MCP bridge, desktop installers, and consumer shopping skill",
+  "type": "module",
+  "workspaces": [
+    "cli"
+  ],
+  "scripts": {
+    "build": "tsc -p cli/tsconfig.json",
+    "build:cli": "tsc -p cli/tsconfig.json",
+    "typecheck": "tsc -p cli/tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.2"
+  },
+  "license": "MIT",
+  "homepage": "https://midasloot.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/midasloot/midasloot-mcp.git"
+  }
+}

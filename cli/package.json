@@ -1,0 +1,36 @@
+{
+  "name": "midasloot-mcp",
+  "version": "3.0.0",
+  "description": "Free Everyday US Price Checker, 30-Day Fake-Sale Detector & Side-by-Side Shopping Assistant MCP Server + CLI for AI Agents",
+  "type": "module",
+  "bin": {
+    "midasloot": "./dist/bin.js",
+    "midasloot-mcp": "./dist/mcp-stdio.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "price-comparison",
+    "fake-sale-detector",
+    "deals",
+    "shopping-assistant",
+    "claude",
+    "chatgpt",
+    "cursor",
+    "antigravity"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "homepage": "https://midasloot.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/midasloot/midasloot-mcp.git"
+  }
+}
