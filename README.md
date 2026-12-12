@@ -1,5 +1,7 @@
 # MidasLoot — Give Your AI a Built-In Price & Fake-Sale Checker
 
+[![MidasLoot MCP Server on Glama](https://glama.ai/mcp/servers/com.midasloot/midasloot/badges/card.svg)](https://glama.ai/mcp/connectors/com.midasloot/midasloot)
+
 > **Works on EVERY AI (Free & Plus) — No Custom MCP or Paid Plan Required!**
 > Whether you use **ChatGPT (Free or Plus), Dot, Gemini, Perplexity, Codex, Claude, OpenClaw, Cursor, Windsurf, VS Code, or Antigravity**, MidasLoot works out of the box via Remote MCP, standalone dual-engine `SKILL.md`, or instant Memory/Web mode — **100% free for shoppers**.
 
