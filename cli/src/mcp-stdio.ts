@@ -2,8 +2,8 @@
 import { createInterface } from "node:readline";
 import { randomUUID } from "node:crypto";
 
-const CLIENT_VERSION = "3.0.1";
-const SKILL_VERSION = "3.0.1";
+const CLIENT_VERSION = "3.0.2";
+const SKILL_VERSION = "3.0.2";
 const MCP_URL = process.env.MIDASLOOT_MCP_URL || "https://mcp.midasloot.com/mcp";
 const CLIENT_ID = `stdio-${randomUUID().slice(0, 12)}`;
 

@@ -4,8 +4,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { join, resolve } from "node:path";
 
-export const CLI_VERSION = "3.0.1";
-export const SKILL_TEMPLATE_VERSION = "3.0.1";
+export const CLI_VERSION = "3.0.2";
+export const SKILL_TEMPLATE_VERSION = "3.0.2";
 
 const BASE_URL = (process.env.MIDASLOOT_API_URL || "https://midasloot.com").replace(/\/+$/, "");
 const CLIENT_ID = process.env.MIDASLOOT_CLIENT_ID || `cli-${randomUUID().slice(0, 12)}`;

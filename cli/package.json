@@ -1,6 +1,6 @@
 {
   "name": "midasloot-mcp",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "Free Everyday US Price Checker & Side-by-Side Shopping Assistant MCP Server + CLI for Codex, Claude, Cursor & Any AI",
   "type": "module",
   "bin": {

@@ -1,4 +1,4 @@
-# midasloot-mcp (v3.0.1)
+# midasloot-mcp (v3.0.2)
 
 Free everyday US price checker, mindful *"Do You Really Need It?"* pre-purchase advisor, and side-by-side shopping assistant MCP Server + CLI for Codex, Claude, Cursor, Windsurf & any AI Assistant.
 

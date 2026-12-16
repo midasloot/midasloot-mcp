@@ -367,14 +367,14 @@ mod tests {
                 let req_lower = req.to_ascii_lowercase();
 
                 // Verify governance headers on every request
-                assert!(req_lower.contains("x-midasloot-version: 3.0.0"));
-                assert!(req_lower.contains("x-skill-version: 3.0.0"));
+                assert!(req_lower.contains(&format!("x-midasloot-version: {}", config::CLI_VERSION)));
+                assert!(req_lower.contains(&format!("x-skill-version: {}", config::SKILL_TEMPLATE_VERSION)));
 
                 let resp = match idx {
                     0 => {
                         // CLI search -> HTTP 426
                         assert!(req_lower.contains("x-midasloot-client: cli-test-client"));
-                        assert!(req_lower.contains("user-agent: midasloot-cli/3.0.0"));
+                        assert!(req_lower.contains(&format!("user-agent: midasloot-cli/{}", config::CLI_VERSION)));
                         let body = r#"{"_upgrade_notice":"CLI too old — upgrade now"}"#;
                         format!(
                             "HTTP/1.1 426 Upgrade Required\r\nContent-Type: application/json\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{}",
@@ -385,7 +385,7 @@ mod tests {
                     1 => {
                         // MCP stdio initialize -> 200 OK
                         assert!(req_lower.contains("x-midasloot-client: stdio-test-client"));
-                        assert!(req_lower.contains("user-agent: midasloot-mcp-stdio/3.0.0"));
+                        assert!(req_lower.contains(&format!("user-agent: midasloot-mcp-stdio/{}", config::CLI_VERSION)));
                         let body = r#"{"jsonrpc":"2.0","id":1,"result":{"protocolVersion":"2025-03-26"}}"#;
                         format!(
                             "HTTP/1.1 200 OK\r\nContent-Type: application/json\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{}",

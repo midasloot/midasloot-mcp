@@ -5,7 +5,7 @@ use std::path::PathBuf;
 use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
 pub const CLI_VERSION: &str = env!("CARGO_PKG_VERSION");
-pub const SKILL_TEMPLATE_VERSION: &str = "3.0.0";
+pub const SKILL_TEMPLATE_VERSION: &str = env!("CARGO_PKG_VERSION");
 pub const DEFAULT_API_URL: &str = "https://midasloot.com";
 pub const DEFAULT_MCP_URL: &str = "https://mcp.midasloot.com/mcp";
 
