@@ -1,7 +1,7 @@
 {
   "name": "midasloot-mcp",
-  "version": "3.0.0",
-  "description": "Free Everyday US Price Checker, 30-Day Fake-Sale Detector & Side-by-Side Shopping Assistant MCP Server + CLI for AI Agents",
+  "version": "3.0.1",
+  "description": "Free Everyday US Price Checker & Side-by-Side Shopping Assistant MCP Server + CLI for Codex, Claude, Cursor & Any AI",
   "type": "module",
   "bin": {
     "midasloot": "./dist/bin.js",
@@ -20,9 +20,16 @@
     "deals",
     "shopping-assistant",
     "claude",
+    "claude-code",
+    "codex",
     "chatgpt",
     "cursor",
-    "antigravity"
+    "windsurf",
+    "openclaw",
+    "antigravity",
+    "查价插件",
+    "美国比价",
+    "AI比价"
   ],
   "engines": {
     "node": ">=18.0.0"

@@ -4,8 +4,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { join, resolve } from "node:path";
 
-export const CLI_VERSION = "3.0.0";
-export const SKILL_TEMPLATE_VERSION = "3.0.0";
+export const CLI_VERSION = "3.0.1";
+export const SKILL_TEMPLATE_VERSION = "3.0.1";
 
 const BASE_URL = (process.env.MIDASLOOT_API_URL || "https://midasloot.com").replace(/\/+$/, "");
 const CLIENT_ID = process.env.MIDASLOOT_CLIENT_ID || `cli-${randomUUID().slice(0, 12)}`;
@@ -204,7 +204,7 @@ export function runSafeUpdateSkill(targetDirArg?: string): { updatedFiles: strin
 }
 
 function printHelp(): void {
-  console.log(`MidasLoot CLI v${CLI_VERSION} — Real-Time Multi-Store Price Comparison, Fake-Sale Guard & Verified Coupons
+  console.log(`MidasLoot CLI v${CLI_VERSION} — Real-Time Multi-Store US Price Comparison & Shopping Assistant
 
 Usage:
   npx -y midasloot-mcp@latest search "<query>" [--max-price 500] [--region US]

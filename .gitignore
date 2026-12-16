@@ -1,6 +1,7 @@
 node_modules/
 dist/
 cli/dist/
+cli-rs/target/
 *.tgz
 *.log
 .DS_Store
