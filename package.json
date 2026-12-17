@@ -1,6 +1,6 @@
 {
   "name": "midasloot-mcp-public",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "private": true,
   "description": "MidasLoot — Open-source thin client, stdio MCP bridge, desktop installers, and consumer shopping skill",
   "type": "module",

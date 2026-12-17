@@ -1,10 +1,18 @@
-# midasloot-mcp (v3.0.3)
+# midasloot-mcp (v3.0.4)
 
 Free **AI-Native Personal Money-Saving Butler & First-Hand US Price Engine** (MCP Server + CLI) for Codex, Claude, Cursor, Windsurf & any AI Assistant. Uses the **4-Tier Minimum-Cost Ladder** (*$0 Walk Away/Fix → Minimal-Cost Fix/Right-Sized Basic → Certified Refurbished/Open-Box → Verified Lowest US Price*) for vague needs, and delivers **zero-lecture** instant US retail price checks for exact model queries.
 
 - **One-Page Setup Guide**: https://midasloot.com/install
 - **AI Auto-Setup Protocol**: https://midasloot.com/ai
 - **Cloud Remote MCP Server (Zero Local Install)**: `https://mcp.midasloot.com/mcp`
+
+## What Is MidasLoot? (Consumer Covenant)
+
+**MidasLoot is your independent AI money-saving butler—built strictly on the consumer's side:**
+- **Free for users, forever.** No paywalls, no user subscriptions.
+- **Lowest-cost need fulfillment first.** Our #1 job is helping your AI solve your real need at the lowest possible cost—even if the best answer is fixing what you own or not buying at all.
+- **Zero merchant ads. Never paid to rank or steer.** We never take advertising fees from brands or retailers and never sell sponsored placements or biased recommendations.
+- **Reinvesting for collective buyer power.** When you do choose to buy, we earn transparent standard referral fees—and we commit to reinvesting the vast majority of our revenue (targeting up to 90% through our growth phase) back into keeping MidasLoot free, expanding independent price intelligence, and growing our user base so our collective scale forces merchants to offer our users better real deals.
 
 ## 1-Line CLI Setup (Codex & Claude Code)
 

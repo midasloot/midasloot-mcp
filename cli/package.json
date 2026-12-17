@@ -1,6 +1,6 @@
 {
   "name": "midasloot-mcp",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "description": "Free AI-Native Personal Money-Saving Butler & First-Hand US Price Engine MCP Server + CLI for Codex, Claude, Cursor & Any AI",
   "type": "module",
   "bin": {

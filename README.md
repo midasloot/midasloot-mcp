@@ -33,6 +33,16 @@ MidasLoot turns your personal AI assistant into a calm, sharp **Personal Money-S
 
 ---
 
+## What Is MidasLoot? (Consumer Covenant)
+
+**MidasLoot is your independent AI money-saving butler—built strictly on the consumer's side:**
+- **Free for users, forever.** No paywalls, no user subscriptions.
+- **Lowest-cost need fulfillment first.** Our #1 job is helping your AI solve your real need at the lowest possible cost—even if the best answer is fixing what you own or not buying at all.
+- **Zero merchant ads. Never paid to rank or steer.** We never take advertising fees from brands or retailers and never sell sponsored placements or biased recommendations.
+- **Reinvesting for collective buyer power.** When you do choose to buy, we earn transparent standard referral fees—and we commit to reinvesting the vast majority of our revenue (targeting up to 90% through our growth phase) back into keeping MidasLoot free, expanding independent price intelligence, and growing our user base so our collective scale forces merchants to offer our users better real deals.
+
+---
+
 ## How to Connect (Works on EVERY AI — Desktop & Mobile)
 
 ### 1. Ask Your AI Directly (Fastest — Works on Free & Plus Plans)
@@ -82,7 +92,7 @@ MidasLoot's `/ai` protocol automatically selects the cleanest path for your plat
 3. **Trusted US Retailers First & 5-Tier Condition Hygiene**: Surfaces mainstream US stores (Walmart, Target, Best Buy, Costco, Home Depot, Lowe's, B&H, Sephora, Nordstrom, Macy's, Chewy, REI, SharkNinja, Amazon US) while cleanly separating **Manufacturer Certified Refurbished**, **Open-Box**, **Seller Refurbished**, and **Used** — never faking cross-condition MSRP discounts.
 4. **Honest 30-Day Fake-Discount Standard**: We never cry wolf without data. Fake-discount red flags only fire after at least 30 days of verified non-Amazon price history; otherwise we show honest live cross-store price spreads.
 5. **Interactive Rich Deal Cards (MCP Apps) + Clean No-MCP Markdown**: Supported MCP clients render a clean visual price card with a direct **"Go to Lowest Price"** button; No-MCP assistants (ChatGPT Free/Plus, Dot, Gemini) get the exact same clean 4–6 line answer via `/q`.
-6. **Always Free, Never Pay-to-Rank**: Organic rankings are never sold. Privacy-first with 1-click account & wishlist deletion at `https://midasloot.com/account`.
+6. **Zero Merchant Ads, Never Paid to Rank or Steer**: We never take advertising fees from brands or retailers and never sell sponsored placements or biased recommendations. Privacy-first with 1-click account & wishlist deletion at `https://midasloot.com/account`.
 
 ---
 

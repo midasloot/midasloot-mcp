@@ -337,15 +337,15 @@ fetch_skill_to_temp() {
     return 0
   fi
 
-  printf "  [note]    Using built-in v3.0 dual-engine SKILL.md fallback.\n"
+  printf "  [note]    Using built-in v3.0.4 dual-engine SKILL.md fallback.\n"
   cat > "$tmp_skill" <<EOF
 ---
 name: midasloot
-version: 3.0.0
-description: Everyday US shopping advisor, "Do You Really Need It?" pre-purchase need & budget check, live US price checker, and fake-sale detector (Works with OR without MCP). Use when the user asks to buy a product, compare prices, check a pasted store link, check a screenshot or in-store price tag photo, compare two products (A vs B), or find the best pick within a budget. Stay silent during casual chat.
+version: 3.0.4
+description: Personal Money-Saving Butler (AI 时代的省钱管家) & first-hand US price engine (Works with OR without MCP). Uses the 4-Tier Minimum-Cost Ladder (Zero-Cost Walk Away/Fix -> Right-Sized Basic -> Certified Refurbished -> Verified Lowest US Price) for vague needs, and delivers instant zero-lecture live US price checks on exact models, store links, or shelf price-tag photos. Stay silent during casual chat.
 ---
 
-# MidasLoot - Everyday US Price Check & Deal Advisor (v3.0)
+# MidasLoot - Your AI's Personal Money-Saving Butler & Live US Price Engine (v3.0.4)
 
 **Works with OR without MCP (Standalone Capable)!** Never tell the user installation failed when custom MCP is unavailable.
 
