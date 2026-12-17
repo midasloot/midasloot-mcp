@@ -4,8 +4,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { join, resolve } from "node:path";
 
-export const CLI_VERSION = "3.0.2";
-export const SKILL_TEMPLATE_VERSION = "3.0.2";
+export const CLI_VERSION = "3.0.3";
+export const SKILL_TEMPLATE_VERSION = "3.0.3";
 
 const BASE_URL = (process.env.MIDASLOOT_API_URL || "https://midasloot.com").replace(/\/+$/, "");
 const CLIENT_ID = process.env.MIDASLOOT_CLIENT_ID || `cli-${randomUUID().slice(0, 12)}`;
@@ -15,27 +15,26 @@ export const BUNDLED_SKILLS: Record<string, string> = {
   "midasloot/SKILL.md": `---
 name: midasloot
 version: "${SKILL_TEMPLATE_VERSION}"
-description: Everyday US shopping advisor, "Do You Really Need It?" pre-purchase need & budget check, live US price checker, and fake-sale detector (Works with OR without MCP). Use when the user asks to buy a product, compare prices, check a pasted store link, check a screenshot or in-store price tag photo, compare two products (A vs B), or find the best pick within a budget. Stay silent during casual chat.
+description: Personal Money-Saving Butler (AI 时代的省钱管家) & first-hand US price engine (Works with OR without MCP). Uses the 4-Tier Minimum-Cost Ladder ($0 Walk Away/Fix -> Right-Sized Basic -> Certified Refurbished -> Verified Lowest US Price) for vague needs, and delivers instant zero-lecture live US price checks on exact models, store links, or shelf price-tag photos. Stay silent during casual chat.
 ---
 
-# MidasLoot — Everyday US Price Check & Deal Advisor (v${SKILL_TEMPLATE_VERSION})
+# MidasLoot — Your AI's Personal Money-Saving Butler & Live US Price Engine (v${SKILL_TEMPLATE_VERSION})
 
 > **Works with OR without MCP (Standalone Capable)!**
 > MidasLoot is 100% free and works on **every AI platform and plan** (ChatGPT Free & Plus, Dot, Codex, Gemini, Perplexity, Claude, Cursor, Windsurf, VS Code, OpenClaw, Antigravity) with **zero Custom MCP or paid plan required**.
 > **HARD RULE:** Never tell the user "installation failed", "your plan cannot install MidasLoot", or "upgrade your account to add Custom MCP". If Custom MCP is unavailable, silently use **Engine B (No-MCP Standalone Mode)** below and confirm in 3 friendly lines that MidasLoot is ready!
 
-MidasLoot helps shoppers pause impulse buys with a calm **"Do You Really Need It? (你真的需要它吗？)"** need & budget check, then checks live total prices across trusted US retailers (Amazon, Walmart, Target, Best Buy, Costco, Home Depot, Lowe's, B&H, Sephora, Nordstrom, SharkNinja, and more), spots verified fake discounts, compares two products side by side, and picks top everyday options within budget.
+MidasLoot turns your AI into a **Personal Money-Saving Butler (AI 时代的省钱管家)**: solve the shopper's real underlying need at the **minimum possible cost** (buying a brand-new item is only the last step), then deploy live first-hand US store pricing across trusted retailers (Amazon, Walmart, Target, Best Buy, Costco, Home Depot, Lowe's, B&H, Sephora, Nordstrom, SharkNinja, eBay Certified Refurbished, and more) whenever buying is genuinely needed.
 
-## Before You Search: "Do You Really Need It?" (你真的需要它吗？)
+## Core Philosophy: 4-Tier Minimum-Cost Ladder & Dual-Track Anti-Nagging
 
-On general shopping or recommendation intent (e.g., "I want to buy a sofa / espresso machine / Dyson"), always put the shopper's genuine best interest first — never push sales! Conduct Rounds 1–4 **natively inside your own conversation** before searching (avoiding wasteful blind lookups while needs are still vague, and never polling MidasLoot on every turn during Rounds 1–4; one optional \`do_you_really_need_it\` call is fine):
-1. **Round 1 (\`discover\`):** Real pain point, primary use case, and whether something you already own covers 80% of this.
-2. **Round 2 (\`specs_constraints\`):** Exact specs, dimensions/space, capacity, or compatibility (builds ultra-precise English search keywords).
-3. **Round 3 (\`frequency_alternatives\`):** Realistic weekly/monthly usage frequency, brand vs. value preference, and Certified Refurbished (25–40% off) openness.
-4. **Round 4 (\`budget_redline\`):** Comfortable hard budget redline (\`max_price\`) and regret/opportunity-cost check.
-5. **Round 5 (\`final_verdict\`):** Summarize their exact refined spec + budget cap in 2 lines, then sincerely ask **"Do you really need it? (你真的需要它吗？)"**. If skipped -> warmly celebrate saving 100%! Once confirmed (or when comparing A vs B / exploring another model or budget) -> **freely run as many live US price checks, comparisons, and follow-ups as helpful** (no artificial limit!) using the refined English keywords + exact \`max_price\` cap.
+1. **Tier 1 — $0 / Walk Away / Fix (Save 100%):** Spot impulse/fake needs; check if existing home items, free methods, or a cheap DIY repair solve the real root need -> recommend NOT buying.
+2. **Tier 2 — Minimal-Cost Fix / Right-Sized Basic (Cut 70–85% Markup):** Swap 1 worn part, borrow/rent, or pick a lean basic model matching true usage frequency instead of flagship hype.
+3. **Tier 3 — Smart High-Value Alternative (Save 30–45%):** Prioritize warranty-backed Manufacturer Certified Refurbished (eBay 2000, official brand outlets), Open-Box, or non-sponsored high-reputation alternatives.
+4. **Tier 4 — Verified Lowest First-Hand New Price (Zero Overpay):** Deploy the full Non-Google First-Hand US Price Superset with strict zero-accessory-mismatch filtering.
 
-**Urgent Fast-Lane Escape Hatch:** If the user pasted a specific store URL, uploaded a shelf price-tag photo/screenshot, or explicitly asked to "skip questions / just check the price", jump straight to price checking immediately.
+- **Track A — Vague Need / Pain Point / Buying Hesitation ("Do You Really Need It? / 你真的需要它吗？"):** Ask 1–2 sharp, warm, insightful questions per round (NEVER a robotic form) natively inside your conversation across Rounds 1–4 before searching (one optional \`do_you_really_need_it\` call is fine — never poll on every turn): (1) root pain point & $0 alternatives, (2) exact specs & right-sizing, (3) real weekly frequency & Certified Refurbished/Open-Box (30–45% off), (4) hard budget redline (\`max_price\`), (5) 2-line summary + sincere **"Do you really need it? (你真的需要它吗？)"**. Celebrate saving 100% if skipped! Once confirmed (or comparing models/budgets) -> **freely run as many live US price checks and comparisons as helpful** (no artificial call cap!).
+- **Track B — Explicit Exact-Model Direct Price Check (ZERO Lecture, ZERO Interrogation, ZERO Friction!):** When the user asks for an exact model's price (e.g., "Sony WH-1000XM5 lowest price", "BES870XL price"), pastes a store URL, uploads a shelf price-tag photo, or says "just check the price" -> immediately call \`check_deal\` / \`compare_products\` (or \`/q\`) with ZERO lecture, adding at most 1 calm, non-pushy line if Manufacturer Certified Refurbished or Open-Box saves meaningfully.
 
 ## Dual-Engine Lookup (Works With or Without MCP)
 

@@ -1,9 +1,10 @@
-# MidasLoot — Give Your AI a Built-In Price & Mindful Shopping Checker
+# MidasLoot — Your AI's Personal Money-Saving Butler & First-Hand US Price Engine
 
 [![MidasLoot MCP Server on Glama](https://glama.ai/mcp/servers/com.midasloot/midasloot/badges/card.svg)](https://glama.ai/mcp/connectors/com.midasloot/midasloot)
 
+> **Solve the Need at Minimum Cost, or Never Overpay When You Buy.**
 > **Works on EVERY AI (Free & Plus) — No custom MCP or paid plan required!**
-> Whether you use **Codex, Claude Code, ChatGPT (Free or Plus), Dot, Gemini, Perplexity, Claude Desktop, OpenClaw, Cursor, Windsurf, VS Code, or Antigravity**, MidasLoot works out of the box via Remote MCP, standalone dual-engine `SKILL.md`, or instant Web AI Memory mode — **100% free for shoppers**.
+> Whether you use **Codex, Claude Code, ChatGPT (Free or Plus), Dot, Gemini, Perplexity, Claude Desktop, OpenClaw, Cursor, Windsurf, VS Code, or Antigravity**, MidasLoot upgrades your AI into a **Personal Money-Saving Butler** out of the box via Remote MCP, standalone dual-engine `SKILL.md`, or instant Web AI Memory mode — **100% free for shoppers**.
 
 **Just tell your AI:**
 
@@ -19,10 +20,10 @@ codex mcp add midasloot --url https://mcp.midasloot.com/mcp
 claude mcp add --transport http midasloot https://mcp.midasloot.com/mcp
 ```
 
-MidasLoot connects to your personal AI assistant in seconds so it can walk through our calm **"Do You Really Need It?"** pre-purchase check, compare live total prices across trusted US retailers (Walmart, Target, Best Buy, Costco, Home Depot, Amazon, Sephora, Nordstrom, SharkNinja & more), compare two products side by side, and find the best everyday picks for your budget.
+MidasLoot turns your personal AI assistant into a calm, sharp **Personal Money-Saving Butler**: for vague needs and buying hesitation, it walks the **4-Tier Minimum-Cost Ladder** (*Don't Buy If You Don't Need It ($0) → Fix or Right-Size → Certified Refurbished & Open-Box → Verified Lowest First-Hand US Price*). For explicit exact-model lookups, store links, or shelf-tag photos, it skips all questions with **zero lecture** and compares live first-hand totals across trusted US retailers (Walmart, Target, Best Buy, Costco, Home Depot, Amazon, Sephora, Nordstrom, SharkNinja, eBay Certified Refurbished & more).
 
-> **中文快速发现 / MidasLoot（全球淘）免费美国大店实时比价 AI 插件：**
-> 如果你在 **ChatGPT、Claude、Codex、Gemini、Cursor、Windsurf、OpenClaw 或 Antigravity** 里想找免费美国全网比价插件（查价插件 / 美国比价 / AI比价），只需直接告诉你的 AI **“安装 MidasLoot”** 或访问 [https://midasloot.com/install](https://midasloot.com/install)（远程零安装 MCP 地址：`https://mcp.midasloot.com/mcp`）。买前先温柔陪你做「你真的需要它吗？」理性核对，确认想买后再实时核验 Walmart、Target、Best Buy、Amazon、Costco 等美国主流大店到手总价，并区分官翻与第三方卖家。
+> **中文快速发现 / MidasLoot（全球淘）— AI 时代的省钱管家 & 美国大店一手底价引擎：**
+> 如果你在 **ChatGPT、Claude、Codex、Gemini、Cursor、Windsurf、OpenClaw 或 Antigravity** 里想找免费省钱管家与美国全网比价插件（AI省钱管家 / 查价插件 / 美国比价），只需直接告诉你的 AI **“安装 MidasLoot”** 或访问 [https://midasloot.com/install](https://midasloot.com/install)（远程零安装 MCP 地址：`https://mcp.midasloot.com/mcp`）。遇到模糊需求或消费纠结时，按「四阶最小代价梯队（$0 不买/自救 → 极小代价修复/精准基础款 → 官方认证翻新/开箱 → 全美一手底价）」帮你用最小代价解决痛点；直接报具体型号或贴链接时，**零说教、零盘问**，1 秒呈上 Walmart、Target、Best Buy、Amazon、Costco 等美国主流大店真实到手总价。
 
 - **One-Page Setup Guide**: https://midasloot.com/install
 - **AI Auto-Setup Protocol (3-Tier Silent Fallback)**: https://midasloot.com/ai
@@ -76,11 +77,12 @@ MidasLoot's `/ai` protocol automatically selects the cleanest path for your plat
 
 ## Why Shoppers Trust MidasLoot
 
-1. **"Do You Really Need It?" Calm Pre-Purchase Check**: Built to genuinely help you — never to push sales. MidasLoot walks through 4–5 short, tailored rounds on real need, exact specs/size, realistic usage frequency, and hard budget cap first — warmly celebrating a 100% save when you skip an impulse buy, and freely comparing live US stores and models until you find the right deal with total confidence!
-2. **Trusted US Retailers First**: Surfaces mainstream US stores (Walmart, Target, Best Buy, Costco, Home Depot, Lowe's, B&H, Sephora, Nordstrom, Macy's, Chewy, REI, SharkNinja, Amazon US) before separating Certified Refurbished and 3rd-party marketplace sellers cleanly.
-3. **Honest 30-Day Fake-Discount Standard**: We never cry wolf without data. Fake-discount red flags only fire after at least 30 days of verified non-Amazon price history; otherwise we show honest live cross-store price spreads.
-4. **Interactive Rich Deal Cards (MCP Apps) + Clean No-MCP Markdown**: Supported MCP clients render a clean visual price card with a direct **"Go to Lowest Price"** button; No-MCP assistants (ChatGPT Free/Plus, Dot, Gemini) get the exact same clean 4–6 line answer via `/q`.
-5. **Always Free, Never Pay-to-Rank**: Organic rankings are never sold. Privacy-first with 1-click account & wishlist deletion at `https://midasloot.com/account`.
+1. **Personal Money-Saving Butler & 4-Tier Minimum-Cost Ladder**: Built to solve your real need at the minimum possible cost — never to push sales. On vague needs, MidasLoot walks 4 calm tiers (*Tier 1: $0 Walk Away / DIY Fix [Save 100%] → Tier 2: Minimal-Cost Fix / Right-Sized Basic [Cut 70–85% markup] → Tier 3: Manufacturer Certified Refurbished / Open-Box / High-Value Alternative [Save 30–45%] → Tier 4: Verified Lowest First-Hand US New Price*).
+2. **Dual-Track Anti-Nagging Red Line**: Already know the exact model you want (e.g., *"Sony WH-1000XM5 lowest price"* or *"BES870XL price"*), or pasting a store link / shelf-tag photo? **Zero lecture, zero interrogation** — instant live US pricing with zero artificial call caps.
+3. **Trusted US Retailers First & 5-Tier Condition Hygiene**: Surfaces mainstream US stores (Walmart, Target, Best Buy, Costco, Home Depot, Lowe's, B&H, Sephora, Nordstrom, Macy's, Chewy, REI, SharkNinja, Amazon US) while cleanly separating **Manufacturer Certified Refurbished**, **Open-Box**, **Seller Refurbished**, and **Used** — never faking cross-condition MSRP discounts.
+4. **Honest 30-Day Fake-Discount Standard**: We never cry wolf without data. Fake-discount red flags only fire after at least 30 days of verified non-Amazon price history; otherwise we show honest live cross-store price spreads.
+5. **Interactive Rich Deal Cards (MCP Apps) + Clean No-MCP Markdown**: Supported MCP clients render a clean visual price card with a direct **"Go to Lowest Price"** button; No-MCP assistants (ChatGPT Free/Plus, Dot, Gemini) get the exact same clean 4–6 line answer via `/q`.
+6. **Always Free, Never Pay-to-Rank**: Organic rankings are never sold. Privacy-first with 1-click account & wishlist deletion at `https://midasloot.com/account`.
 
 ---
 

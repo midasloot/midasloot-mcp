@@ -1,9 +1,9 @@
 {
   "$schema": "https://modelcontextprotocol.io/schema/server.json",
   "name": "io.github.midasloot/midasloot-mcp",
-  "title": "MidasLoot — Real-Time US Price Checker for Your AI",
-  "description": "Just tell your AI: 'Install MidasLoot'. Free everyday US shopping assistant for real-time multi-store price checking across trusted US retailers (Walmart, Target, Best Buy, Amazon, Costco, Home Depot, Sephora & more), pasted link & price-tag photo checks, side-by-side product comparisons, and budget picks.",
-  "version": "3.0.2",
+  "title": "MidasLoot — Your AI's Personal Money-Saving Butler & Live US Price Engine",
+  "description": "Just tell your AI: 'Install MidasLoot'. Free AI-Native Personal Money-Saving Butler & first-hand US price engine: walks vague needs down the 4-Tier Minimum-Cost Ladder ($0 Walk Away/Fix -> Right-Sized Basic -> Certified Refurbished -> Verified Lowest US Price), and delivers zero-lecture live US store pricing across trusted US retailers (Walmart, Target, Best Buy, Amazon, Costco, Home Depot, eBay Certified Refurbished & more) on exact models, links, or shelf-tag photos.",
+  "version": "3.0.3",
   "homepage": "https://midasloot.com/install",
   "remotes": [
     {
@@ -15,7 +15,7 @@
     {
       "registryType": "npm",
       "identifier": "midasloot-mcp",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "transport": {
         "type": "stdio"
       }
