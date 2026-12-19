@@ -1,0 +1,16 @@
+mindful_triage_task:
+  description: >
+    Analyze the shopper's request: "{user_request}".
+    Determine whether this is Track A (vague need or buying hesitation) or
+    Track B (explicit exact model, pasted retail URL, or shelf price-tag photo).
+    For Track A, walk the 4-Tier Minimum-Cost Ladder calmly (optionally calling
+    do_you_really_need_it) and help them decide whether they really need to buy.
+    For Track B, skip all questions with ZERO lecture and call check_deal or
+    compare_products immediately via https://mcp.midasloot.com/mcp.
+  expected_output: >
+    A concise, scannable, consumer-first verdict (4-6 lines for price checks,
+    or 1-2 crisp clarifying questions for Track A). Separate Trusted US Retailers
+    (New) cleanly from Manufacturer Certified Refurbished, Open-Box, and Used.
+    Never cloak Amazon links and preserve the disclosure:
+    "As an Amazon Associate I earn from qualifying purchases."
+  agent: savings_butler

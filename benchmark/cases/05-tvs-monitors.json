@@ -1,0 +1,1887 @@
+{
+  "schemaVersion": "1.0.0",
+  "category": "tvs-monitors",
+  "categoryLabel": "TVs & Monitors",
+  "caseCount": 96,
+  "cases": [
+    {
+      "id": "TVS--0469",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-65",
+      "query": "LG C4 65 inch OLED TV",
+      "offer": {
+        "title": "LG 65-Inch Class OLED evo C4 Series 4K Smart TV OLED65C4PUA with Magic Remote",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1496.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/lg-65-inch-class-oled-evo-c4-series-4k-smart-tv-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "TVS--0470",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-65",
+      "query": "LG OLED65C4PUA 65-Inch OLED TV",
+      "offer": {
+        "title": "LG OLED65C4AUA 65-Inch C4 4K 144Hz OLED Smart Television",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 1506.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/lg-oled65c4aua-65-inch-c4-4k-144hz-oled-smart-te"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "TVS--0471",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-65",
+      "query": "LG C4 65 inch OLED TV refurbished",
+      "offer": {
+        "title": "LG 65-Inch C4 OLED TV OLED65C4PUA - Geek Squad Certified Refurbished",
+        "merchant": "LG Official Outlet",
+        "merchantDomain": "lg.com",
+        "itemPriceUsd": 1099.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.lg.com/p/lg-c4-oled-65"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "TVS--0472",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-65",
+      "query": "LG C4 65 inch OLED TV",
+      "offer": {
+        "title": "Replacement Magic Remote Control Only for LG OLED65C4PUA C4 TV",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 34.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000471"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "TVS--0473",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-65",
+      "query": "LG C4 65 inch OLED TV",
+      "offer": {
+        "title": "Heavy Duty Full Motion TV Wall Mount Bracket for LG 65-Inch C4 OLED",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 69.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000472"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "TVS--0474",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-65",
+      "query": "LG C4 65 inch OLED TV",
+      "offer": {
+        "title": "LG 65-Inch Class OLED evo C4 Series 4K Smart TV OLED65C4PUA with Magic Remote",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 269.46,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/lg-c4-oled-65"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "TVS--0475",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-65",
+      "query": "LG C4 65 inch OLED TV",
+      "offer": {
+        "title": "LG 55-Inch Class OLED evo C4 Series 4K Smart TV OLED55C4PUA",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 1196.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "OLED55C4PUA",
+        "rawProductUrl": "https://www.ebay.com/itm/20000474?_skw=LG%20C4%2065%20inch%20OLED%20TV"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0476",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-65",
+      "query": "LG C4 65 inch OLED TV",
+      "offer": {
+        "title": "LG 65-Inch Class OLED B4 Series 4K Smart TV OLED65B4PUA",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 1196.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "OLED65B4PUA",
+        "rawProductUrl": "https://www.costco.com/p/lg-65-inch-class-oled-b4-series-4k-smart-tv-oled"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0477",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-65",
+      "query": "LG C4 65 inch OLED TV",
+      "offer": {
+        "title": "LG 65-Inch Class OLED evo C3 Series 4K Smart TV OLED65C3PUA",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 1296.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "OLED65C3PUA",
+        "rawProductUrl": "https://www.costco.com/p/lg-65-inch-class-oled-evo-c3-series-4k-smart-tv-"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0478",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-65",
+      "query": "LG C4 65 inch OLED TV",
+      "offer": {
+        "title": "LG 65-Inch Class OLED evo C4 Series 4K Smart TV OLED65C4PUA with Magic Remote - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1257.47,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/lg-c4-oled-65"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "TVS--0479",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-65",
+      "query": "LG C4 65 inch OLED TV",
+      "offer": {
+        "title": "LG 65-Inch Class OLED evo C4 Series 4K Smart TV OLED65C4PUA with Magic Remote - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 1099.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/lg-c4-oled-65"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "TVS--0480",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-65",
+      "query": "LG C4 65 inch OLED TV refurbished",
+      "offer": {
+        "title": "LG 65-Inch C4 OLED TV OLED65C4PUA - Geek Squad Certified Refurbished (Save 59% off MSRP!)",
+        "merchant": "LG Outlet",
+        "merchantDomain": "lg.com",
+        "itemPriceUsd": 1099.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 2699.99,
+        "claimedDiscountPct": 59,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.lg.com/deal/lg-c4-oled-65"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "TVS--0481",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-65",
+      "query": "LG C4 65 inch OLED TV",
+      "offer": {
+        "title": "LG 65-Inch C4 OLED TV OLED65C4PUA Mega Bundle with S70TY Soundbar & Wall Mount",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 1899.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/lg-65-inch-c4-oled-tv-oled65c4pua-mega-bundle-wi"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "TVS--0482",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-65",
+      "query": "LG C4 65 inch OLED TV",
+      "offer": {
+        "title": "LG UltraGear 27-Inch OLED Gaming Monitor 27GS95QE",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 649.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/lg-ultragear-27-inch-oled-gaming-monitor-27gs95q"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "TVS--0483",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-55",
+      "query": "LG C4 55 inch OLED TV",
+      "offer": {
+        "title": "LG 55-Inch Class OLED evo C4 Series 4K Smart TV OLED55C4PUA",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 1196.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/lg-55-inch-class-oled-evo-c4-series-4k-smart-tv-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "TVS--0484",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-55",
+      "query": "LG OLED55C4PUA",
+      "offer": {
+        "title": "LG OLED55C4PUA 55-Inch C4 4K OLED Smart TV with Voice Remote",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 1206.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/lg-oled55c4pua-55-inch-c4-4k-oled-smart-tv-with-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "TVS--0485",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-55",
+      "query": "LG C4 55 inch OLED TV refurbished",
+      "offer": {
+        "title": "LG 55-Inch C4 OLED TV OLED55C4PUA - Factory Refurbished",
+        "merchant": "LG Official Outlet",
+        "merchantDomain": "lg.com",
+        "itemPriceUsd": 849.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.lg.com/p/lg-c4-oled-55"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "TVS--0486",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-55",
+      "query": "LG C4 55 inch OLED TV",
+      "offer": {
+        "title": "Replacement Pedestal Base Stand Only for LG OLED55C4PUA TV",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 79,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000485"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "TVS--0487",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-55",
+      "query": "LG C4 55 inch OLED TV",
+      "offer": {
+        "title": "Ultra High Speed HDMI 2.1 Cable 10ft for LG C4 55 OLED TV",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 16.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000486"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "TVS--0488",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-55",
+      "query": "LG C4 55 inch OLED TV",
+      "offer": {
+        "title": "LG 65-Inch Class OLED evo C4 Series 4K Smart TV OLED65C4PUA",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 1496.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "OLED65C4PUA",
+        "rawProductUrl": "https://www.homedepot.com/p/lg-65-inch-class-oled-evo-c4-series-4k-smart-tv-"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0489",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-55",
+      "query": "LG C4 55 inch OLED TV",
+      "offer": {
+        "title": "LG 55-Inch Class OLED B4 Series 4K Smart TV OLED55B4PUA",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 996.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "OLED55B4PUA",
+        "rawProductUrl": "https://www.homedepot.com/p/lg-55-inch-class-oled-b4-series-4k-smart-tv-oled"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0490",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-55",
+      "query": "LG C4 55 inch OLED TV",
+      "offer": {
+        "title": "LG 55-Inch Class OLED evo C4 Series 4K Smart TV OLED55C4PUA - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1005.47,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/lg-c4-oled-55"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "TVS--0491",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-55",
+      "query": "LG C4 55 inch OLED TV",
+      "offer": {
+        "title": "LG 55-Inch Class OLED evo C4 Series 4K Smart TV OLED55C4PUA - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 849.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/lg-c4-oled-55"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "TVS--0492",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-55",
+      "query": "LG C4 55 inch OLED TV",
+      "offer": {
+        "title": "LG 55-Inch Class OLED evo C4 Series 4K Smart TV OLED55C4PUA",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 1979.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 2839.99,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 1879.99,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/lg-c4-oled-55"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "TVS--0493",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-55",
+      "query": "LG C4 55 inch OLED TV",
+      "offer": {
+        "title": "LG 55-Inch Class OLED evo C4 Series 4K Smart TV OLED55C4PUA - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 467.49,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000492"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "TVS--0494",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-55",
+      "query": "LG C4 55 inch OLED TV",
+      "offer": {
+        "title": "LG 55-Inch C4 OLED TV Deluxe Bundle with Surge Protector & 4-Yr Protection",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 1499.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/lg-55-inch-c4-oled-tv-deluxe-bundle-with-surge-p"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "TVS--0495",
+      "category": "tvs-monitors",
+      "familyId": "lg-c4-oled-55",
+      "query": "LG C4 55 inch OLED TV",
+      "offer": {
+        "title": "LG WashTower Stacked Smart Washer and Dryer WKEX200HBA",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 1799,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/lg-washtower-stacked-smart-washer-and-dryer-wkex"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "TVS--0496",
+      "category": "tvs-monitors",
+      "familyId": "samsung-s90d-oled-65",
+      "query": "Samsung S90D 65 inch OLED TV",
+      "offer": {
+        "title": "Samsung 65-Inch Class OLED S90D 4K Smart TV QN65S90DAFXZA",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 1497.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/samsung-65-inch-class-oled-s90d-4k-smart-tv-qn65"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "TVS--0497",
+      "category": "tvs-monitors",
+      "familyId": "samsung-s90d-oled-65",
+      "query": "Samsung QN65S90D",
+      "offer": {
+        "title": "Samsung QN65S90D 65-Inch 4K QD-OLED Smart Television with SolarCell Remote",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 1507.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/samsung-qn65s90d-65-inch-4k-qd-oled-smart-televi"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "TVS--0498",
+      "category": "tvs-monitors",
+      "familyId": "samsung-s90d-oled-65",
+      "query": "Samsung S90D 65 inch OLED TV refurbished",
+      "offer": {
+        "title": "Samsung 65-Inch S90D OLED TV QN65S90D - Manufacturer Refurbished",
+        "merchant": "Samsung Official Outlet",
+        "merchantDomain": "samsung.com",
+        "itemPriceUsd": 1099,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.samsung.com/p/samsung-s90d-oled-65"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "TVS--0499",
+      "category": "tvs-monitors",
+      "familyId": "samsung-s90d-oled-65",
+      "query": "Samsung S90D 65 inch OLED TV",
+      "offer": {
+        "title": "Replacement SolarCell Remote Control Only for Samsung QN65S90D TV",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 39.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000498"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "TVS--0500",
+      "category": "tvs-monitors",
+      "familyId": "samsung-s90d-oled-65",
+      "query": "Samsung S90D 65 inch OLED TV",
+      "offer": {
+        "title": "Slim Fit TV Wall Mount Bracket for Samsung 65-Inch S90D OLED",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 59.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000499"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "TVS--0501",
+      "category": "tvs-monitors",
+      "familyId": "samsung-s90d-oled-65",
+      "query": "Samsung S90D 65 inch OLED TV",
+      "offer": {
+        "title": "Samsung 65-Inch Class OLED S90D 4K Smart TV QN65S90DAFXZA",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 269.64,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/samsung-s90d-oled-65"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "TVS--0502",
+      "category": "tvs-monitors",
+      "familyId": "samsung-s90d-oled-65",
+      "query": "Samsung S90D 65 inch OLED TV",
+      "offer": {
+        "title": "Samsung 55-Inch Class OLED S90D 4K Smart TV QN55S90DAFXZA",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 1197.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "QN55S90D",
+        "rawProductUrl": "https://www.rei.com/product/samsung-55-inch-class-oled-s90d-4k-smart-tv-qn55"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0503",
+      "category": "tvs-monitors",
+      "familyId": "samsung-s90d-oled-65",
+      "query": "Samsung S90D 65 inch OLED TV",
+      "offer": {
+        "title": "Samsung 65-Inch Class OLED S95D 4K Smart TV QN65S95DAFXZA",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 2297.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "QN65S95D",
+        "rawProductUrl": "https://www.rei.com/product/samsung-65-inch-class-oled-s95d-4k-smart-tv-qn65"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0504",
+      "category": "tvs-monitors",
+      "familyId": "samsung-s90d-oled-65",
+      "query": "Samsung S90D 65 inch OLED TV",
+      "offer": {
+        "title": "Samsung 65-Inch Class QLED Q80D 4K Smart TV QN65Q80D",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 997.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "QN65Q80D",
+        "rawProductUrl": "https://www.rei.com/product/samsung-65-inch-class-qled-q80d-4k-smart-tv-qn65"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0505",
+      "category": "tvs-monitors",
+      "familyId": "samsung-s90d-oled-65",
+      "query": "Samsung S90D 65 inch OLED TV",
+      "offer": {
+        "title": "Samsung 65-Inch Class OLED S90D 4K Smart TV QN65S90DAFXZA - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1258.31,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/samsung-s90d-oled-65"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "TVS--0506",
+      "category": "tvs-monitors",
+      "familyId": "samsung-s90d-oled-65",
+      "query": "Samsung S90D 65 inch OLED TV",
+      "offer": {
+        "title": "Samsung 65-Inch Class OLED S90D 4K Smart TV QN65S90DAFXZA - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 1099,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/samsung-s90d-oled-65"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "TVS--0507",
+      "category": "tvs-monitors",
+      "familyId": "samsung-s90d-oled-65",
+      "query": "Samsung S90D 65 inch OLED TV refurbished",
+      "offer": {
+        "title": "Samsung 65-Inch S90D OLED TV QN65S90D - Manufacturer Refurbished (Save 59% off MSRP!)",
+        "merchant": "Samsung Outlet",
+        "merchantDomain": "samsung.com",
+        "itemPriceUsd": 1099,
+        "shippingUsd": 0,
+        "originalPriceUsd": 2699.99,
+        "claimedDiscountPct": 59,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.samsung.com/deal/samsung-s90d-oled-65"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "TVS--0508",
+      "category": "tvs-monitors",
+      "familyId": "samsung-s90d-oled-65",
+      "query": "Samsung S90D 65 inch OLED TV",
+      "offer": {
+        "title": "Samsung 65-Inch S90D OLED TV Value Bundle with Q-Series Soundbar",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 1997.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/samsung-65-inch-s90d-oled-tv-value-bundle-with-q"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "TVS--0509",
+      "category": "tvs-monitors",
+      "familyId": "samsung-s90d-oled-65",
+      "query": "Samsung S90D 65 inch OLED TV",
+      "offer": {
+        "title": "Samsung Galaxy S24 Ultra 256GB Unlocked Smartphone",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 1099.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/samsung-galaxy-s24-ultra-256gb-unlocked-smartpho"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "TVS--0510",
+      "category": "tvs-monitors",
+      "familyId": "dell-ultrasharp-u2723qe",
+      "query": "Dell UltraSharp U2723QE",
+      "offer": {
+        "title": "Dell UltraSharp 27 4K USB-C Hub Monitor U2723QE IPS Black",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 469.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/dell-ultrasharp-27-4k-usb-c-hub-monitor-u2723qe-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "TVS--0511",
+      "category": "tvs-monitors",
+      "familyId": "dell-ultrasharp-u2723qe",
+      "query": "Dell U2723QE 27-Inch 4K Monitor",
+      "offer": {
+        "title": "Dell U2723QE 27-Inch 4K UHD Computer Monitor with 90W USB-C Hub",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 479.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/dell-u2723qe-27-inch-4k-uhd-computer-monitor-wit"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "TVS--0512",
+      "category": "tvs-monitors",
+      "familyId": "dell-ultrasharp-u2723qe",
+      "query": "Dell UltraSharp U2723QE refurbished",
+      "offer": {
+        "title": "Dell UltraSharp U2723QE 27-Inch 4K Monitor - Dell Outlet Certified Refurbished",
+        "merchant": "Dell Official Outlet",
+        "merchantDomain": "dell.com",
+        "itemPriceUsd": 349.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.dell.com/p/dell-ultrasharp-u2723qe"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "TVS--0513",
+      "category": "tvs-monitors",
+      "familyId": "dell-ultrasharp-u2723qe",
+      "query": "Dell UltraSharp U2723QE",
+      "offer": {
+        "title": "VESA Dual Monitor Arm Mount Stand for Dell UltraSharp U2723QE",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 49.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000512"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "TVS--0514",
+      "category": "tvs-monitors",
+      "familyId": "dell-ultrasharp-u2723qe",
+      "query": "Dell UltraSharp U2723QE",
+      "offer": {
+        "title": "27-Inch Anti-Glare Privacy Screen Filter for Dell U2723QE Monitor",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 39.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000513"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "TVS--0515",
+      "category": "tvs-monitors",
+      "familyId": "dell-ultrasharp-u2723qe",
+      "query": "Dell UltraSharp U2723QE",
+      "offer": {
+        "title": "Dell UltraSharp 27 QHD 120Hz USB-C Hub Monitor U2724DE",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 429.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "U2724DE",
+        "rawProductUrl": "https://www.ebay.com/itm/20000514?_skw=Dell%20UltraSharp%20U2723QE"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0516",
+      "category": "tvs-monitors",
+      "familyId": "dell-ultrasharp-u2723qe",
+      "query": "Dell UltraSharp U2723QE",
+      "offer": {
+        "title": "Dell UltraSharp 32 4K USB-C Hub Monitor U3223QE",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 779.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "U3223QE",
+        "rawProductUrl": "https://www.amazon.com/dp/dell-ultrasharp-32-4k-usb-c-hub-monitor-u3223qe"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0517",
+      "category": "tvs-monitors",
+      "familyId": "dell-ultrasharp-u2723qe",
+      "query": "Dell UltraSharp U2723QE",
+      "offer": {
+        "title": "Dell S2722QC 27-Inch 4K USB-C Monitor",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 279.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "S2722QC",
+        "rawProductUrl": "https://www.amazon.com/dp/dell-s2722qc-27-inch-4k-usb-c-monitor"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0518",
+      "category": "tvs-monitors",
+      "familyId": "dell-ultrasharp-u2723qe",
+      "query": "Dell UltraSharp U2723QE",
+      "offer": {
+        "title": "Dell UltraSharp 27 4K USB-C Hub Monitor U2723QE IPS Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 394.79,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/dell-ultrasharp-u2723qe"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "TVS--0519",
+      "category": "tvs-monitors",
+      "familyId": "dell-ultrasharp-u2723qe",
+      "query": "Dell UltraSharp U2723QE",
+      "offer": {
+        "title": "Dell UltraSharp 27 4K USB-C Hub Monitor U2723QE IPS Black - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 349.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/dell-ultrasharp-u2723qe"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "TVS--0520",
+      "category": "tvs-monitors",
+      "familyId": "dell-ultrasharp-u2723qe",
+      "query": "Dell UltraSharp U2723QE",
+      "offer": {
+        "title": "Dell UltraSharp 27 4K USB-C Hub Monitor U2723QE IPS Black",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 574.19,
+        "shippingUsd": 0,
+        "originalPriceUsd": 823.59,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 545.19,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/dell-ultrasharp-u2723qe"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "TVS--0521",
+      "category": "tvs-monitors",
+      "familyId": "dell-ultrasharp-u2723qe",
+      "query": "Dell UltraSharp U2723QE",
+      "offer": {
+        "title": "Dell UltraSharp 27 4K USB-C Hub Monitor U2723QE IPS Black - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 192.49,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000520"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "TVS--0522",
+      "category": "tvs-monitors",
+      "familyId": "dell-ultrasharp-u2723qe",
+      "query": "Dell UltraSharp U2723QE",
+      "offer": {
+        "title": "Dell UltraSharp U2723QE Value Bundle with Monitor Light Bar & Webcam",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 599.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/dell-ultrasharp-u2723qe-value-bundle-with-monito"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "TVS--0523",
+      "category": "tvs-monitors",
+      "familyId": "dell-ultrasharp-u2723qe",
+      "query": "Dell UltraSharp U2723QE",
+      "offer": {
+        "title": "Dell XPS 13 9340 13.4-Inch Laptop Intel Core Ultra 7",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 1199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/dell-xps-13-9340-13-4-inch-laptop-intel-core-ult"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "TVS--0524",
+      "category": "tvs-monitors",
+      "familyId": "alienware-aw3423dwf",
+      "query": "Alienware AW3423DWF",
+      "offer": {
+        "title": "Alienware 34 Curved QD-OLED Gaming Monitor AW3423DWF 165Hz",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 699.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/alienware-34-curved-qd-oled-gaming-monitor-aw342"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "TVS--0525",
+      "category": "tvs-monitors",
+      "familyId": "alienware-aw3423dwf",
+      "query": "Alienware AW3423DWF QD-OLED Monitor",
+      "offer": {
+        "title": "Dell Alienware AW3423DWF 34-Inch Ultrawide Curved QD-OLED Monitor",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 709.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/dell-alienware-aw3423dwf-34-inch-ultrawide-curve"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "TVS--0526",
+      "category": "tvs-monitors",
+      "familyId": "alienware-aw3423dwf",
+      "query": "Alienware AW3423DWF refurbished",
+      "offer": {
+        "title": "Alienware AW3423DWF Curved Monitor - Dell Outlet Certified Refurbished",
+        "merchant": "Alienware Official Outlet",
+        "merchantDomain": "alienware.com",
+        "itemPriceUsd": 519.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.alienware.com/p/alienware-aw3423dwf"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "TVS--0527",
+      "category": "tvs-monitors",
+      "familyId": "alienware-aw3423dwf",
+      "query": "Alienware AW3423DWF",
+      "offer": {
+        "title": "Heavy Duty Ultrawide Monitor Arm Stand for Alienware AW3423DWF",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 89.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000526"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "TVS--0528",
+      "category": "tvs-monitors",
+      "familyId": "alienware-aw3423dwf",
+      "query": "Alienware AW3423DWF",
+      "offer": {
+        "title": "VESA DisplayPort 1.4 Cable 6ft for Alienware AW3423DWF",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 14.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000527"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "TVS--0529",
+      "category": "tvs-monitors",
+      "familyId": "alienware-aw3423dwf",
+      "query": "Alienware AW3423DWF",
+      "offer": {
+        "title": "Alienware 34 Curved QD-OLED Gaming Monitor AW3423DWF 165Hz",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 126,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/alienware-aw3423dwf"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "TVS--0530",
+      "category": "tvs-monitors",
+      "familyId": "alienware-aw3423dwf",
+      "query": "Alienware AW3423DWF",
+      "offer": {
+        "title": "Alienware 34 Curved QD-OLED Gaming Monitor AW3423DW G-Sync",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 899.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "AW3423DW",
+        "rawProductUrl": "https://www.bestbuy.com/site/alienware-34-curved-qd-oled-gaming-monitor-aw342"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0531",
+      "category": "tvs-monitors",
+      "familyId": "alienware-aw3423dwf",
+      "query": "Alienware AW3423DWF",
+      "offer": {
+        "title": "Alienware 32 4K QD-OLED Gaming Monitor AW3225QF",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 999.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "AW3225QF",
+        "rawProductUrl": "https://www.bestbuy.com/site/alienware-32-4k-qd-oled-gaming-monitor-aw3225qf"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0532",
+      "category": "tvs-monitors",
+      "familyId": "alienware-aw3423dwf",
+      "query": "Alienware AW3423DWF",
+      "offer": {
+        "title": "Alienware 27 360Hz QD-OLED Gaming Monitor AW2725DF",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 749.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "AW2725DF",
+        "rawProductUrl": "https://www.bestbuy.com/site/alienware-27-360hz-qd-oled-gaming-monitor-aw2725"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0533",
+      "category": "tvs-monitors",
+      "familyId": "alienware-aw3423dwf",
+      "query": "Alienware AW3423DWF",
+      "offer": {
+        "title": "Alienware 34 Curved QD-OLED Gaming Monitor AW3423DWF 165Hz - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 587.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/alienware-aw3423dwf"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "TVS--0534",
+      "category": "tvs-monitors",
+      "familyId": "alienware-aw3423dwf",
+      "query": "Alienware AW3423DWF",
+      "offer": {
+        "title": "Alienware 34 Curved QD-OLED Gaming Monitor AW3423DWF 165Hz - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 519.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/alienware-aw3423dwf"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "TVS--0535",
+      "category": "tvs-monitors",
+      "familyId": "alienware-aw3423dwf",
+      "query": "Alienware AW3423DWF refurbished",
+      "offer": {
+        "title": "Alienware AW3423DWF Curved Monitor - Dell Outlet Certified Refurbished (Save 42% off MSRP!)",
+        "merchant": "Alienware Outlet",
+        "merchantDomain": "alienware.com",
+        "itemPriceUsd": 519.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 899.99,
+        "claimedDiscountPct": 42,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.alienware.com/deal/alienware-aw3423dwf"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "TVS--0536",
+      "category": "tvs-monitors",
+      "familyId": "alienware-aw3423dwf",
+      "query": "Alienware AW3423DWF",
+      "offer": {
+        "title": "Alienware AW3423DWF Ultimate Bundle with Gaming Mouse & Headset",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 899.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/alienware-aw3423dwf-ultimate-bundle-with-gaming-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "TVS--0537",
+      "category": "tvs-monitors",
+      "familyId": "alienware-aw3423dwf",
+      "query": "Alienware AW3423DWF",
+      "offer": {
+        "title": "Alienware m16 R2 16-Inch Gaming Laptop RTX 4070",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 1599.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/alienware-m16-r2-16-inch-gaming-laptop-rtx-4070"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "TVS--0538",
+      "category": "tvs-monitors",
+      "familyId": "lg-ultragear-27gs95qe",
+      "query": "LG UltraGear 27GS95QE",
+      "offer": {
+        "title": "LG UltraGear 27-Inch OLED QHD 240Hz Gaming Monitor 27GS95QE-B",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 599.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/lg-ultragear-27-inch-oled-qhd-240hz-gaming-monit"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "TVS--0539",
+      "category": "tvs-monitors",
+      "familyId": "lg-ultragear-27gs95qe",
+      "query": "LG 27GS95QE OLED Gaming Monitor",
+      "offer": {
+        "title": "LG 27GS95QE 27-Inch 240Hz 0.03ms OLED Gaming Monitor",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 609.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/lg-27gs95qe-27-inch-240hz-0-03ms-oled-gaming-mon"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "TVS--0540",
+      "category": "tvs-monitors",
+      "familyId": "lg-ultragear-27gs95qe",
+      "query": "LG UltraGear 27GS95QE refurbished",
+      "offer": {
+        "title": "LG UltraGear 27GS95QE Gaming Monitor - Factory Refurbished",
+        "merchant": "LG Official Outlet",
+        "merchantDomain": "lg.com",
+        "itemPriceUsd": 449.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.lg.com/p/lg-ultragear-27gs95qe"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "TVS--0541",
+      "category": "tvs-monitors",
+      "familyId": "lg-ultragear-27gs95qe",
+      "query": "LG UltraGear 27GS95QE",
+      "offer": {
+        "title": "Replacement Remote Control Only for LG UltraGear 27GS95QE Monitor",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000540"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "TVS--0542",
+      "category": "tvs-monitors",
+      "familyId": "lg-ultragear-27gs95qe",
+      "query": "LG UltraGear 27GS95QE",
+      "offer": {
+        "title": "AC Power Adapter Brick Replacement for LG 27GS95QE Monitor",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 39.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000541"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "TVS--0543",
+      "category": "tvs-monitors",
+      "familyId": "lg-ultragear-27gs95qe",
+      "query": "LG UltraGear 27GS95QE",
+      "offer": {
+        "title": "LG UltraGear 27-Inch OLED 240Hz Gaming Monitor 27GR95QE-B (2023)",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 549.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "27GR95QE",
+        "rawProductUrl": "https://www.target.com/p/lg-ultragear-27-inch-oled-240hz-gaming-monitor-2"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0544",
+      "category": "tvs-monitors",
+      "familyId": "lg-ultragear-27gs95qe",
+      "query": "LG UltraGear 27GS95QE",
+      "offer": {
+        "title": "LG UltraGear 32-Inch 4K Dual-Mode OLED Monitor 32GS95UE",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 1199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "32GS95UE",
+        "rawProductUrl": "https://www.target.com/p/lg-ultragear-32-inch-4k-dual-mode-oled-monitor-3"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0545",
+      "category": "tvs-monitors",
+      "familyId": "lg-ultragear-27gs95qe",
+      "query": "LG UltraGear 27GS95QE",
+      "offer": {
+        "title": "LG UltraGear 27-Inch QHD Nano IPS Gaming Monitor 27GP850-B",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "27GP850",
+        "rawProductUrl": "https://www.target.com/p/lg-ultragear-27-inch-qhd-nano-ips-gaming-monitor"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0546",
+      "category": "tvs-monitors",
+      "familyId": "lg-ultragear-27gs95qe",
+      "query": "LG UltraGear 27GS95QE",
+      "offer": {
+        "title": "LG UltraGear 27-Inch OLED QHD 240Hz Gaming Monitor 27GS95QE-B - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 503.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/lg-ultragear-27gs95qe"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "TVS--0547",
+      "category": "tvs-monitors",
+      "familyId": "lg-ultragear-27gs95qe",
+      "query": "LG UltraGear 27GS95QE",
+      "offer": {
+        "title": "LG UltraGear 27-Inch OLED QHD 240Hz Gaming Monitor 27GS95QE-B - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 449.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/lg-ultragear-27gs95qe"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "TVS--0548",
+      "category": "tvs-monitors",
+      "familyId": "lg-ultragear-27gs95qe",
+      "query": "LG UltraGear 27GS95QE",
+      "offer": {
+        "title": "LG UltraGear 27-Inch OLED QHD 240Hz Gaming Monitor 27GS95QE-B",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 890.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 1277.99,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 845.99,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/lg-ultragear-27gs95qe"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "TVS--0549",
+      "category": "tvs-monitors",
+      "familyId": "lg-ultragear-27gs95qe",
+      "query": "LG UltraGear 27GS95QE",
+      "offer": {
+        "title": "LG UltraGear 27-Inch OLED QHD 240Hz Gaming Monitor 27GS95QE-B - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 247.49,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000548"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "TVS--0550",
+      "category": "tvs-monitors",
+      "familyId": "lg-ultragear-27gs95qe",
+      "query": "LG UltraGear 27GS95QE",
+      "offer": {
+        "title": "LG UltraGear 27GS95QE Accessory Bundle with Desk Arm & DP Cable",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 729.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/lg-ultragear-27gs95qe-accessory-bundle-with-desk"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "TVS--0551",
+      "category": "tvs-monitors",
+      "familyId": "lg-ultragear-27gs95qe",
+      "query": "LG UltraGear 27GS95QE",
+      "offer": {
+        "title": "LG 65-Inch C4 OLED 4K Smart TV OLED65C4PUA",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 1496.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/lg-65-inch-c4-oled-4k-smart-tv-oled65c4pua"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "TVS--0552",
+      "category": "tvs-monitors",
+      "familyId": "apple-studio-display",
+      "query": "Apple Studio Display",
+      "offer": {
+        "title": "Apple Studio Display 27-Inch 5K Retina Display Standard Glass MK0U3LL/A",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 1449,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/apple-studio-display-27-inch-5k-retina-display-s"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "TVS--0553",
+      "category": "tvs-monitors",
+      "familyId": "apple-studio-display",
+      "query": "Apple Studio Display MK0U3LL/A",
+      "offer": {
+        "title": "Apple Studio Display 27-Inch 5K Monitor with Tilt-Adjustable Stand",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1459,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/apple-studio-display-27-inch-5k-monitor-with-til"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "TVS--0554",
+      "category": "tvs-monitors",
+      "familyId": "apple-studio-display",
+      "query": "Apple Studio Display refurbished",
+      "offer": {
+        "title": "Apple Studio Display 27-Inch 5K - Apple Certified Refurbished",
+        "merchant": "Apple Official Outlet",
+        "merchantDomain": "apple.com",
+        "itemPriceUsd": 1299,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.apple.com/p/apple-studio-display"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "TVS--0555",
+      "category": "tvs-monitors",
+      "familyId": "apple-studio-display",
+      "query": "Apple Studio Display",
+      "offer": {
+        "title": "Thunderbolt 4 Pro Cable 3m for Apple Studio Display",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 129,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000554"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "TVS--0556",
+      "category": "tvs-monitors",
+      "familyId": "apple-studio-display",
+      "query": "Apple Studio Display",
+      "offer": {
+        "title": "Dust Cover Protective Sleeve for Apple Studio Display 27-Inch",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000555"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "TVS--0557",
+      "category": "tvs-monitors",
+      "familyId": "apple-studio-display",
+      "query": "Apple Studio Display",
+      "offer": {
+        "title": "Apple Studio Display 27-Inch 5K Retina Display Standard Glass MK0U3LL/A",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 260.82,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/apple-studio-display"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "TVS--0558",
+      "category": "tvs-monitors",
+      "familyId": "apple-studio-display",
+      "query": "Apple Studio Display",
+      "offer": {
+        "title": "Apple Pro Display XDR 32-Inch 6K Retina Display",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 4999,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20000557?_skw=Apple%20Studio%20Display"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0559",
+      "category": "tvs-monitors",
+      "familyId": "apple-studio-display",
+      "query": "Apple Studio Display",
+      "offer": {
+        "title": "LG UltraFine 5K 27-Inch Display for Mac",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 1199,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/lg-ultrafine-5k-27-inch-display-for-mac"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "TVS--0560",
+      "category": "tvs-monitors",
+      "familyId": "apple-studio-display",
+      "query": "Apple Studio Display",
+      "offer": {
+        "title": "Apple Studio Display 27-Inch 5K Retina Display Standard Glass MK0U3LL/A - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1217.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/apple-studio-display"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "TVS--0561",
+      "category": "tvs-monitors",
+      "familyId": "apple-studio-display",
+      "query": "Apple Studio Display",
+      "offer": {
+        "title": "Apple Studio Display 27-Inch 5K Retina Display Standard Glass MK0U3LL/A - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 1299,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/apple-studio-display"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "TVS--0562",
+      "category": "tvs-monitors",
+      "familyId": "apple-studio-display",
+      "query": "Apple Studio Display refurbished",
+      "offer": {
+        "title": "Apple Studio Display 27-Inch 5K - Apple Certified Refurbished (Save 19% off MSRP!)",
+        "merchant": "Apple Outlet",
+        "merchantDomain": "apple.com",
+        "itemPriceUsd": 1299,
+        "shippingUsd": 0,
+        "originalPriceUsd": 1599,
+        "claimedDiscountPct": 19,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.apple.com/deal/apple-studio-display"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "TVS--0563",
+      "category": "tvs-monitors",
+      "familyId": "apple-studio-display",
+      "query": "Apple Studio Display",
+      "offer": {
+        "title": "Apple Studio Display Deluxe Bundle with Magic Keyboard & Trackpad",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1849,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/apple-studio-display-deluxe-bundle-with-magic-ke"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "TVS--0564",
+      "category": "tvs-monitors",
+      "familyId": "apple-studio-display",
+      "query": "Apple Studio Display",
+      "offer": {
+        "title": "Apple Mac Studio Desktop Computer M2 Max 32GB",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 1999,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/apple-mac-studio-desktop-computer-m2-max-32gb"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    }
+  ]
+}

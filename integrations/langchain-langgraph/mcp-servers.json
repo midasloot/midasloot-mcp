@@ -1,0 +1,6 @@
+{
+  "midasloot": {
+    "transport": "streamable_http",
+    "url": "https://mcp.midasloot.com/mcp"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "midasloot": {
+      "url": "https://mcp.midasloot.com/mcp"
+    },
+    "midasloot-stdio-fallback": {
+      "command": "npx",
+      "args": ["-y", "midasloot-mcp"]
+    }
+  }
+}

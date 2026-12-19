@@ -1,0 +1,1949 @@
+{
+  "schemaVersion": "1.0.0",
+  "category": "office-ergonomics",
+  "categoryLabel": "Office & Ergonomics",
+  "caseCount": 100,
+  "cases": [
+    {
+      "id": "OFFI-1152",
+      "category": "office-ergonomics",
+      "familyId": "herman-miller-aeron-remastered",
+      "query": "Herman Miller Aeron Remastered",
+      "offer": {
+        "title": "Herman Miller Aeron Remastered Ergonomic Office Chair Size B Graphite",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1395,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/herman-miller-aeron-remastered-ergonomic-office-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "OFFI-1153",
+      "category": "office-ergonomics",
+      "familyId": "herman-miller-aeron-remastered",
+      "query": "Herman Miller Aeron Ergonomic Chair",
+      "offer": {
+        "title": "Herman Miller Aeron Chair Remastered with PostureFit SL Lumbar Support",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 1405,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/herman-miller-aeron-chair-remastered-with-postur"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "OFFI-1154",
+      "category": "office-ergonomics",
+      "familyId": "herman-miller-aeron-remastered",
+      "query": "Herman Miller Aeron Remastered refurbished",
+      "offer": {
+        "title": "Herman Miller Aeron Remastered Chair - Official Refurbished",
+        "merchant": "Herman Miller Official Outlet",
+        "merchantDomain": "herman-miller.com",
+        "itemPriceUsd": 749,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.herman-miller.com/p/herman-miller-aeron-remastered"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "OFFI-1155",
+      "category": "office-ergonomics",
+      "familyId": "herman-miller-aeron-remastered",
+      "query": "Herman Miller Aeron Remastered",
+      "offer": {
+        "title": "Atlas Headrest Attachment Only for Herman Miller Aeron Remastered Chair",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 189,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001154"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1156",
+      "category": "office-ergonomics",
+      "familyId": "herman-miller-aeron-remastered",
+      "query": "Herman Miller Aeron Remastered",
+      "offer": {
+        "title": "Replacement Vinyl Arm Pads Pair for Herman Miller Aeron Chair",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 34.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001155"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1157",
+      "category": "office-ergonomics",
+      "familyId": "herman-miller-aeron-remastered",
+      "query": "Herman Miller Aeron Remastered",
+      "offer": {
+        "title": "Hardwood Floor Rollerblade Casters 5-Pack for Herman Miller Aeron",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 29.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001156"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1158",
+      "category": "office-ergonomics",
+      "familyId": "herman-miller-aeron-remastered",
+      "query": "Herman Miller Aeron Remastered",
+      "offer": {
+        "title": "Herman Miller Aeron Remastered Ergonomic Office Chair Size B Graphite",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 251.1,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/herman-miller-aeron-remastered"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "OFFI-1159",
+      "category": "office-ergonomics",
+      "familyId": "herman-miller-aeron-remastered",
+      "query": "Herman Miller Aeron Remastered",
+      "offer": {
+        "title": "Herman Miller Aeron Classic Ergonomic Office Chair (Pre-2016)",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 599,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20001158?_skw=Herman%20Miller%20Aeron%20Remastered"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1160",
+      "category": "office-ergonomics",
+      "familyId": "herman-miller-aeron-remastered",
+      "query": "Herman Miller Aeron Remastered",
+      "offer": {
+        "title": "Herman Miller Embody Ergonomic Office Chair",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 1595,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/herman-miller-embody-ergonomic-office-chair"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1161",
+      "category": "office-ergonomics",
+      "familyId": "herman-miller-aeron-remastered",
+      "query": "Herman Miller Aeron Remastered",
+      "offer": {
+        "title": "Herman Miller Mirra 2 Ergonomic Task Chair",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 1095,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/herman-miller-mirra-2-ergonomic-task-chair"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1162",
+      "category": "office-ergonomics",
+      "familyId": "herman-miller-aeron-remastered",
+      "query": "Herman Miller Aeron Remastered",
+      "offer": {
+        "title": "Herman Miller Aeron Remastered Ergonomic Office Chair Size B Graphite - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1171.8,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/herman-miller-aeron-remastered"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "OFFI-1163",
+      "category": "office-ergonomics",
+      "familyId": "herman-miller-aeron-remastered",
+      "query": "Herman Miller Aeron Remastered",
+      "offer": {
+        "title": "Herman Miller Aeron Remastered Ergonomic Office Chair Size B Graphite - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 749,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/herman-miller-aeron-remastered"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "OFFI-1164",
+      "category": "office-ergonomics",
+      "familyId": "herman-miller-aeron-remastered",
+      "query": "Herman Miller Aeron Remastered refurbished",
+      "offer": {
+        "title": "Herman Miller Aeron Remastered Chair - Official Refurbished (Save 56% off MSRP!)",
+        "merchant": "Herman Miller Outlet",
+        "merchantDomain": "herman-miller.com",
+        "itemPriceUsd": 749,
+        "shippingUsd": 0,
+        "originalPriceUsd": 1695,
+        "claimedDiscountPct": 56,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.herman-miller.com/deal/herman-miller-aeron-remastered"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "OFFI-1165",
+      "category": "office-ergonomics",
+      "familyId": "herman-miller-aeron-remastered",
+      "query": "Herman Miller Aeron Remastered",
+      "offer": {
+        "title": "Herman Miller Aeron Remastered Deluxe Bundle with Atlas Headrest & Floor Mat",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 1795,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/herman-miller-aeron-remastered-deluxe-bundle-wit"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "OFFI-1166",
+      "category": "office-ergonomics",
+      "familyId": "herman-miller-aeron-remastered",
+      "query": "Herman Miller Aeron Remastered",
+      "offer": {
+        "title": "Herman Miller Nelson Saucer Bubble Pendant Lamp",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 495,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/herman-miller-nelson-saucer-bubble-pendant-lamp"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "OFFI-1167",
+      "category": "office-ergonomics",
+      "familyId": "steelcase-leap-v2",
+      "query": "Steelcase Leap V2 Chair",
+      "offer": {
+        "title": "Steelcase Leap V2 Ergonomic Office Chair Black Fabric 46216179",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 1149,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/steelcase-leap-v2-ergonomic-office-chair-black-f"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "OFFI-1168",
+      "category": "office-ergonomics",
+      "familyId": "steelcase-leap-v2",
+      "query": "Steelcase Leap V2",
+      "offer": {
+        "title": "Steelcase Leap V2 Task Chair with 4D Adjustable Arms and LiveBack",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 1159,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/steelcase-leap-v2-task-chair-with-4d-adjustable-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "OFFI-1169",
+      "category": "office-ergonomics",
+      "familyId": "steelcase-leap-v2",
+      "query": "Steelcase Leap V2 Chair refurbished",
+      "offer": {
+        "title": "Steelcase Leap V2 Office Chair - Manufacturer Refurbished",
+        "merchant": "Steelcase Official Outlet",
+        "merchantDomain": "steelcase.com",
+        "itemPriceUsd": 549,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.steelcase.com/p/steelcase-leap-v2"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "OFFI-1170",
+      "category": "office-ergonomics",
+      "familyId": "steelcase-leap-v2",
+      "query": "Steelcase Leap V2 Chair",
+      "offer": {
+        "title": "Replacement Armrest Caps Pair for Steelcase Leap V2 Chair",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 39.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001169"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1171",
+      "category": "office-ergonomics",
+      "familyId": "steelcase-leap-v2",
+      "query": "Steelcase Leap V2 Chair",
+      "offer": {
+        "title": "Heavy Duty Gas Cylinder Replacement for Steelcase Leap V2",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 34.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001170"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1172",
+      "category": "office-ergonomics",
+      "familyId": "steelcase-leap-v2",
+      "query": "Steelcase Leap V2 Chair",
+      "offer": {
+        "title": "Steelcase Leap V1 Office Chair Classic",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 349,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/steelcase-leap-v1-office-chair-classic"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1173",
+      "category": "office-ergonomics",
+      "familyId": "steelcase-leap-v2",
+      "query": "Steelcase Leap V2 Chair",
+      "offer": {
+        "title": "Steelcase Gesture Ergonomic Office Chair",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 1349,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/steelcase-gesture-ergonomic-office-chair"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1174",
+      "category": "office-ergonomics",
+      "familyId": "steelcase-leap-v2",
+      "query": "Steelcase Leap V2 Chair",
+      "offer": {
+        "title": "Steelcase Amia Ergonomic Task Chair",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 899,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/steelcase-amia-ergonomic-task-chair"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1175",
+      "category": "office-ergonomics",
+      "familyId": "steelcase-leap-v2",
+      "query": "Steelcase Leap V2 Chair",
+      "offer": {
+        "title": "Steelcase Leap V2 Ergonomic Office Chair Black Fabric 46216179 - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 965.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/steelcase-leap-v2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "OFFI-1176",
+      "category": "office-ergonomics",
+      "familyId": "steelcase-leap-v2",
+      "query": "Steelcase Leap V2 Chair",
+      "offer": {
+        "title": "Steelcase Leap V2 Ergonomic Office Chair Black Fabric 46216179 - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 549,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/steelcase-leap-v2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "OFFI-1177",
+      "category": "office-ergonomics",
+      "familyId": "steelcase-leap-v2",
+      "query": "Steelcase Leap V2 Chair",
+      "offer": {
+        "title": "Steelcase Leap V2 Ergonomic Office Chair Black Fabric 46216179",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 1385.01,
+        "shippingUsd": 0,
+        "originalPriceUsd": 1986.58,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 1315.06,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/steelcase-leap-v2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "OFFI-1178",
+      "category": "office-ergonomics",
+      "familyId": "steelcase-leap-v2",
+      "query": "Steelcase Leap V2 Chair",
+      "offer": {
+        "title": "Steelcase Leap V2 Ergonomic Office Chair Black Fabric 46216179 - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 301.95,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30001177"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "OFFI-1179",
+      "category": "office-ergonomics",
+      "familyId": "steelcase-leap-v2",
+      "query": "Steelcase Leap V2 Chair",
+      "offer": {
+        "title": "Steelcase Leap V2 Value Bundle with Tempered Glass Chair Mat",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 1349,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/steelcase-leap-v2-value-bundle-with-tempered-gla"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "OFFI-1180",
+      "category": "office-ergonomics",
+      "familyId": "steelcase-leap-v2",
+      "query": "Steelcase Leap V2 Chair",
+      "offer": {
+        "title": "Steelcase Solo Sit-to-Stand Standing Desk",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 799,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/steelcase-solo-sit-to-stand-standing-desk"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "OFFI-1181",
+      "category": "office-ergonomics",
+      "familyId": "logitech-mx-master-3s",
+      "query": "Logitech MX Master 3S",
+      "offer": {
+        "title": "Logitech MX Master 3S Wireless Performance Mouse 910-006556 Graphite",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 89.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/logitech-mx-master-3s-wireless-performance-mouse"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "OFFI-1182",
+      "category": "office-ergonomics",
+      "familyId": "logitech-mx-master-3s",
+      "query": "Logitech MX Master 3S Wireless Mouse",
+      "offer": {
+        "title": "Logitech MX Master 3S Ergonomic Wireless Mouse Compatible with Windows & Mac",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 99.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/logitech-mx-master-3s-ergonomic-wireless-mouse-c"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "OFFI-1183",
+      "category": "office-ergonomics",
+      "familyId": "logitech-mx-master-3s",
+      "query": "Logitech MX Master 3S refurbished",
+      "offer": {
+        "title": "Logitech MX Master 3S Wireless Mouse - Factory Refurbished",
+        "merchant": "Logitech Official Outlet",
+        "merchantDomain": "logitech.com",
+        "itemPriceUsd": 64.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.logitech.com/p/logitech-mx-master-3s"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "OFFI-1184",
+      "category": "office-ergonomics",
+      "familyId": "logitech-mx-master-3s",
+      "query": "Logitech MX Master 3S",
+      "offer": {
+        "title": "Logi Bolt USB Receiver Dongle Only for Logitech MX Master 3S",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 14.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001183"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1185",
+      "category": "office-ergonomics",
+      "familyId": "logitech-mx-master-3s",
+      "query": "Logitech MX Master 3S",
+      "offer": {
+        "title": "Hard Travel Carrying Case Only for Logitech MX Master 3S Mouse",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 15.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001184"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1186",
+      "category": "office-ergonomics",
+      "familyId": "logitech-mx-master-3s",
+      "query": "Logitech MX Master 3S",
+      "offer": {
+        "title": "PTFE Replacement Mouse Feet Skates & Grip Tape for MX Master 3S",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 11.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001185"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1187",
+      "category": "office-ergonomics",
+      "familyId": "logitech-mx-master-3s",
+      "query": "Logitech MX Master 3S",
+      "offer": {
+        "title": "Logitech MX Master 3S Wireless Performance Mouse 910-006556 Graphite",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 16.2,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/logitech-mx-master-3s"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "OFFI-1188",
+      "category": "office-ergonomics",
+      "familyId": "logitech-mx-master-3s",
+      "query": "Logitech MX Master 3S",
+      "offer": {
+        "title": "Logitech MX Master 3 Advanced Wireless Mouse",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 79.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/logitech-mx-master-3-advanced-wireless-mouse"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1189",
+      "category": "office-ergonomics",
+      "familyId": "logitech-mx-master-3s",
+      "query": "Logitech MX Master 3S",
+      "offer": {
+        "title": "Logitech MX Anywhere 3S Compact Wireless Mouse",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 69.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/logitech-mx-anywhere-3s-compact-wireless-mouse"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1190",
+      "category": "office-ergonomics",
+      "familyId": "logitech-mx-master-3s",
+      "query": "Logitech MX Master 3S",
+      "offer": {
+        "title": "Logitech MX Vertical Ergonomic Wireless Mouse",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 89.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/logitech-mx-vertical-ergonomic-wireless-mouse"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1191",
+      "category": "office-ergonomics",
+      "familyId": "logitech-mx-master-3s",
+      "query": "Logitech MX Master 3S",
+      "offer": {
+        "title": "Logitech MX Master 3S Wireless Performance Mouse 910-006556 Graphite - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 75.59,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/logitech-mx-master-3s"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "OFFI-1192",
+      "category": "office-ergonomics",
+      "familyId": "logitech-mx-master-3s",
+      "query": "Logitech MX Master 3S",
+      "offer": {
+        "title": "Logitech MX Master 3S Wireless Performance Mouse 910-006556 Graphite - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 64.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/logitech-mx-master-3s"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "OFFI-1193",
+      "category": "office-ergonomics",
+      "familyId": "logitech-mx-master-3s",
+      "query": "Logitech MX Master 3S refurbished",
+      "offer": {
+        "title": "Logitech MX Master 3S Wireless Mouse - Factory Refurbished (Save 35% off MSRP!)",
+        "merchant": "Logitech Outlet",
+        "merchantDomain": "logitech.com",
+        "itemPriceUsd": 64.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 99.99,
+        "claimedDiscountPct": 35,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.logitech.com/deal/logitech-mx-master-3s"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "OFFI-1194",
+      "category": "office-ergonomics",
+      "familyId": "logitech-mx-master-3s",
+      "query": "Logitech MX Master 3S",
+      "offer": {
+        "title": "Logitech MX Keys S Combo Keyboard and Mouse Bundle with MX Master 3S",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/logitech-mx-keys-s-combo-keyboard-and-mouse-bund"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "OFFI-1195",
+      "category": "office-ergonomics",
+      "familyId": "logitech-mx-master-3s",
+      "query": "Logitech MX Master 3S",
+      "offer": {
+        "title": "Logitech Brio 4K Ultra HD Pro Webcam",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 149.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/logitech-brio-4k-ultra-hd-pro-webcam"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "OFFI-1196",
+      "category": "office-ergonomics",
+      "familyId": "keychron-q1-max",
+      "query": "Keychron Q1 Max Mechanical Keyboard",
+      "offer": {
+        "title": "Keychron Q1 Max QMK/VIA Wireless Custom Mechanical Keyboard Fully Assembled Carbon Black",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 199,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/keychron-q1-max-qmk-via-wireless-custom-mechanic"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "OFFI-1197",
+      "category": "office-ergonomics",
+      "familyId": "keychron-q1-max",
+      "query": "Keychron Q1 Max",
+      "offer": {
+        "title": "Keychron Q1 Max 75% Aluminum Wireless Mechanical Keyboard Compatible with Mac & Windows",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 209,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/keychron-q1-max-75-aluminum-wireless-mechanical-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "OFFI-1198",
+      "category": "office-ergonomics",
+      "familyId": "keychron-q1-max",
+      "query": "Keychron Q1 Max Mechanical Keyboard refurbished",
+      "offer": {
+        "title": "Keychron Q1 Max Mechanical Keyboard - Official Refurbished",
+        "merchant": "Keychron Official Outlet",
+        "merchantDomain": "keychron.com",
+        "itemPriceUsd": 149,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.keychron.com/p/keychron-q1-max"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "OFFI-1199",
+      "category": "office-ergonomics",
+      "familyId": "keychron-q1-max",
+      "query": "Keychron Q1 Max Mechanical Keyboard",
+      "offer": {
+        "title": "Double-Shot PBT Replacement Keycaps Set for Keychron Q1 Max",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 39,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001198"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1200",
+      "category": "office-ergonomics",
+      "familyId": "keychron-q1-max",
+      "query": "Keychron Q1 Max Mechanical Keyboard",
+      "offer": {
+        "title": "Walnut Wood Palm Wrist Rest Only for Keychron Q1 Max 75%",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 29,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001199"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1201",
+      "category": "office-ergonomics",
+      "familyId": "keychron-q1-max",
+      "query": "Keychron Q1 Max Mechanical Keyboard",
+      "offer": {
+        "title": "Keychron Q1 Pro QMK/VIA Bluetooth Mechanical Keyboard",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 179,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20001200?_skw=Keychron%20Q1%20Max%20Mechanical%20Keyboard"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1202",
+      "category": "office-ergonomics",
+      "familyId": "keychron-q1-max",
+      "query": "Keychron Q1 Max Mechanical Keyboard",
+      "offer": {
+        "title": "Keychron V1 Max 75% Wireless Mechanical Keyboard",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 94,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/keychron-v1-max-75-wireless-mechanical-keyboard"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1203",
+      "category": "office-ergonomics",
+      "familyId": "keychron-q1-max",
+      "query": "Keychron Q1 Max Mechanical Keyboard",
+      "offer": {
+        "title": "Keychron Q2 Max 65% Wireless Mechanical Keyboard",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 199,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/keychron-q2-max-65-wireless-mechanical-keyboard"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1204",
+      "category": "office-ergonomics",
+      "familyId": "keychron-q1-max",
+      "query": "Keychron Q1 Max Mechanical Keyboard",
+      "offer": {
+        "title": "Keychron Q1 Max QMK/VIA Wireless Custom Mechanical Keyboard Fully Assembled Carbon Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 167.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/keychron-q1-max"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "OFFI-1205",
+      "category": "office-ergonomics",
+      "familyId": "keychron-q1-max",
+      "query": "Keychron Q1 Max Mechanical Keyboard",
+      "offer": {
+        "title": "Keychron Q1 Max QMK/VIA Wireless Custom Mechanical Keyboard Fully Assembled Carbon Black - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 149,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/keychron-q1-max"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "OFFI-1206",
+      "category": "office-ergonomics",
+      "familyId": "keychron-q1-max",
+      "query": "Keychron Q1 Max Mechanical Keyboard",
+      "offer": {
+        "title": "Keychron Q1 Max QMK/VIA Wireless Custom Mechanical Keyboard Fully Assembled Carbon Black",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 216.81,
+        "shippingUsd": 0,
+        "originalPriceUsd": 310.98,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 205.86,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/keychron-q1-max"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "OFFI-1207",
+      "category": "office-ergonomics",
+      "familyId": "keychron-q1-max",
+      "query": "Keychron Q1 Max Mechanical Keyboard",
+      "offer": {
+        "title": "Keychron Q1 Max QMK/VIA Wireless Custom Mechanical Keyboard Fully Assembled Carbon Black - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 81.95,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30001206"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "OFFI-1208",
+      "category": "office-ergonomics",
+      "familyId": "keychron-q1-max",
+      "query": "Keychron Q1 Max Mechanical Keyboard",
+      "offer": {
+        "title": "Keychron Q1 Max Barebone Knob Kit (No Switches, No Keycaps Included)",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 179,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/keychron-q1-max-barebone-knob-kit-no-switches-no"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "bare_or_missing_core_for_complete",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "OFFI-1209",
+      "category": "office-ergonomics",
+      "familyId": "keychron-q1-max",
+      "query": "Keychron Q1 Max Mechanical Keyboard",
+      "offer": {
+        "title": "Keychron M3 Mini 4K Wireless Mouse",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 69,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/keychron-m3-mini-4k-wireless-mouse"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "OFFI-1210",
+      "category": "office-ergonomics",
+      "familyId": "flexispot-e7",
+      "query": "FlexiSpot E7 Standing Desk",
+      "offer": {
+        "title": "FlexiSpot E7 Dual-Motor Standing Desk 55x28 Bamboo Desktop Complete Desk",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 399.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/flexispot-e7-dual-motor-standing-desk-55x28-bamb"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "OFFI-1211",
+      "category": "office-ergonomics",
+      "familyId": "flexispot-e7",
+      "query": "FlexiSpot E7 Standing Desk 55x28",
+      "offer": {
+        "title": "FlexiSpot E7 Electric Height Adjustable Standing Desk with 48x24 Chipboard Top",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 409.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/flexispot-e7-electric-height-adjustable-standing"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "OFFI-1212",
+      "category": "office-ergonomics",
+      "familyId": "flexispot-e7",
+      "query": "FlexiSpot E7 Standing Desk refurbished",
+      "offer": {
+        "title": "FlexiSpot E7 Standing Desk Complete - Official Refurbished",
+        "merchant": "FlexiSpot Official Outlet",
+        "merchantDomain": "flexispot.com",
+        "itemPriceUsd": 299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.flexispot.com/p/flexispot-e7"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "OFFI-1213",
+      "category": "office-ergonomics",
+      "familyId": "flexispot-e7",
+      "query": "FlexiSpot E7 Standing Desk",
+      "offer": {
+        "title": "Under-Desk Cable Management Tray Only for FlexiSpot E7 Desk",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 39.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001212"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1214",
+      "category": "office-ergonomics",
+      "familyId": "flexispot-e7",
+      "query": "FlexiSpot E7 Standing Desk",
+      "offer": {
+        "title": "Anti-Fatigue Standing Mat Only for FlexiSpot E7",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 44.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001213"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1215",
+      "category": "office-ergonomics",
+      "familyId": "flexispot-e7",
+      "query": "FlexiSpot E7 Standing Desk",
+      "offer": {
+        "title": "FlexiSpot E7 Dual-Motor Standing Desk 55x28 Bamboo Desktop Complete Desk",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 72,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/flexispot-e7"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "OFFI-1216",
+      "category": "office-ergonomics",
+      "familyId": "flexispot-e7",
+      "query": "FlexiSpot E7 Standing Desk",
+      "offer": {
+        "title": "FlexiSpot E7 Pro C-Frame Standing Desk Complete",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 549.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/flexispot-e7-pro-c-frame-standing-desk-complete"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1217",
+      "category": "office-ergonomics",
+      "familyId": "flexispot-e7",
+      "query": "FlexiSpot E7 Standing Desk",
+      "offer": {
+        "title": "FlexiSpot E7 Plus 4-Leg Standing Desk",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 699.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/flexispot-e7-plus-4-leg-standing-desk"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1218",
+      "category": "office-ergonomics",
+      "familyId": "flexispot-e7",
+      "query": "FlexiSpot E7 Standing Desk",
+      "offer": {
+        "title": "FlexiSpot E5 Dual-Motor Standing Desk",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 329.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/flexispot-e5-dual-motor-standing-desk"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1219",
+      "category": "office-ergonomics",
+      "familyId": "flexispot-e7",
+      "query": "FlexiSpot E7 Standing Desk",
+      "offer": {
+        "title": "FlexiSpot E7 Dual-Motor Standing Desk 55x28 Bamboo Desktop Complete Desk - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 335.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/flexispot-e7"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "OFFI-1220",
+      "category": "office-ergonomics",
+      "familyId": "flexispot-e7",
+      "query": "FlexiSpot E7 Standing Desk",
+      "offer": {
+        "title": "FlexiSpot E7 Dual-Motor Standing Desk 55x28 Bamboo Desktop Complete Desk - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/flexispot-e7"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "OFFI-1221",
+      "category": "office-ergonomics",
+      "familyId": "flexispot-e7",
+      "query": "FlexiSpot E7 Standing Desk refurbished",
+      "offer": {
+        "title": "FlexiSpot E7 Standing Desk Complete - Official Refurbished (Save 40% off MSRP!)",
+        "merchant": "FlexiSpot Outlet",
+        "merchantDomain": "flexispot.com",
+        "itemPriceUsd": 299.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 499.99,
+        "claimedDiscountPct": 40,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.flexispot.com/deal/flexispot-e7"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "OFFI-1222",
+      "category": "office-ergonomics",
+      "familyId": "flexispot-e7",
+      "query": "FlexiSpot E7 Standing Desk",
+      "offer": {
+        "title": "FlexiSpot E7 Standing Desk Frame Only (Legs Only, Desktop Not Included)",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 279.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/flexispot-e7-standing-desk-frame-only-legs-only-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "bare_or_missing_core_for_complete",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "OFFI-1223",
+      "category": "office-ergonomics",
+      "familyId": "flexispot-e7",
+      "query": "FlexiSpot E7 Standing Desk",
+      "offer": {
+        "title": "FlexiSpot C7 Ergonomic Mesh Office Chair",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 359.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/flexispot-c7-ergonomic-mesh-office-chair"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "OFFI-1224",
+      "category": "office-ergonomics",
+      "familyId": "brother-hl-l2460dw",
+      "query": "Brother HL-L2460DW Laser Printer",
+      "offer": {
+        "title": "Brother HL-L2460DW Wireless Compact Monochrome Laser Printer with Duplex Printing",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 139.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/brother-hl-l2460dw-wireless-compact-monochrome-l"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "OFFI-1225",
+      "category": "office-ergonomics",
+      "familyId": "brother-hl-l2460dw",
+      "query": "Brother HL-L2460DW",
+      "offer": {
+        "title": "Brother HL-L2460DW Black & White Laser Printer",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 149.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/brother-hl-l2460dw-black-white-laser-printer"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "OFFI-1226",
+      "category": "office-ergonomics",
+      "familyId": "brother-hl-l2460dw",
+      "query": "Brother HL-L2460DW Laser Printer refurbished",
+      "offer": {
+        "title": "Brother HL-L2460DW Laser Printer - Manufacturer Refurbished",
+        "merchant": "Brother Official Outlet",
+        "merchantDomain": "brother.com",
+        "itemPriceUsd": 99.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.brother.com/p/brother-hl-l2460dw"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "OFFI-1227",
+      "category": "office-ergonomics",
+      "familyId": "brother-hl-l2460dw",
+      "query": "Brother HL-L2460DW Laser Printer",
+      "offer": {
+        "title": "Brother TN830XL High Yield Black Toner Cartridge for HL-L2460DW",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 69.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001226"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1228",
+      "category": "office-ergonomics",
+      "familyId": "brother-hl-l2460dw",
+      "query": "Brother HL-L2460DW Laser Printer",
+      "offer": {
+        "title": "Brother DR830 Replacement Drum Unit for HL-L2460DW Laser Printer",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 89.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001227"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1229",
+      "category": "office-ergonomics",
+      "familyId": "brother-hl-l2460dw",
+      "query": "Brother HL-L2460DW Laser Printer",
+      "offer": {
+        "title": "Brother HL-L2350DW Compact Monochrome Laser Printer",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 149.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "HL-L2350DW",
+        "rawProductUrl": "https://www.target.com/p/brother-hl-l2350dw-compact-monochrome-laser-prin"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1230",
+      "category": "office-ergonomics",
+      "familyId": "brother-hl-l2460dw",
+      "query": "Brother HL-L2460DW Laser Printer",
+      "offer": {
+        "title": "Brother HL-L2405W Wireless Monochrome Laser Printer",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 119.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "HL-L2405W",
+        "rawProductUrl": "https://www.target.com/p/brother-hl-l2405w-wireless-monochrome-laser-prin"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1231",
+      "category": "office-ergonomics",
+      "familyId": "brother-hl-l2460dw",
+      "query": "Brother HL-L2460DW Laser Printer",
+      "offer": {
+        "title": "Brother MFC-L2820DW Wireless All-in-One Laser Printer",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 229.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "MFC-L2820DW",
+        "rawProductUrl": "https://www.target.com/p/brother-mfc-l2820dw-wireless-all-in-one-laser-pr"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1232",
+      "category": "office-ergonomics",
+      "familyId": "brother-hl-l2460dw",
+      "query": "Brother HL-L2460DW Laser Printer",
+      "offer": {
+        "title": "Brother HL-L2460DW Wireless Compact Monochrome Laser Printer with Duplex Printing - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 117.59,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/brother-hl-l2460dw"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "OFFI-1233",
+      "category": "office-ergonomics",
+      "familyId": "brother-hl-l2460dw",
+      "query": "Brother HL-L2460DW Laser Printer",
+      "offer": {
+        "title": "Brother HL-L2460DW Wireless Compact Monochrome Laser Printer with Duplex Printing - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 99.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/brother-hl-l2460dw"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "OFFI-1234",
+      "category": "office-ergonomics",
+      "familyId": "brother-hl-l2460dw",
+      "query": "Brother HL-L2460DW Laser Printer",
+      "offer": {
+        "title": "Brother HL-L2460DW Wireless Compact Monochrome Laser Printer with Duplex Printing",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 158.39,
+        "shippingUsd": 0,
+        "originalPriceUsd": 227.19,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 150.39,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/brother-hl-l2460dw"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "OFFI-1235",
+      "category": "office-ergonomics",
+      "familyId": "brother-hl-l2460dw",
+      "query": "Brother HL-L2460DW Laser Printer",
+      "offer": {
+        "title": "Brother HL-L2460DW Wireless Compact Monochrome Laser Printer with Duplex Printing - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 54.99,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30001234"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "OFFI-1236",
+      "category": "office-ergonomics",
+      "familyId": "brother-hl-l2460dw",
+      "query": "Brother HL-L2460DW Laser Printer",
+      "offer": {
+        "title": "Brother HL-L2460DW Starter Bundle with 2x Extra TN830 Toner Cartridges",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 249.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/brother-hl-l2460dw-starter-bundle-with-2x-extra-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "OFFI-1237",
+      "category": "office-ergonomics",
+      "familyId": "brother-hl-l2460dw",
+      "query": "Brother HL-L2460DW Laser Printer",
+      "offer": {
+        "title": "Brother P-Touch PTD220 Home/Office Label Maker",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 39.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/brother-p-touch-ptd220-home-office-label-maker"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "OFFI-1238",
+      "category": "office-ergonomics",
+      "familyId": "benq-screenbar-halo",
+      "query": "BenQ ScreenBar Halo",
+      "offer": {
+        "title": "BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 159,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/benq-screenbar-halo-led-monitor-light-bar-with-w"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "OFFI-1239",
+      "category": "office-ergonomics",
+      "familyId": "benq-screenbar-halo",
+      "query": "BenQ ScreenBar Halo Monitor Light Bar",
+      "offer": {
+        "title": "BenQ ScreenBar Halo Asymmetric Front & Backlight Monitor Light Bar",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 169,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/benq-screenbar-halo-asymmetric-front-backlight-m"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "OFFI-1240",
+      "category": "office-ergonomics",
+      "familyId": "benq-screenbar-halo",
+      "query": "BenQ ScreenBar Halo refurbished",
+      "offer": {
+        "title": "BenQ ScreenBar Halo Light Bar - Official Refurbished",
+        "merchant": "BenQ Official Outlet",
+        "merchantDomain": "benq.com",
+        "itemPriceUsd": 119,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.benq.com/p/benq-screenbar-halo"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "OFFI-1241",
+      "category": "office-ergonomics",
+      "familyId": "benq-screenbar-halo",
+      "query": "BenQ ScreenBar Halo",
+      "offer": {
+        "title": "Webcam Accessory Mount Clip Only for BenQ ScreenBar Halo",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 19.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001240"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1242",
+      "category": "office-ergonomics",
+      "familyId": "benq-screenbar-halo",
+      "query": "BenQ ScreenBar Halo",
+      "offer": {
+        "title": "Replacement Wireless Controller Only for BenQ ScreenBar Halo",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 39,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001241"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "OFFI-1243",
+      "category": "office-ergonomics",
+      "familyId": "benq-screenbar-halo",
+      "query": "BenQ ScreenBar Halo",
+      "offer": {
+        "title": "BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 28.62,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/benq-screenbar-halo"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "OFFI-1244",
+      "category": "office-ergonomics",
+      "familyId": "benq-screenbar-halo",
+      "query": "BenQ ScreenBar Halo",
+      "offer": {
+        "title": "BenQ ScreenBar Pro LED Monitor Light Bar with Motion Sensor",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 139,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20001243?_skw=BenQ%20ScreenBar%20Halo"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1245",
+      "category": "office-ergonomics",
+      "familyId": "benq-screenbar-halo",
+      "query": "BenQ ScreenBar Halo",
+      "offer": {
+        "title": "BenQ ScreenBar Plus LED Monitor Light Bar with Wired Dial",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 129,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/benq-screenbar-plus-led-monitor-light-bar-with-w"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1246",
+      "category": "office-ergonomics",
+      "familyId": "benq-screenbar-halo",
+      "query": "BenQ ScreenBar Halo",
+      "offer": {
+        "title": "BenQ ScreenBar e-Reading Lamp LED Monitor Light",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 109,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/benq-screenbar-e-reading-lamp-led-monitor-light"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "OFFI-1247",
+      "category": "office-ergonomics",
+      "familyId": "benq-screenbar-halo",
+      "query": "BenQ ScreenBar Halo",
+      "offer": {
+        "title": "BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 133.56,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/benq-screenbar-halo"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "OFFI-1248",
+      "category": "office-ergonomics",
+      "familyId": "benq-screenbar-halo",
+      "query": "BenQ ScreenBar Halo",
+      "offer": {
+        "title": "BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 119,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/benq-screenbar-halo"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "OFFI-1249",
+      "category": "office-ergonomics",
+      "familyId": "benq-screenbar-halo",
+      "query": "BenQ ScreenBar Halo refurbished",
+      "offer": {
+        "title": "BenQ ScreenBar Halo Light Bar - Official Refurbished (Save 34% off MSRP!)",
+        "merchant": "BenQ Outlet",
+        "merchantDomain": "benq.com",
+        "itemPriceUsd": 119,
+        "shippingUsd": 0,
+        "originalPriceUsd": 179,
+        "claimedDiscountPct": 34,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.benq.com/deal/benq-screenbar-halo"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "OFFI-1250",
+      "category": "office-ergonomics",
+      "familyId": "benq-screenbar-halo",
+      "query": "BenQ ScreenBar Halo",
+      "offer": {
+        "title": "BenQ ScreenBar Halo Value Bundle with Webcam Accessory & Desk Mat",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 209,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/benq-screenbar-halo-value-bundle-with-webcam-acc"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "OFFI-1251",
+      "category": "office-ergonomics",
+      "familyId": "benq-screenbar-halo",
+      "query": "BenQ ScreenBar Halo",
+      "offer": {
+        "title": "BenQ PD2705U 27-Inch 4K Designer Monitor",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 499,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/benq-pd2705u-27-inch-4k-designer-monitor"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    }
+  ]
+}

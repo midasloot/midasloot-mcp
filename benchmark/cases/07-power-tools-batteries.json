@@ -1,0 +1,1926 @@
+{
+  "schemaVersion": "1.0.0",
+  "category": "power-tools-batteries",
+  "categoryLabel": "Power Tools & Batteries",
+  "caseCount": 98,
+  "cases": [
+    {
+      "id": "POWE-0665",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT DCD996P2 Hammer Drill Kit",
+      "offer": {
+        "title": "DEWALT 20V MAX XR 1/2-In Hammer Drill Kit DCD996P2 with 2x 5.0Ah Batteries and Charger",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 249,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/dewalt-20v-max-xr-1-2-in-hammer-drill-kit-dcd996"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "POWE-0666",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT 20V MAX XR Hammer Drill Kit DCD996P2",
+      "offer": {
+        "title": "DEWALT DCD996P2 20V MAX Brushless 3-Speed Hammer Drill Driver Kit",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 259,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/dewalt-dcd996p2-20v-max-brushless-3-speed-hammer"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "POWE-0667",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT DCD996P2 Hammer Drill Kit refurbished",
+      "offer": {
+        "title": "DEWALT DCD996P2 20V MAX XR Hammer Drill Kit - Factory Refurbished",
+        "merchant": "DeWalt Official Outlet",
+        "merchantDomain": "dewalt.com",
+        "itemPriceUsd": 179,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.dewalt.com/p/dewalt-dcd996"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "POWE-0668",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT DCD996P2 Hammer Drill Kit",
+      "offer": {
+        "title": "DEWALT DCB205-2 20V MAX 5.0Ah Replacement Battery 2-Pack for DCD996",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 119,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000667"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "POWE-0669",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT DCD996P2 Hammer Drill Kit",
+      "offer": {
+        "title": "DEWALT 40-Piece Impact Ready Drill Bit Set for DCD996",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000668"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "POWE-0670",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT DCD996P2 Hammer Drill Kit",
+      "offer": {
+        "title": "Replacement Side Handle Only for DEWALT DCD996 Hammer Drill",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 18.5,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000669"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "POWE-0671",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT DCD996P2 Hammer Drill Kit",
+      "offer": {
+        "title": "DEWALT 20V MAX XR 1/2-In Hammer Drill Kit DCD996P2 with 2x 5.0Ah Batteries and Charger",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 44.82,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/dewalt-dcd996"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "POWE-0672",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT DCD996P2 Hammer Drill Kit",
+      "offer": {
+        "title": "DEWALT 20V MAX XR FLEXVOLT ADVANTAGE Hammer Drill DCD999B",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 199,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "DCD999B",
+        "rawProductUrl": "https://www.ebay.com/itm/20000671?_skw=DEWALT%20DCD996P2%20Hammer%20Drill%20Kit"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0673",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT DCD996P2 Hammer Drill Kit",
+      "offer": {
+        "title": "DEWALT 20V MAX XR Compact Hammer Drill DCD805B",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 149,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "DCD805B",
+        "rawProductUrl": "https://www.costco.com/p/dewalt-20v-max-xr-compact-hammer-drill-dcd805b"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0674",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT DCD996P2 Hammer Drill Kit",
+      "offer": {
+        "title": "DEWALT 20V MAX Cordless Drill Driver Kit DCD771C2",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "DCD771C2",
+        "rawProductUrl": "https://www.costco.com/p/dewalt-20v-max-cordless-drill-driver-kit-dcd771c"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0675",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT DCD996P2 Hammer Drill Kit",
+      "offer": {
+        "title": "DEWALT 20V MAX XR 1/2-In Hammer Drill Kit DCD996P2 with 2x 5.0Ah Batteries and Charger - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 209.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/dewalt-dcd996"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "POWE-0676",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT DCD996P2 Hammer Drill Kit",
+      "offer": {
+        "title": "DEWALT 20V MAX XR 1/2-In Hammer Drill Kit DCD996P2 with 2x 5.0Ah Batteries and Charger - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 179,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/dewalt-dcd996"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "POWE-0677",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT DCD996P2 Hammer Drill Kit refurbished",
+      "offer": {
+        "title": "DEWALT DCD996P2 20V MAX XR Hammer Drill Kit - Factory Refurbished (Save 40% off MSRP!)",
+        "merchant": "DeWalt Outlet",
+        "merchantDomain": "dewalt.com",
+        "itemPriceUsd": 179,
+        "shippingUsd": 0,
+        "originalPriceUsd": 299,
+        "claimedDiscountPct": 40,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.dewalt.com/deal/dewalt-dcd996"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "POWE-0678",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT DCD996P2 Hammer Drill Kit",
+      "offer": {
+        "title": "DEWALT 20V MAX XR 1/2-In Hammer Drill DCD996B (Tool Only / Bare Tool, Battery & Charger Not Included)",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 159,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/dewalt-20v-max-xr-1-2-in-hammer-drill-dcd996b-to"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "bare_or_missing_core_for_complete",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "POWE-0679",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT DCD996B Bare Tool",
+      "offer": {
+        "title": "DEWALT DCD996P2 20V MAX XR Hammer Drill Kit with 2x 5.0Ah Batteries and Charger",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 299,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/dewalt-dcd996p2-20v-max-xr-hammer-drill-kit-with"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "kit_for_bare_tool",
+      "notes": "Full battery kit offered when user explicitly queried bare tool only"
+    },
+    {
+      "id": "POWE-0680",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcd996",
+      "query": "DEWALT DCD996P2 Hammer Drill Kit",
+      "offer": {
+        "title": "DEWALT 20V MAX Jobsite Bluetooth Speaker DCR010",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/dewalt-20v-max-jobsite-bluetooth-speaker-dcr010"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "POWE-0681",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcf850",
+      "query": "DEWALT DCF850P1 Impact Driver Kit",
+      "offer": {
+        "title": "DEWALT ATOMIC 20V MAX 1/4-In Brushless Impact Driver Kit DCF850P1 with 5.0Ah Battery",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 169,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/dewalt-atomic-20v-max-1-4-in-brushless-impact-dr"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "POWE-0682",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcf850",
+      "query": "DEWALT 20V MAX Atomic Impact Driver Kit DCF850P1",
+      "offer": {
+        "title": "DEWALT DCF850P1 20V MAX Compact Impact Driver Kit with Battery and Charger",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 179,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/dewalt-dcf850p1-20v-max-compact-impact-driver-ki"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "POWE-0683",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcf850",
+      "query": "DEWALT DCF850P1 Impact Driver Kit refurbished",
+      "offer": {
+        "title": "DEWALT DCF850P1 Impact Driver Kit - Factory Refurbished",
+        "merchant": "DeWalt Official Outlet",
+        "merchantDomain": "dewalt.com",
+        "itemPriceUsd": 119,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.dewalt.com/p/dewalt-dcf850"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "POWE-0684",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcf850",
+      "query": "DEWALT DCF850P1 Impact Driver Kit",
+      "offer": {
+        "title": "Belt Clip Hook and Bit Holder Replacement for DEWALT DCF850",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 9.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000683"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "POWE-0685",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcf850",
+      "query": "DEWALT DCF850P1 Impact Driver Kit",
+      "offer": {
+        "title": "Hard Carrying Case Only Compatible with DEWALT DCF850 Impact Driver",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 29.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000684"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "POWE-0686",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcf850",
+      "query": "DEWALT DCF850P1 Impact Driver Kit",
+      "offer": {
+        "title": "DEWALT 20V MAX XR Impact Driver DCF845B",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 129,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "DCF845B",
+        "rawProductUrl": "https://www.homedepot.com/p/dewalt-20v-max-xr-impact-driver-dcf845b"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0687",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcf850",
+      "query": "DEWALT DCF850P1 Impact Driver Kit",
+      "offer": {
+        "title": "DEWALT 20V MAX XR 3-Speed Impact Driver DCF887B",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 119,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "DCF887B",
+        "rawProductUrl": "https://www.homedepot.com/p/dewalt-20v-max-xr-3-speed-impact-driver-dcf887b"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0688",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcf850",
+      "query": "DEWALT DCF850P1 Impact Driver Kit",
+      "offer": {
+        "title": "DEWALT 20V MAX XR High-Torque Impact Driver DCF860B",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 179,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "DCF860B",
+        "rawProductUrl": "https://www.homedepot.com/p/dewalt-20v-max-xr-high-torque-impact-driver-dcf8"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0689",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcf850",
+      "query": "DEWALT DCF850P1 Impact Driver Kit",
+      "offer": {
+        "title": "DEWALT ATOMIC 20V MAX 1/4-In Brushless Impact Driver Kit DCF850P1 with 5.0Ah Battery - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 141.96,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/dewalt-dcf850"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "POWE-0690",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcf850",
+      "query": "DEWALT DCF850P1 Impact Driver Kit",
+      "offer": {
+        "title": "DEWALT ATOMIC 20V MAX 1/4-In Brushless Impact Driver Kit DCF850P1 with 5.0Ah Battery - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 119,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/dewalt-dcf850"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "POWE-0691",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcf850",
+      "query": "DEWALT DCF850P1 Impact Driver Kit",
+      "offer": {
+        "title": "DEWALT ATOMIC 20V MAX 1/4-In Brushless Impact Driver Kit DCF850P1 with 5.0Ah Battery",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 197.01,
+        "shippingUsd": 0,
+        "originalPriceUsd": 282.58,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 187.06,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/dewalt-dcf850"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "POWE-0692",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcf850",
+      "query": "DEWALT DCF850P1 Impact Driver Kit",
+      "offer": {
+        "title": "DEWALT ATOMIC 20V MAX 1/4-In Brushless Impact Driver Kit DCF850P1 with 5.0Ah Battery - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 65.45,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000691"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "POWE-0693",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcf850",
+      "query": "DEWALT DCF850P1 Impact Driver Kit",
+      "offer": {
+        "title": "DEWALT ATOMIC 20V MAX Impact Driver DCF850B (Bare Tool Only, No Battery)",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/dewalt-atomic-20v-max-impact-driver-dcf850b-bare"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "bare_or_missing_core_for_complete",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "POWE-0694",
+      "category": "power-tools-batteries",
+      "familyId": "dewalt-dcf850",
+      "query": "DEWALT DCF850P1 Impact Driver Kit",
+      "offer": {
+        "title": "DEWALT 20V MAX Heated Jacket Kit DCHJ090BD1",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 199,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/dewalt-20v-max-heated-jacket-kit-dchj090bd1"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "POWE-0695",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2904",
+      "query": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22",
+      "offer": {
+        "title": "Milwaukee M18 FUEL 18V 1/2-In Hammer Drill Kit 2904-22 with Two XC5.0 Batteries",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 249,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/milwaukee-m18-fuel-18v-1-2-in-hammer-drill-kit-2"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "POWE-0696",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2904",
+      "query": "Milwaukee 2904-22 M18 FUEL Hammer Drill Kit",
+      "offer": {
+        "title": "Milwaukee 2904-22 M18 FUEL Brushless Hammer Drill Driver Kit with Charger",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 259,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/milwaukee-2904-22-m18-fuel-brushless-hammer-dril"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "POWE-0697",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2904",
+      "query": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22 refurbished",
+      "offer": {
+        "title": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22 - Factory Refurbished",
+        "merchant": "Milwaukee Official Outlet",
+        "merchantDomain": "milwaukee.com",
+        "itemPriceUsd": 185,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.milwaukee.com/p/milwaukee-2904"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "POWE-0698",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2904",
+      "query": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22",
+      "offer": {
+        "title": "Milwaukee PACKOUT Organizer Hard Case Only for 2904-20 Hammer Drill",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 59.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000697"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "POWE-0699",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2904",
+      "query": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22",
+      "offer": {
+        "title": "Milwaukee M18 Rapid Charger Only for 2904-22 Batteries",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 69,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000698"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "POWE-0700",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2904",
+      "query": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22",
+      "offer": {
+        "title": "Milwaukee M18 FUEL 18V 1/2-In Hammer Drill Kit 2904-22 with Two XC5.0 Batteries",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 44.82,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/milwaukee-2904"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "POWE-0701",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2904",
+      "query": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22",
+      "offer": {
+        "title": "Milwaukee M18 FUEL Gen 3 Hammer Drill 2804-20",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 149,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "2804-20",
+        "rawProductUrl": "https://www.rei.com/product/milwaukee-m18-fuel-gen-3-hammer-drill-2804-20"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0702",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2904",
+      "query": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22",
+      "offer": {
+        "title": "Milwaukee M12 FUEL 1/2-In Hammer Drill 3404-20",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 129,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "3404-20",
+        "rawProductUrl": "https://www.rei.com/product/milwaukee-m12-fuel-1-2-in-hammer-drill-3404-20"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0703",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2904",
+      "query": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22",
+      "offer": {
+        "title": "Milwaukee M18 Brushed Compact Drill Driver 2606-20",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "2606-20",
+        "rawProductUrl": "https://www.rei.com/product/milwaukee-m18-brushed-compact-drill-driver-2606-"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0704",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2904",
+      "query": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22",
+      "offer": {
+        "title": "Milwaukee M18 FUEL 18V 1/2-In Hammer Drill Kit 2904-22 with Two XC5.0 Batteries - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 209.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/milwaukee-2904"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "POWE-0705",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2904",
+      "query": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22",
+      "offer": {
+        "title": "Milwaukee M18 FUEL 18V 1/2-In Hammer Drill Kit 2904-22 with Two XC5.0 Batteries - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 185,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/milwaukee-2904"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "POWE-0706",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2904",
+      "query": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22 refurbished",
+      "offer": {
+        "title": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22 - Factory Refurbished (Save 38% off MSRP!)",
+        "merchant": "Milwaukee Outlet",
+        "merchantDomain": "milwaukee.com",
+        "itemPriceUsd": 185,
+        "shippingUsd": 0,
+        "originalPriceUsd": 299,
+        "claimedDiscountPct": 38,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.milwaukee.com/deal/milwaukee-2904"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "POWE-0707",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2904",
+      "query": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22",
+      "offer": {
+        "title": "Milwaukee M18 FUEL 1/2-In Hammer Drill 2904-20 (Bare Tool Only, No Battery)",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 159,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/milwaukee-m18-fuel-1-2-in-hammer-drill-2904-20-b"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "bare_or_missing_core_for_complete",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "POWE-0708",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2904",
+      "query": "Milwaukee 2904-20 Bare Tool",
+      "offer": {
+        "title": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22 with 2 XC5.0 Batteries",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 299,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/milwaukee-m18-fuel-hammer-drill-kit-2904-22-with"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "kit_for_bare_tool",
+      "notes": "Full battery kit offered when user explicitly queried bare tool only"
+    },
+    {
+      "id": "POWE-0709",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2904",
+      "query": "Milwaukee M18 FUEL Hammer Drill Kit 2904-22",
+      "offer": {
+        "title": "Milwaukee PACKOUT 16-Qt Compact Jobsite Cooler",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 99.97,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/milwaukee-packout-16-qt-compact-jobsite-cooler"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "POWE-0710",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2953",
+      "query": "Milwaukee M18 FUEL Impact Driver Kit 2953-22",
+      "offer": {
+        "title": "Milwaukee M18 FUEL 1/4-In Hex Impact Driver Kit 2953-22 with 2 XC5.0 Batteries",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 229,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/milwaukee-m18-fuel-1-4-in-hex-impact-driver-kit-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "POWE-0711",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2953",
+      "query": "Milwaukee 2953-22 M18 FUEL Impact Driver Kit",
+      "offer": {
+        "title": "Milwaukee 2953-22 M18 FUEL Brushless Impact Driver Kit",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 239,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/milwaukee-2953-22-m18-fuel-brushless-impact-driv"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "POWE-0712",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2953",
+      "query": "Milwaukee M18 FUEL Impact Driver Kit 2953-22 refurbished",
+      "offer": {
+        "title": "Milwaukee M18 FUEL Impact Driver 2953-22 - Manufacturer Refurbished",
+        "merchant": "Milwaukee Official Outlet",
+        "merchantDomain": "milwaukee.com",
+        "itemPriceUsd": 165,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.milwaukee.com/p/milwaukee-2953"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "POWE-0713",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2953",
+      "query": "Milwaukee M18 FUEL Impact Driver Kit 2953-22",
+      "offer": {
+        "title": "Milwaukee Shockwave 50-Piece Impact Driver Bit Set for 2953-20",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.97,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000712"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "POWE-0714",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2953",
+      "query": "Milwaukee M18 FUEL Impact Driver Kit 2953-22",
+      "offer": {
+        "title": "Replacement Battery Pack M18 XC5.0 for Milwaukee 2953-22",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 89,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000713"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "POWE-0715",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2953",
+      "query": "Milwaukee M18 FUEL Impact Driver Kit 2953-22",
+      "offer": {
+        "title": "Milwaukee M18 FUEL Gen 3 Impact Driver 2853-20",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 119,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "2853-20",
+        "rawProductUrl": "https://www.ebay.com/itm/20000714?_skw=Milwaukee%20M18%20FUEL%20Impact%20Driver%20Kit%202953-22"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0716",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2953",
+      "query": "Milwaukee M18 FUEL Impact Driver Kit 2953-22",
+      "offer": {
+        "title": "Milwaukee M18 FUEL SURGE Hydraulic Driver 2760-20",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 159,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "2760-20",
+        "rawProductUrl": "https://www.amazon.com/dp/milwaukee-m18-fuel-surge-hydraulic-driver-2760-2"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0717",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2953",
+      "query": "Milwaukee M18 FUEL Impact Driver Kit 2953-22",
+      "offer": {
+        "title": "Milwaukee M12 FUEL Impact Driver 3453-20",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "3453-20",
+        "rawProductUrl": "https://www.amazon.com/dp/milwaukee-m12-fuel-impact-driver-3453-20"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0718",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2953",
+      "query": "Milwaukee M18 FUEL Impact Driver Kit 2953-22",
+      "offer": {
+        "title": "Milwaukee M18 FUEL 1/4-In Hex Impact Driver Kit 2953-22 with 2 XC5.0 Batteries - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 192.36,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/milwaukee-2953"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "POWE-0719",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2953",
+      "query": "Milwaukee M18 FUEL Impact Driver Kit 2953-22",
+      "offer": {
+        "title": "Milwaukee M18 FUEL 1/4-In Hex Impact Driver Kit 2953-22 with 2 XC5.0 Batteries - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 165,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/milwaukee-2953"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "POWE-0720",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2953",
+      "query": "Milwaukee M18 FUEL Impact Driver Kit 2953-22",
+      "offer": {
+        "title": "Milwaukee M18 FUEL 1/4-In Hex Impact Driver Kit 2953-22 with 2 XC5.0 Batteries",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 276.21,
+        "shippingUsd": 0,
+        "originalPriceUsd": 396.18,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 262.26,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/milwaukee-2953"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "POWE-0721",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2953",
+      "query": "Milwaukee M18 FUEL Impact Driver Kit 2953-22",
+      "offer": {
+        "title": "Milwaukee M18 FUEL 1/4-In Hex Impact Driver Kit 2953-22 with 2 XC5.0 Batteries - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 90.75,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000720"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "POWE-0722",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2953",
+      "query": "Milwaukee M18 FUEL Impact Driver Kit 2953-22",
+      "offer": {
+        "title": "Milwaukee M18 FUEL 1/4-In Hex Impact Driver 2953-20 (Tool Only, No Battery)",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 129,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/milwaukee-m18-fuel-1-4-in-hex-impact-driver-2953"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "bare_or_missing_core_for_complete",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "POWE-0723",
+      "category": "power-tools-batteries",
+      "familyId": "milwaukee-2953",
+      "query": "Milwaukee M18 FUEL Impact Driver Kit 2953-22",
+      "offer": {
+        "title": "Milwaukee M18 Jobsite Radio + Charger 2950-20",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 249,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/milwaukee-m18-jobsite-radio-charger-2950-20"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "POWE-0724",
+      "category": "power-tools-batteries",
+      "familyId": "makita-xsh03",
+      "query": "Makita XSH03M Circular Saw Kit",
+      "offer": {
+        "title": "Makita 18V LXT Brushless 6-1/2-In Circular Saw Kit XSH03M with 4.0Ah Battery",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 279,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/makita-18v-lxt-brushless-6-1-2-in-circular-saw-k"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "POWE-0725",
+      "category": "power-tools-batteries",
+      "familyId": "makita-xsh03",
+      "query": "Makita 18V LXT Circular Saw Kit XSH03M",
+      "offer": {
+        "title": "Makita XSH03M 18V LXT Cordless Circular Saw Kit with Battery & Rapid Charger",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 289,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/makita-xsh03m-18v-lxt-cordless-circular-saw-kit-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "POWE-0726",
+      "category": "power-tools-batteries",
+      "familyId": "makita-xsh03",
+      "query": "Makita XSH03M Circular Saw Kit refurbished",
+      "offer": {
+        "title": "Makita XSH03M 18V LXT Circular Saw Kit - Factory Refurbished",
+        "merchant": "Makita Official Outlet",
+        "merchantDomain": "makita.com",
+        "itemPriceUsd": 205,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.makita.com/p/makita-xsh03"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "POWE-0727",
+      "category": "power-tools-batteries",
+      "familyId": "makita-xsh03",
+      "query": "Makita XSH03M Circular Saw Kit",
+      "offer": {
+        "title": "Makita 6-1/2-In 24T Framing Saw Blade 2-Pack for XSH03Z",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000726"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "POWE-0728",
+      "category": "power-tools-batteries",
+      "familyId": "makita-xsh03",
+      "query": "Makita XSH03M Circular Saw Kit",
+      "offer": {
+        "title": "Tool Bag Only Compatible with Makita XSH03M Circular Saw",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 29,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000727"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "POWE-0729",
+      "category": "power-tools-batteries",
+      "familyId": "makita-xsh03",
+      "query": "Makita XSH03M Circular Saw Kit",
+      "offer": {
+        "title": "Makita 18V LXT Brushless 6-1/2-In Circular Saw Kit XSH03M with 4.0Ah Battery",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 50.22,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/makita-xsh03"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "POWE-0730",
+      "category": "power-tools-batteries",
+      "familyId": "makita-xsh03",
+      "query": "Makita XSH03M Circular Saw Kit",
+      "offer": {
+        "title": "Makita 36V (18V X2) LXT Brushless 7-1/4-In Circular Saw XSH06Z",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 259,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "XSH06Z",
+        "rawProductUrl": "https://www.bestbuy.com/site/makita-36v-18v-x2-lxt-brushless-7-1-4-in-circula"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0731",
+      "category": "power-tools-batteries",
+      "familyId": "makita-xsh03",
+      "query": "Makita XSH03M Circular Saw Kit",
+      "offer": {
+        "title": "Makita 18V LXT Brushed 6-1/2-In Circular Saw XSS02Z",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 119,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "XSS02Z",
+        "rawProductUrl": "https://www.bestbuy.com/site/makita-18v-lxt-brushed-6-1-2-in-circular-saw-xss"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0732",
+      "category": "power-tools-batteries",
+      "familyId": "makita-xsh03",
+      "query": "Makita XSH03M Circular Saw Kit",
+      "offer": {
+        "title": "Makita 18V LXT Brushless 6-1/2-In Circular Saw Kit XSH03M with 4.0Ah Battery - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 234.36,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/makita-xsh03"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "POWE-0733",
+      "category": "power-tools-batteries",
+      "familyId": "makita-xsh03",
+      "query": "Makita XSH03M Circular Saw Kit",
+      "offer": {
+        "title": "Makita 18V LXT Brushless 6-1/2-In Circular Saw Kit XSH03M with 4.0Ah Battery - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 205,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/makita-xsh03"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "POWE-0734",
+      "category": "power-tools-batteries",
+      "familyId": "makita-xsh03",
+      "query": "Makita XSH03M Circular Saw Kit refurbished",
+      "offer": {
+        "title": "Makita XSH03M 18V LXT Circular Saw Kit - Factory Refurbished (Save 41% off MSRP!)",
+        "merchant": "Makita Outlet",
+        "merchantDomain": "makita.com",
+        "itemPriceUsd": 205,
+        "shippingUsd": 0,
+        "originalPriceUsd": 349,
+        "claimedDiscountPct": 41,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.makita.com/deal/makita-xsh03"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "POWE-0735",
+      "category": "power-tools-batteries",
+      "familyId": "makita-xsh03",
+      "query": "Makita XSH03M Circular Saw Kit",
+      "offer": {
+        "title": "Makita 18V LXT Brushless Circular Saw XSH03Z (Tool Only, Bare Tool)",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 179,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/makita-18v-lxt-brushless-circular-saw-xsh03z-too"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "bare_or_missing_core_for_complete",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "POWE-0736",
+      "category": "power-tools-batteries",
+      "familyId": "makita-xsh03",
+      "query": "Makita XSH03M Circular Saw Kit",
+      "offer": {
+        "title": "Makita 18V LXT Cordless Coffee Maker DCM501Z",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 119,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/makita-18v-lxt-cordless-coffee-maker-dcm501z"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "POWE-0737",
+      "category": "power-tools-batteries",
+      "familyId": "ryobi-pbldd01",
+      "query": "RYOBI PBLDD01K Drill Kit",
+      "offer": {
+        "title": "RYOBI ONE+ HP 18V Brushless 1/2-In Drill/Driver Kit PBLDD01K with 2x 2.0Ah Batteries",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 129,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/ryobi-one-hp-18v-brushless-1-2-in-drill-driver-k"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "POWE-0738",
+      "category": "power-tools-batteries",
+      "familyId": "ryobi-pbldd01",
+      "query": "RYOBI ONE+ HP 18V Brushless Drill Kit PBLDD01K",
+      "offer": {
+        "title": "RYOBI PBLDD01K 18V Brushless Drill Driver Kit with Batteries and Charger",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 139,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/ryobi-pbldd01k-18v-brushless-drill-driver-kit-wi"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "POWE-0739",
+      "category": "power-tools-batteries",
+      "familyId": "ryobi-pbldd01",
+      "query": "RYOBI PBLDD01K Drill Kit refurbished",
+      "offer": {
+        "title": "RYOBI PBLDD01K Brushless Drill Kit - Factory Refurbished",
+        "merchant": "Ryobi Official Outlet",
+        "merchantDomain": "ryobi.com",
+        "itemPriceUsd": 89,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.ryobi.com/p/ryobi-pbldd01"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "POWE-0740",
+      "category": "power-tools-batteries",
+      "familyId": "ryobi-pbldd01",
+      "query": "RYOBI PBLDD01K Drill Kit",
+      "offer": {
+        "title": "RYOBI Dual Port Charger Only for 18V ONE+ Batteries",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 49,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000739"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "POWE-0741",
+      "category": "power-tools-batteries",
+      "familyId": "ryobi-pbldd01",
+      "query": "RYOBI PBLDD01K Drill Kit",
+      "offer": {
+        "title": "RYOBI 40-Piece Drill and Drive Bit Kit for PBLDD01",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 19.97,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000740"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "POWE-0742",
+      "category": "power-tools-batteries",
+      "familyId": "ryobi-pbldd01",
+      "query": "RYOBI PBLDD01K Drill Kit",
+      "offer": {
+        "title": "RYOBI ONE+ 18V Brushed Drill/Driver Kit PDD209",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 79,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "PDD209",
+        "rawProductUrl": "https://www.target.com/p/ryobi-one-18v-brushed-drill-driver-kit-pdd209"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0743",
+      "category": "power-tools-batteries",
+      "familyId": "ryobi-pbldd01",
+      "query": "RYOBI PBLDD01K Drill Kit",
+      "offer": {
+        "title": "RYOBI ONE+ HP 18V Brushless Hammer Drill PBLHM101B",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 129,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "PBLHM101B",
+        "rawProductUrl": "https://www.target.com/p/ryobi-one-hp-18v-brushless-hammer-drill-pblhm101"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0744",
+      "category": "power-tools-batteries",
+      "familyId": "ryobi-pbldd01",
+      "query": "RYOBI PBLDD01K Drill Kit",
+      "offer": {
+        "title": "RYOBI ONE+ HP 18V Brushless 1/2-In Drill/Driver Kit PBLDD01K with 2x 2.0Ah Batteries - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 108.36,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/ryobi-pbldd01"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "POWE-0745",
+      "category": "power-tools-batteries",
+      "familyId": "ryobi-pbldd01",
+      "query": "RYOBI PBLDD01K Drill Kit",
+      "offer": {
+        "title": "RYOBI ONE+ HP 18V Brushless 1/2-In Drill/Driver Kit PBLDD01K with 2x 2.0Ah Batteries - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 89,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/ryobi-pbldd01"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "POWE-0746",
+      "category": "power-tools-batteries",
+      "familyId": "ryobi-pbldd01",
+      "query": "RYOBI PBLDD01K Drill Kit",
+      "offer": {
+        "title": "RYOBI ONE+ HP 18V Brushless 1/2-In Drill/Driver Kit PBLDD01K with 2x 2.0Ah Batteries",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 157.41,
+        "shippingUsd": 0,
+        "originalPriceUsd": 225.78,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 149.46,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/ryobi-pbldd01"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "POWE-0747",
+      "category": "power-tools-batteries",
+      "familyId": "ryobi-pbldd01",
+      "query": "RYOBI PBLDD01K Drill Kit",
+      "offer": {
+        "title": "RYOBI ONE+ HP 18V Brushless 1/2-In Drill/Driver Kit PBLDD01K with 2x 2.0Ah Batteries - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 48.95,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000746"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "POWE-0748",
+      "category": "power-tools-batteries",
+      "familyId": "ryobi-pbldd01",
+      "query": "RYOBI PBLDD01K Drill Kit",
+      "offer": {
+        "title": "RYOBI ONE+ HP 18V Brushless Drill/Driver PBLDD01B (Tool Only, No Battery)",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 89,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/ryobi-one-hp-18v-brushless-drill-driver-pbldd01b"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "bare_or_missing_core_for_complete",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "POWE-0749",
+      "category": "power-tools-batteries",
+      "familyId": "ryobi-pbldd01",
+      "query": "RYOBI PBLDD01K Drill Kit",
+      "offer": {
+        "title": "RYOBI ONE+ 18V Cordless High Pressure Inflator PCL001B",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 29.97,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/ryobi-one-18v-cordless-high-pressure-inflator-pc"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "POWE-0750",
+      "category": "power-tools-batteries",
+      "familyId": "bosch-gex18v-5n",
+      "query": "Bosch GEX18V-5B15 Orbital Sander Kit",
+      "offer": {
+        "title": "Bosch 18V Brushless 5-In Random Orbit Sander Kit GEX18V-5B15 with 4.0Ah Battery",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 179,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/bosch-18v-brushless-5-in-random-orbit-sander-kit"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "POWE-0751",
+      "category": "power-tools-batteries",
+      "familyId": "bosch-gex18v-5n",
+      "query": "Bosch 18V Brushless Orbital Sander Kit GEX18V-5B15",
+      "offer": {
+        "title": "Bosch GEX18V-5B15 18V Orbital Sander Kit with Battery & Charger",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 189,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/bosch-gex18v-5b15-18v-orbital-sander-kit-with-ba"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "POWE-0752",
+      "category": "power-tools-batteries",
+      "familyId": "bosch-gex18v-5n",
+      "query": "Bosch GEX18V-5B15 Orbital Sander Kit refurbished",
+      "offer": {
+        "title": "Bosch GEX18V-5B15 Orbital Sander Kit - Factory Refurbished",
+        "merchant": "Bosch Official Outlet",
+        "merchantDomain": "bosch.com",
+        "itemPriceUsd": 129,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.bosch.com/p/bosch-gex18v-5n"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "POWE-0753",
+      "category": "power-tools-batteries",
+      "familyId": "bosch-gex18v-5n",
+      "query": "Bosch GEX18V-5B15 Orbital Sander Kit",
+      "offer": {
+        "title": "50-Pack 5-Inch Hook & Loop Sanding Discs for Bosch GEX18V-5N",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 16.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000752"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "POWE-0754",
+      "category": "power-tools-batteries",
+      "familyId": "bosch-gex18v-5n",
+      "query": "Bosch GEX18V-5B15 Orbital Sander Kit",
+      "offer": {
+        "title": "Replacement Dust Bag Only for Bosch GEX18V-5N Orbital Sander",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 14.5,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000753"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "POWE-0755",
+      "category": "power-tools-batteries",
+      "familyId": "bosch-gex18v-5n",
+      "query": "Bosch GEX18V-5B15 Orbital Sander Kit",
+      "offer": {
+        "title": "Bosch 18V Brushless 5-In Random Orbit Sander Kit GEX18V-5B15 with 4.0Ah Battery",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 32.22,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/bosch-gex18v-5n"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "POWE-0756",
+      "category": "power-tools-batteries",
+      "familyId": "bosch-gex18v-5n",
+      "query": "Bosch GEX18V-5B15 Orbital Sander Kit",
+      "offer": {
+        "title": "Bosch 5-In Corded Random Orbit Sander ROS20VSC",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 79,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "ROS20VSC",
+        "rawProductUrl": "https://www.ebay.com/itm/20000755?_skw=Bosch%20GEX18V-5B15%20Orbital%20Sander%20Kit"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0757",
+      "category": "power-tools-batteries",
+      "familyId": "bosch-gex18v-5n",
+      "query": "Bosch GEX18V-5B15 Orbital Sander Kit",
+      "offer": {
+        "title": "Bosch 18V PROFACTOR 6-In Random Orbit Sander GEX18V-6N",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 229,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "GEX18V-6N",
+        "rawProductUrl": "https://www.walmart.com/ip/bosch-18v-profactor-6-in-random-orbit-sander-gex"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "POWE-0758",
+      "category": "power-tools-batteries",
+      "familyId": "bosch-gex18v-5n",
+      "query": "Bosch GEX18V-5B15 Orbital Sander Kit",
+      "offer": {
+        "title": "Bosch 18V Brushless 5-In Random Orbit Sander Kit GEX18V-5B15 with 4.0Ah Battery - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 150.36,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/bosch-gex18v-5n"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "POWE-0759",
+      "category": "power-tools-batteries",
+      "familyId": "bosch-gex18v-5n",
+      "query": "Bosch GEX18V-5B15 Orbital Sander Kit",
+      "offer": {
+        "title": "Bosch 18V Brushless 5-In Random Orbit Sander Kit GEX18V-5B15 with 4.0Ah Battery - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 129,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/bosch-gex18v-5n"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "POWE-0760",
+      "category": "power-tools-batteries",
+      "familyId": "bosch-gex18v-5n",
+      "query": "Bosch GEX18V-5B15 Orbital Sander Kit refurbished",
+      "offer": {
+        "title": "Bosch GEX18V-5B15 Orbital Sander Kit - Factory Refurbished (Save 41% off MSRP!)",
+        "merchant": "Bosch Outlet",
+        "merchantDomain": "bosch.com",
+        "itemPriceUsd": 129,
+        "shippingUsd": 0,
+        "originalPriceUsd": 219,
+        "claimedDiscountPct": 41,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.bosch.com/deal/bosch-gex18v-5n"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "POWE-0761",
+      "category": "power-tools-batteries",
+      "familyId": "bosch-gex18v-5n",
+      "query": "Bosch GEX18V-5B15 Orbital Sander Kit",
+      "offer": {
+        "title": "Bosch 18V Brushless 5-In Random Orbit Sander GEX18V-5N (Bare Tool Only)",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 119,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/bosch-18v-brushless-5-in-random-orbit-sander-gex"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "bare_or_missing_core_for_complete",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "POWE-0762",
+      "category": "power-tools-batteries",
+      "familyId": "bosch-gex18v-5n",
+      "query": "Bosch GEX18V-5B15 Orbital Sander Kit",
+      "offer": {
+        "title": "Bosch Blaze 165ft Laser Measure GLM165-40",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 89.97,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/bosch-blaze-165ft-laser-measure-glm165-40"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    }
+  ]
+}

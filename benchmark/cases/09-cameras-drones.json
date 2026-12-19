@@ -1,0 +1,1949 @@
+{
+  "schemaVersion": "1.0.0",
+  "category": "cameras-drones",
+  "categoryLabel": "Cameras & Drones",
+  "caseCount": 100,
+  "cases": [
+    {
+      "id": "CAME-0859",
+      "category": "cameras-drones",
+      "familyId": "sony-a7-iv-body",
+      "query": "Sony a7 IV Mirrorless Camera Body",
+      "offer": {
+        "title": "Sony Alpha a7 IV 33MP Full-Frame Mirrorless Camera Body ILCE-7M4",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 2198,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/sony-alpha-a7-iv-33mp-full-frame-mirrorless-came"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "CAME-0860",
+      "category": "cameras-drones",
+      "familyId": "sony-a7-iv-body",
+      "query": "Sony ILCE-7M4",
+      "offer": {
+        "title": "Sony a7 IV Mirrorless Digital Camera Body Black",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 2208,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/sony-a7-iv-mirrorless-digital-camera-body-black"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "CAME-0861",
+      "category": "cameras-drones",
+      "familyId": "sony-a7-iv-body",
+      "query": "Sony a7 IV Mirrorless Camera Body refurbished",
+      "offer": {
+        "title": "Sony Alpha a7 IV Body ILCE-7M4 - Factory Refurbished",
+        "merchant": "Sony Official Outlet",
+        "merchantDomain": "sony.com",
+        "itemPriceUsd": 1798,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.sony.com/p/sony-a7-iv-body"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "CAME-0862",
+      "category": "cameras-drones",
+      "familyId": "sony-a7-iv-body",
+      "query": "Sony a7 IV Mirrorless Camera Body",
+      "offer": {
+        "title": "SmallRig Full Camera Cage & L-Bracket for Sony a7 IV ILCE-7M4",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 79.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000861"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0863",
+      "category": "cameras-drones",
+      "familyId": "sony-a7-iv-body",
+      "query": "Sony a7 IV Mirrorless Camera Body",
+      "offer": {
+        "title": "NP-FZ100 Replacement Battery & Dual Charger for Sony a7 IV",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 49.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000862"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0864",
+      "category": "cameras-drones",
+      "familyId": "sony-a7-iv-body",
+      "query": "Sony a7 IV Mirrorless Camera Body",
+      "offer": {
+        "title": "Tempered Glass LCD Screen Protector 3-Pack for Sony a7 IV",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 9.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000863"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0865",
+      "category": "cameras-drones",
+      "familyId": "sony-a7-iv-body",
+      "query": "Sony a7 IV Mirrorless Camera Body",
+      "offer": {
+        "title": "Sony Alpha a7 IV 33MP Full-Frame Mirrorless Camera Body ILCE-7M4",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 395.64,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/sony-a7-iv-body"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "CAME-0866",
+      "category": "cameras-drones",
+      "familyId": "sony-a7-iv-body",
+      "query": "Sony a7 IV Mirrorless Camera Body",
+      "offer": {
+        "title": "Sony Alpha a7 III Full-Frame Mirrorless Camera Body ILCE-7M3",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 1498,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "ILCE-7M3",
+        "rawProductUrl": "https://www.ebay.com/itm/20000865?_skw=Sony%20a7%20IV%20Mirrorless%20Camera%20Body"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0867",
+      "category": "cameras-drones",
+      "familyId": "sony-a7-iv-body",
+      "query": "Sony a7 IV Mirrorless Camera Body",
+      "offer": {
+        "title": "Sony Alpha a7C II Full-Frame Compact Mirrorless Camera ILCE-7CM2",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 2198,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "ILCE-7CM2",
+        "rawProductUrl": "https://www.costco.com/p/sony-alpha-a7c-ii-full-frame-compact-mirrorless-"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0868",
+      "category": "cameras-drones",
+      "familyId": "sony-a7-iv-body",
+      "query": "Sony a7 IV Mirrorless Camera Body",
+      "offer": {
+        "title": "Sony Alpha a7R V 61MP Mirrorless Camera Body ILCE-7RM5",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 3498,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "ILCE-7RM5",
+        "rawProductUrl": "https://www.costco.com/p/sony-alpha-a7r-v-61mp-mirrorless-camera-body-ilc"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0869",
+      "category": "cameras-drones",
+      "familyId": "sony-a7-iv-body",
+      "query": "Sony a7 IV Mirrorless Camera Body",
+      "offer": {
+        "title": "Sony Alpha a7 IV 33MP Full-Frame Mirrorless Camera Body ILCE-7M4 - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1846.32,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/sony-a7-iv-body"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "CAME-0870",
+      "category": "cameras-drones",
+      "familyId": "sony-a7-iv-body",
+      "query": "Sony a7 IV Mirrorless Camera Body",
+      "offer": {
+        "title": "Sony Alpha a7 IV 33MP Full-Frame Mirrorless Camera Body ILCE-7M4 - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 1798,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/sony-a7-iv-body"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "CAME-0871",
+      "category": "cameras-drones",
+      "familyId": "sony-a7-iv-body",
+      "query": "Sony a7 IV Mirrorless Camera Body refurbished",
+      "offer": {
+        "title": "Sony Alpha a7 IV Body ILCE-7M4 - Factory Refurbished (Save 28% off MSRP!)",
+        "merchant": "Sony Outlet",
+        "merchantDomain": "sony.com",
+        "itemPriceUsd": 1798,
+        "shippingUsd": 0,
+        "originalPriceUsd": 2498,
+        "claimedDiscountPct": 28,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.sony.com/deal/sony-a7-iv-body"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "CAME-0872",
+      "category": "cameras-drones",
+      "familyId": "sony-a7-iv-body",
+      "query": "Sony a7 IV Mirrorless Camera Body",
+      "offer": {
+        "title": "Sony Alpha a7 IV with 28-70mm Lens ILCE-7M4K + 128GB SD & Tripod Accessory Bundle",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 2698,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/sony-alpha-a7-iv-with-28-70mm-lens-ilce-7m4k-128"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "CAME-0873",
+      "category": "cameras-drones",
+      "familyId": "sony-a7-iv-body",
+      "query": "Sony a7 IV Mirrorless Camera Body",
+      "offer": {
+        "title": "Sony WH-1000XM5 Wireless Noise Cancelling Headphones",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 298,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/sony-wh-1000xm5-wireless-noise-cancelling-headph"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "CAME-0874",
+      "category": "cameras-drones",
+      "familyId": "fujifilm-x100vi",
+      "query": "Fujifilm X100VI",
+      "offer": {
+        "title": "Fujifilm X100VI 40.2MP APS-C Compact Digital Camera, Silver",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 1599.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/fujifilm-x100vi-40-2mp-aps-c-compact-digital-cam"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "CAME-0875",
+      "category": "cameras-drones",
+      "familyId": "fujifilm-x100vi",
+      "query": "Fujifilm X100VI Digital Camera",
+      "offer": {
+        "title": "Fujifilm X100VI Digital Camera with 23mm f/2 Lens, Black",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 1609.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/fujifilm-x100vi-digital-camera-with-23mm-f-2-len"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "CAME-0876",
+      "category": "cameras-drones",
+      "familyId": "fujifilm-x100vi",
+      "query": "Fujifilm X100VI refurbished",
+      "offer": {
+        "title": "Fujifilm X100VI Digital Camera - Official Refurbished",
+        "merchant": "Fujifilm Official Outlet",
+        "merchantDomain": "fujifilm.com",
+        "itemPriceUsd": 1349,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.fujifilm.com/p/fujifilm-x100vi"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "CAME-0877",
+      "category": "cameras-drones",
+      "familyId": "fujifilm-x100vi",
+      "query": "Fujifilm X100VI",
+      "offer": {
+        "title": "Square Lens Hood & Adapter Ring for Fujifilm X100VI Camera",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 45,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000876"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0878",
+      "category": "cameras-drones",
+      "familyId": "fujifilm-x100vi",
+      "query": "Fujifilm X100VI",
+      "offer": {
+        "title": "Leather Half Case and Thumb Grip for Fujifilm X100VI",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 54.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000877"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0879",
+      "category": "cameras-drones",
+      "familyId": "fujifilm-x100vi",
+      "query": "Fujifilm X100VI",
+      "offer": {
+        "title": "Fujifilm X100V 26.1MP Compact Digital Camera, Silver",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 1399,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/fujifilm-x100v-26-1mp-compact-digital-camera-sil"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0880",
+      "category": "cameras-drones",
+      "familyId": "fujifilm-x100vi",
+      "query": "Fujifilm X100VI",
+      "offer": {
+        "title": "Fujifilm X-T50 Mirrorless Digital Camera Body",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 1399.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/fujifilm-x-t50-mirrorless-digital-camera-body"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0881",
+      "category": "cameras-drones",
+      "familyId": "fujifilm-x100vi",
+      "query": "Fujifilm X100VI",
+      "offer": {
+        "title": "Fujifilm X-T5 40MP Mirrorless Camera Body",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 1699.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/fujifilm-x-t5-40mp-mirrorless-camera-body"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0882",
+      "category": "cameras-drones",
+      "familyId": "fujifilm-x100vi",
+      "query": "Fujifilm X100VI",
+      "offer": {
+        "title": "Fujifilm X100VI 40.2MP APS-C Compact Digital Camera, Silver - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1343.96,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/fujifilm-x100vi"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "CAME-0883",
+      "category": "cameras-drones",
+      "familyId": "fujifilm-x100vi",
+      "query": "Fujifilm X100VI",
+      "offer": {
+        "title": "Fujifilm X100VI 40.2MP APS-C Compact Digital Camera, Silver - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 1349,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/fujifilm-x100vi"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "CAME-0884",
+      "category": "cameras-drones",
+      "familyId": "fujifilm-x100vi",
+      "query": "Fujifilm X100VI",
+      "offer": {
+        "title": "Fujifilm X100VI 40.2MP APS-C Compact Digital Camera, Silver",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 1583.95,
+        "shippingUsd": 0,
+        "originalPriceUsd": 2271.93,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 1503.95,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/fujifilm-x100vi"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "CAME-0885",
+      "category": "cameras-drones",
+      "familyId": "fujifilm-x100vi",
+      "query": "Fujifilm X100VI",
+      "offer": {
+        "title": "Fujifilm X100VI 40.2MP APS-C Compact Digital Camera, Silver - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 741.95,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000884"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "CAME-0886",
+      "category": "cameras-drones",
+      "familyId": "fujifilm-x100vi",
+      "query": "Fujifilm X100VI",
+      "offer": {
+        "title": "Fujifilm X100VI Deluxe Bundle with WCL-X100 II Teleconverter & Case",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 1999,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/fujifilm-x100vi-deluxe-bundle-with-wcl-x100-ii-t"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "CAME-0887",
+      "category": "cameras-drones",
+      "familyId": "fujifilm-x100vi",
+      "query": "Fujifilm X100VI",
+      "offer": {
+        "title": "Fujifilm Instax Mini 12 Instant Film Camera Mint Green",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 79.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/fujifilm-instax-mini-12-instant-film-camera-mint"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "CAME-0888",
+      "category": "cameras-drones",
+      "familyId": "canon-eos-r6-mark-ii",
+      "query": "Canon EOS R6 Mark II Body",
+      "offer": {
+        "title": "Canon EOS R6 Mark II Full-Frame Mirrorless Camera Body Black",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 1999,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/canon-eos-r6-mark-ii-full-frame-mirrorless-camer"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "CAME-0889",
+      "category": "cameras-drones",
+      "familyId": "canon-eos-r6-mark-ii",
+      "query": "Canon EOS R6 Mark II Mirrorless Camera",
+      "offer": {
+        "title": "Canon EOS R6 Mark II 24.2MP Mirrorless Digital Camera Body",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 2009,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/canon-eos-r6-mark-ii-24-2mp-mirrorless-digital-c"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "CAME-0890",
+      "category": "cameras-drones",
+      "familyId": "canon-eos-r6-mark-ii",
+      "query": "Canon EOS R6 Mark II Body refurbished",
+      "offer": {
+        "title": "Canon EOS R6 Mark II Body - Manufacturer Refurbished by Canon",
+        "merchant": "Canon Official Outlet",
+        "merchantDomain": "canon.com",
+        "itemPriceUsd": 1699,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.canon.com/p/canon-eos-r6-mark-ii"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "CAME-0891",
+      "category": "cameras-drones",
+      "familyId": "canon-eos-r6-mark-ii",
+      "query": "Canon EOS R6 Mark II Body",
+      "offer": {
+        "title": "LP-E6NH Replacement Battery Pack for Canon EOS R6 Mark II",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 69,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000890"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0892",
+      "category": "cameras-drones",
+      "familyId": "canon-eos-r6-mark-ii",
+      "query": "Canon EOS R6 Mark II Body",
+      "offer": {
+        "title": "Tempered Glass Screen Protector & Hot Shoe Cover for Canon EOS R6 Mark II",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 11.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000891"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0893",
+      "category": "cameras-drones",
+      "familyId": "canon-eos-r6-mark-ii",
+      "query": "Canon EOS R6 Mark II Body",
+      "offer": {
+        "title": "Canon EOS R6 Mark II Full-Frame Mirrorless Camera Body Black",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 359.82,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/canon-eos-r6-mark-ii"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "CAME-0894",
+      "category": "cameras-drones",
+      "familyId": "canon-eos-r6-mark-ii",
+      "query": "Canon EOS R6 Mark II Body",
+      "offer": {
+        "title": "Canon EOS R6 Full-Frame Mirrorless Camera Body (2020 Original)",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 1499,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/canon-eos-r6-full-frame-mirrorless-camera-body-2"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0895",
+      "category": "cameras-drones",
+      "familyId": "canon-eos-r6-mark-ii",
+      "query": "Canon EOS R6 Mark II Body",
+      "offer": {
+        "title": "Canon EOS R8 Full-Frame Mirrorless Camera Body",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 1299,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/canon-eos-r8-full-frame-mirrorless-camera-body"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0896",
+      "category": "cameras-drones",
+      "familyId": "canon-eos-r6-mark-ii",
+      "query": "Canon EOS R6 Mark II Body",
+      "offer": {
+        "title": "Canon EOS R5 45MP Full-Frame Mirrorless Camera Body",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 2999,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/canon-eos-r5-45mp-full-frame-mirrorless-camera-b"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0897",
+      "category": "cameras-drones",
+      "familyId": "canon-eos-r6-mark-ii",
+      "query": "Canon EOS R6 Mark II Body",
+      "offer": {
+        "title": "Canon EOS R6 Mark II Full-Frame Mirrorless Camera Body Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1679.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/canon-eos-r6-mark-ii"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "CAME-0898",
+      "category": "cameras-drones",
+      "familyId": "canon-eos-r6-mark-ii",
+      "query": "Canon EOS R6 Mark II Body",
+      "offer": {
+        "title": "Canon EOS R6 Mark II Full-Frame Mirrorless Camera Body Black - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 1699,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/canon-eos-r6-mark-ii"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "CAME-0899",
+      "category": "cameras-drones",
+      "familyId": "canon-eos-r6-mark-ii",
+      "query": "Canon EOS R6 Mark II Body refurbished",
+      "offer": {
+        "title": "Canon EOS R6 Mark II Body - Manufacturer Refurbished by Canon (Save 32% off MSRP!)",
+        "merchant": "Canon Outlet",
+        "merchantDomain": "canon.com",
+        "itemPriceUsd": 1699,
+        "shippingUsd": 0,
+        "originalPriceUsd": 2499,
+        "claimedDiscountPct": 32,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.canon.com/deal/canon-eos-r6-mark-ii"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "CAME-0900",
+      "category": "cameras-drones",
+      "familyId": "canon-eos-r6-mark-ii",
+      "query": "Canon EOS R6 Mark II Body",
+      "offer": {
+        "title": "Canon EOS R6 Mark II with RF 24-105mm f/4-7.1 Lens Kit Deluxe Bundle",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 2399,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/canon-eos-r6-mark-ii-with-rf-24-105mm-f-4-7-1-le"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "CAME-0901",
+      "category": "cameras-drones",
+      "familyId": "canon-eos-r6-mark-ii",
+      "query": "Canon EOS R6 Mark II Body",
+      "offer": {
+        "title": "Canon PIXMA TR8620a All-in-One Wireless Inkjet Printer",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 149.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/canon-pixma-tr8620a-all-in-one-wireless-inkjet-p"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "CAME-0902",
+      "category": "cameras-drones",
+      "familyId": "dji-mini-4-pro",
+      "query": "DJI Mini 4 Pro",
+      "offer": {
+        "title": "DJI Mini 4 Pro Drone with RC-N2 Controller 4K/60fps HDR Camera Drone",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 759,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/dji-mini-4-pro-drone-with-rc-n2-controller-4k-60"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "CAME-0903",
+      "category": "cameras-drones",
+      "familyId": "dji-mini-4-pro",
+      "query": "DJI Mini 4 Pro Drone",
+      "offer": {
+        "title": "DJI Mini 4 Pro Lightweight Foldable Camera Drone with RC 2 Controller",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 769,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/dji-mini-4-pro-lightweight-foldable-camera-drone"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "CAME-0904",
+      "category": "cameras-drones",
+      "familyId": "dji-mini-4-pro",
+      "query": "DJI Mini 4 Pro refurbished",
+      "offer": {
+        "title": "DJI Mini 4 Pro Drone - Official Refurbished by DJI",
+        "merchant": "DJI Official Outlet",
+        "merchantDomain": "dji.com",
+        "itemPriceUsd": 609,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.dji.com/p/dji-mini-4-pro"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "CAME-0905",
+      "category": "cameras-drones",
+      "familyId": "dji-mini-4-pro",
+      "query": "DJI Mini 4 Pro",
+      "offer": {
+        "title": "DJI Intelligent Flight Battery Only for Mini 4 Pro Drone",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 65,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000904"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0906",
+      "category": "cameras-drones",
+      "familyId": "dji-mini-4-pro",
+      "query": "DJI Mini 4 Pro",
+      "offer": {
+        "title": "Replacement Propellers 8-Pack & Propeller Guard for DJI Mini 4 Pro",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 19.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000905"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0907",
+      "category": "cameras-drones",
+      "familyId": "dji-mini-4-pro",
+      "query": "DJI Mini 4 Pro",
+      "offer": {
+        "title": "ND Filter Set (ND16/64/256) for DJI Mini 4 Pro",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 49,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000906"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0908",
+      "category": "cameras-drones",
+      "familyId": "dji-mini-4-pro",
+      "query": "DJI Mini 4 Pro",
+      "offer": {
+        "title": "DJI Mini 3 Pro Drone with RC-N1 Controller",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 659,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20000907?_skw=DJI%20Mini%204%20Pro"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0909",
+      "category": "cameras-drones",
+      "familyId": "dji-mini-4-pro",
+      "query": "DJI Mini 4 Pro",
+      "offer": {
+        "title": "DJI Mini 4K Camera Drone with 3-Axis Gimbal",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 299,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/dji-mini-4k-camera-drone-with-3-axis-gimbal"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0910",
+      "category": "cameras-drones",
+      "familyId": "dji-mini-4-pro",
+      "query": "DJI Mini 4 Pro",
+      "offer": {
+        "title": "DJI Air 3 Dual-Camera Drone with RC-N2",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 1099,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/dji-air-3-dual-camera-drone-with-rc-n2"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0911",
+      "category": "cameras-drones",
+      "familyId": "dji-mini-4-pro",
+      "query": "DJI Mini 4 Pro",
+      "offer": {
+        "title": "DJI Mini 4 Pro Drone with RC-N2 Controller 4K/60fps HDR Camera Drone - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 637.56,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/dji-mini-4-pro"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "CAME-0912",
+      "category": "cameras-drones",
+      "familyId": "dji-mini-4-pro",
+      "query": "DJI Mini 4 Pro",
+      "offer": {
+        "title": "DJI Mini 4 Pro Drone with RC-N2 Controller 4K/60fps HDR Camera Drone - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 609,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/dji-mini-4-pro"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "CAME-0913",
+      "category": "cameras-drones",
+      "familyId": "dji-mini-4-pro",
+      "query": "DJI Mini 4 Pro",
+      "offer": {
+        "title": "DJI Mini 4 Pro Drone with RC-N2 Controller 4K/60fps HDR Camera Drone",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 751.41,
+        "shippingUsd": 0,
+        "originalPriceUsd": 1077.78,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 713.46,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/dji-mini-4-pro"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "CAME-0914",
+      "category": "cameras-drones",
+      "familyId": "dji-mini-4-pro",
+      "query": "DJI Mini 4 Pro",
+      "offer": {
+        "title": "DJI Mini 4 Pro Drone with RC-N2 Controller 4K/60fps HDR Camera Drone - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 334.95,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000913"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "CAME-0915",
+      "category": "cameras-drones",
+      "familyId": "dji-mini-4-pro",
+      "query": "DJI Mini 4 Pro",
+      "offer": {
+        "title": "DJI Mini 4 Pro Fly More Combo Plus with 3 Batteries & RC 2",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 1159,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/dji-mini-4-pro-fly-more-combo-plus-with-3-batter"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "CAME-0916",
+      "category": "cameras-drones",
+      "familyId": "dji-mini-4-pro",
+      "query": "DJI Mini 4 Pro",
+      "offer": {
+        "title": "DJI Osmo Pocket 3 1-Inch CMOS Gimbal Camera",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 519,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/dji-osmo-pocket-3-1-inch-cmos-gimbal-camera"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "CAME-0917",
+      "category": "cameras-drones",
+      "familyId": "dji-osmo-pocket-3",
+      "query": "DJI Osmo Pocket 3",
+      "offer": {
+        "title": "DJI Osmo Pocket 3 1-Inch CMOS 4K/120fps Gimbal Camera",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 519,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/dji-osmo-pocket-3-1-inch-cmos-4k-120fps-gimbal-c"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "CAME-0918",
+      "category": "cameras-drones",
+      "familyId": "dji-osmo-pocket-3",
+      "query": "Osmo Pocket 3 Gimbal Camera",
+      "offer": {
+        "title": "DJI Osmo Pocket 3 Compact Vlogging Pocket Camera with 3-Axis Stabilization",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 529,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/dji-osmo-pocket-3-compact-vlogging-pocket-camera"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "CAME-0919",
+      "category": "cameras-drones",
+      "familyId": "dji-osmo-pocket-3",
+      "query": "DJI Osmo Pocket 3 refurbished",
+      "offer": {
+        "title": "DJI Osmo Pocket 3 Gimbal Camera - Official Refurbished",
+        "merchant": "DJI Official Outlet",
+        "merchantDomain": "dji.com",
+        "itemPriceUsd": 419,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.dji.com/p/dji-osmo-pocket-3"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "CAME-0920",
+      "category": "cameras-drones",
+      "familyId": "dji-osmo-pocket-3",
+      "query": "DJI Osmo Pocket 3",
+      "offer": {
+        "title": "Magnetic ND Filter Set for DJI Osmo Pocket 3",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 49,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000919"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0921",
+      "category": "cameras-drones",
+      "familyId": "dji-osmo-pocket-3",
+      "query": "DJI Osmo Pocket 3",
+      "offer": {
+        "title": "Hard Carrying Case Only for DJI Osmo Pocket 3",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 22.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000920"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0922",
+      "category": "cameras-drones",
+      "familyId": "dji-osmo-pocket-3",
+      "query": "DJI Osmo Pocket 3",
+      "offer": {
+        "title": "DJI Osmo Pocket 3 1-Inch CMOS 4K/120fps Gimbal Camera",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 93.42,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/dji-osmo-pocket-3"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "CAME-0923",
+      "category": "cameras-drones",
+      "familyId": "dji-osmo-pocket-3",
+      "query": "DJI Osmo Pocket 3",
+      "offer": {
+        "title": "DJI Pocket 2 Handheld 3-Axis Gimbal Stabilizer Camera",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 279,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/dji-pocket-2-handheld-3-axis-gimbal-stabilizer-c"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0924",
+      "category": "cameras-drones",
+      "familyId": "dji-osmo-pocket-3",
+      "query": "DJI Osmo Pocket 3",
+      "offer": {
+        "title": "DJI Osmo Action 5 Pro Standard Combo Action Camera",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 349,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/dji-osmo-action-5-pro-standard-combo-action-came"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0925",
+      "category": "cameras-drones",
+      "familyId": "dji-osmo-pocket-3",
+      "query": "DJI Osmo Pocket 3",
+      "offer": {
+        "title": "DJI Osmo Mobile 6 Smartphone Gimbal Stabilizer",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 139,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/dji-osmo-mobile-6-smartphone-gimbal-stabilizer"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0926",
+      "category": "cameras-drones",
+      "familyId": "dji-osmo-pocket-3",
+      "query": "DJI Osmo Pocket 3",
+      "offer": {
+        "title": "DJI Osmo Pocket 3 1-Inch CMOS 4K/120fps Gimbal Camera - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 435.96,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/dji-osmo-pocket-3"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "CAME-0927",
+      "category": "cameras-drones",
+      "familyId": "dji-osmo-pocket-3",
+      "query": "DJI Osmo Pocket 3",
+      "offer": {
+        "title": "DJI Osmo Pocket 3 1-Inch CMOS 4K/120fps Gimbal Camera - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 419,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/dji-osmo-pocket-3"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "CAME-0928",
+      "category": "cameras-drones",
+      "familyId": "dji-osmo-pocket-3",
+      "query": "DJI Osmo Pocket 3 refurbished",
+      "offer": {
+        "title": "DJI Osmo Pocket 3 Gimbal Camera - Official Refurbished (Save 19% off MSRP!)",
+        "merchant": "DJI Outlet",
+        "merchantDomain": "dji.com",
+        "itemPriceUsd": 419,
+        "shippingUsd": 0,
+        "originalPriceUsd": 519,
+        "claimedDiscountPct": 19,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.dji.com/deal/dji-osmo-pocket-3"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "CAME-0929",
+      "category": "cameras-drones",
+      "familyId": "dji-osmo-pocket-3",
+      "query": "DJI Osmo Pocket 3",
+      "offer": {
+        "title": "DJI Osmo Pocket 3 Creator Combo with Mic 2 Transmitter & Battery Handle",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 669,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/dji-osmo-pocket-3-creator-combo-with-mic-2-trans"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "CAME-0930",
+      "category": "cameras-drones",
+      "familyId": "dji-osmo-pocket-3",
+      "query": "DJI Osmo Pocket 3",
+      "offer": {
+        "title": "DJI Mic 2 Wireless Lavalier Microphone System",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 349,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/dji-mic-2-wireless-lavalier-microphone-system"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "CAME-0931",
+      "category": "cameras-drones",
+      "familyId": "gopro-hero13-black",
+      "query": "GoPro HERO13 Black",
+      "offer": {
+        "title": "GoPro HERO13 Black 5.3K60 Waterproof Action Camera",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 349.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/gopro-hero13-black-5-3k60-waterproof-action-came"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "CAME-0932",
+      "category": "cameras-drones",
+      "familyId": "gopro-hero13-black",
+      "query": "GoPro HERO13 Black Action Camera",
+      "offer": {
+        "title": "GoPro HERO13 Black Action Camera with Enduro Battery",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 359.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/gopro-hero13-black-action-camera-with-enduro-bat"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "CAME-0933",
+      "category": "cameras-drones",
+      "familyId": "gopro-hero13-black",
+      "query": "GoPro HERO13 Black refurbished",
+      "offer": {
+        "title": "GoPro HERO13 Black Action Camera - Factory Refurbished",
+        "merchant": "GoPro Official Outlet",
+        "merchantDomain": "gopro.com",
+        "itemPriceUsd": 279.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.gopro.com/p/gopro-hero13-black"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "CAME-0934",
+      "category": "cameras-drones",
+      "familyId": "gopro-hero13-black",
+      "query": "GoPro HERO13 Black",
+      "offer": {
+        "title": "GoPro Enduro Replacement Battery 2-Pack for HERO13 Black",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 44.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000933"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0935",
+      "category": "cameras-drones",
+      "familyId": "gopro-hero13-black",
+      "query": "GoPro HERO13 Black",
+      "offer": {
+        "title": "Waterproof Dive Case Housing 60m for GoPro HERO13 Black",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 49.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000934"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0936",
+      "category": "cameras-drones",
+      "familyId": "gopro-hero13-black",
+      "query": "GoPro HERO13 Black",
+      "offer": {
+        "title": "GoPro HERO12 Black Waterproof Action Camera",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/gopro-hero12-black-waterproof-action-camera"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0937",
+      "category": "cameras-drones",
+      "familyId": "gopro-hero13-black",
+      "query": "GoPro HERO13 Black",
+      "offer": {
+        "title": "GoPro HERO11 Black Action Camera",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 249.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/gopro-hero11-black-action-camera"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0938",
+      "category": "cameras-drones",
+      "familyId": "gopro-hero13-black",
+      "query": "GoPro HERO13 Black",
+      "offer": {
+        "title": "GoPro HERO (2024) Compact 4K Action Camera",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/gopro-hero-2024-compact-4k-action-camera"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0939",
+      "category": "cameras-drones",
+      "familyId": "gopro-hero13-black",
+      "query": "GoPro HERO13 Black",
+      "offer": {
+        "title": "GoPro HERO13 Black 5.3K60 Waterproof Action Camera - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 293.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/gopro-hero13-black"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "CAME-0940",
+      "category": "cameras-drones",
+      "familyId": "gopro-hero13-black",
+      "query": "GoPro HERO13 Black",
+      "offer": {
+        "title": "GoPro HERO13 Black 5.3K60 Waterproof Action Camera - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 279.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/gopro-hero13-black"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "CAME-0941",
+      "category": "cameras-drones",
+      "familyId": "gopro-hero13-black",
+      "query": "GoPro HERO13 Black",
+      "offer": {
+        "title": "GoPro HERO13 Black 5.3K60 Waterproof Action Camera",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 395.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 567.99,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 375.99,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/gopro-hero13-black"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "CAME-0942",
+      "category": "cameras-drones",
+      "familyId": "gopro-hero13-black",
+      "query": "GoPro HERO13 Black",
+      "offer": {
+        "title": "GoPro HERO13 Black 5.3K60 Waterproof Action Camera - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 153.99,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000941"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "CAME-0943",
+      "category": "cameras-drones",
+      "familyId": "gopro-hero13-black",
+      "query": "GoPro HERO13 Black",
+      "offer": {
+        "title": "GoPro HERO13 Black Creator Edition with Volta Grip & Media Mod",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 599.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/gopro-hero13-black-creator-edition-with-volta-gr"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "CAME-0944",
+      "category": "cameras-drones",
+      "familyId": "gopro-hero13-black",
+      "query": "GoPro HERO13 Black",
+      "offer": {
+        "title": "Garmin Dash Cam Mini 3 Ultracompact 1080p Car Dash Camera",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 149.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/garmin-dash-cam-mini-3-ultracompact-1080p-car-da"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "CAME-0945",
+      "category": "cameras-drones",
+      "familyId": "insta360-x4",
+      "query": "Insta360 X4",
+      "offer": {
+        "title": "Insta360 X4 Waterproof 8K 360 Action Camera",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 424.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/insta360-x4-waterproof-8k-360-action-camera"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "CAME-0946",
+      "category": "cameras-drones",
+      "familyId": "insta360-x4",
+      "query": "Insta360 X4 8K 360 Camera",
+      "offer": {
+        "title": "Insta360 X4 360-Degree 8K Action Camera with Removable Lens Guards",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 434.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/insta360-x4-360-degree-8k-action-camera-with-rem"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "CAME-0947",
+      "category": "cameras-drones",
+      "familyId": "insta360-x4",
+      "query": "Insta360 X4 refurbished",
+      "offer": {
+        "title": "Insta360 X4 8K 360 Camera - Official Refurbished",
+        "merchant": "Insta360 Official Outlet",
+        "merchantDomain": "insta360.com",
+        "itemPriceUsd": 349.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.insta360.com/p/insta360-x4"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "CAME-0948",
+      "category": "cameras-drones",
+      "familyId": "insta360-x4",
+      "query": "Insta360 X4",
+      "offer": {
+        "title": "114cm Invisible Selfie Stick Only for Insta360 X4",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000947"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0949",
+      "category": "cameras-drones",
+      "familyId": "insta360-x4",
+      "query": "Insta360 X4",
+      "offer": {
+        "title": "Invisible Dive Case Waterproof Housing for Insta360 X4",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 99.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000948"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "CAME-0950",
+      "category": "cameras-drones",
+      "familyId": "insta360-x4",
+      "query": "Insta360 X4",
+      "offer": {
+        "title": "Insta360 X4 Waterproof 8K 360 Action Camera",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 76.5,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/insta360-x4"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "CAME-0951",
+      "category": "cameras-drones",
+      "familyId": "insta360-x4",
+      "query": "Insta360 X4",
+      "offer": {
+        "title": "Insta360 X3 Waterproof 5.7K 360 Action Camera",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 329.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20000950?_skw=Insta360%20X4"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0952",
+      "category": "cameras-drones",
+      "familyId": "insta360-x4",
+      "query": "Insta360 X4",
+      "offer": {
+        "title": "Insta360 Ace Pro 2 8K Wide-Angle Action Camera",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 399.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/insta360-ace-pro-2-8k-wide-angle-action-camera"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0953",
+      "category": "cameras-drones",
+      "familyId": "insta360-x4",
+      "query": "Insta360 X4",
+      "offer": {
+        "title": "Insta360 GO 3S Tiny 4K Action Camera",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 399.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/insta360-go-3s-tiny-4k-action-camera"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "CAME-0954",
+      "category": "cameras-drones",
+      "familyId": "insta360-x4",
+      "query": "Insta360 X4",
+      "offer": {
+        "title": "Insta360 X4 Waterproof 8K 360 Action Camera - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 356.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/insta360-x4"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "CAME-0955",
+      "category": "cameras-drones",
+      "familyId": "insta360-x4",
+      "query": "Insta360 X4",
+      "offer": {
+        "title": "Insta360 X4 Waterproof 8K 360 Action Camera - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 349.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/insta360-x4"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "CAME-0956",
+      "category": "cameras-drones",
+      "familyId": "insta360-x4",
+      "query": "Insta360 X4 refurbished",
+      "offer": {
+        "title": "Insta360 X4 8K 360 Camera - Official Refurbished (Save 30% off MSRP!)",
+        "merchant": "Insta360 Outlet",
+        "merchantDomain": "insta360.com",
+        "itemPriceUsd": 349.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 499.99,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.insta360.com/deal/insta360-x4"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "CAME-0957",
+      "category": "cameras-drones",
+      "familyId": "insta360-x4",
+      "query": "Insta360 X4",
+      "offer": {
+        "title": "Insta360 X4 Motorcycle Bundle with Heavy Duty Clamp & Selfie Stick",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 559.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/insta360-x4-motorcycle-bundle-with-heavy-duty-cl"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "CAME-0958",
+      "category": "cameras-drones",
+      "familyId": "insta360-x4",
+      "query": "Insta360 X4",
+      "offer": {
+        "title": "Insta360 Link 2 AI 4K PTZ Webcam",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/insta360-link-2-ai-4k-ptz-webcam"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    }
+  ]
+}

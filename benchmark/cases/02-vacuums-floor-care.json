@@ -1,0 +1,2262 @@
+{
+  "schemaVersion": "1.0.0",
+  "category": "vacuums-floor-care",
+  "categoryLabel": "Vacuums & Floor Care",
+  "caseCount": 116,
+  "cases": [
+    {
+      "id": "VACU-0116",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect",
+      "offer": {
+        "title": "Dyson V15 Detect Cordless Vacuum Cleaner, Yellow/Nickel",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 549.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/dyson-v15-detect-cordless-vacuum-cleaner-yellow-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "VACU-0117",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V15 Detect Cordless Stick Vacuum with Laser Fluffy Optic Head & HEPA Filtration",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 559.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/dyson-v15-detect-cordless-stick-vacuum-with-lase"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "VACU-0118",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect refurbished",
+      "offer": {
+        "title": "Dyson V15 Detect Cordless Vacuum - Dyson Official Refurbished",
+        "merchant": "Dyson Official Outlet",
+        "merchantDomain": "dyson.com",
+        "itemPriceUsd": 399.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.dyson.com/p/dyson-v15-detect"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "VACU-0119",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect replacement HEPA filter",
+      "offer": {
+        "title": "Genuine Replacement HEPA Filter Pack for Dyson V15 Detect Cordless Vacuum",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/genuine-replacement-hepa-filter-pack-for-dyson-v"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "explicit_accessory_query",
+      "notes": "User explicitly requested the accessory — must pass as exact_match"
+    },
+    {
+      "id": "VACU-0120",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect",
+      "offer": {
+        "title": "Replacement HEPA Filter 2-Pack for Dyson V15 Detect Vacuum",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 19.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000119"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0121",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect",
+      "offer": {
+        "title": "Fluffy Optic Cleaner Head Replacement Only for Dyson V15 Detect",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 89.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000120"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0122",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect",
+      "offer": {
+        "title": "Wall Dock Mount Bracket Only Compatible with Dyson V15 Detect",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000121"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0123",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect",
+      "offer": {
+        "title": "Dyson V15 Detect Empty Box Only Original Packaging",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 29,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000122"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "empty_box_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0124",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect",
+      "offer": {
+        "title": "Dyson V15 Detect Cordless Vacuum Cleaner, Yellow/Nickel",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/dyson-v15-detect"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "VACU-0125",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect",
+      "offer": {
+        "title": "Dyson V15s Detect Submarine Wet and Dry Cordless Vacuum",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 849.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20000124?_skw=Dyson%20V15%20Detect"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0126",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect",
+      "offer": {
+        "title": "Dyson V11 Cordless Stick Vacuum Cleaner, Nickel/Blue",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 469.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/dyson-v11-cordless-stick-vacuum-cleaner-nickel-b"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0127",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect",
+      "offer": {
+        "title": "Dyson V12 Detect Slim Cordless Vacuum Cleaner",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 549.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/dyson-v12-detect-slim-cordless-vacuum-cleaner"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0128",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect",
+      "offer": {
+        "title": "Dyson Gen5detect Cordless Vacuum Cleaner",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 849.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/dyson-gen5detect-cordless-vacuum-cleaner"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0129",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect",
+      "offer": {
+        "title": "Dyson V15 Detect Cordless Vacuum Cleaner, Yellow/Nickel - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 461.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/dyson-v15-detect"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "VACU-0130",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect",
+      "offer": {
+        "title": "Dyson V15 Detect Cordless Vacuum Cleaner, Yellow/Nickel - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 399.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/dyson-v15-detect"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "VACU-0131",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect refurbished",
+      "offer": {
+        "title": "Dyson V15 Detect Cordless Vacuum - Dyson Official Refurbished (Save 47% off MSRP!)",
+        "merchant": "Dyson Outlet",
+        "merchantDomain": "dyson.com",
+        "itemPriceUsd": 399.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 749.99,
+        "claimedDiscountPct": 47,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.dyson.com/deal/dyson-v15-detect"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "VACU-0132",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect",
+      "offer": {
+        "title": "Dyson V15 Detect Complete + Floor Dok Multi-Accessory Bundle",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 899.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/dyson-v15-detect-complete-floor-dok-multi-access"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "VACU-0133",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15-detect",
+      "query": "Dyson V15 Detect",
+      "offer": {
+        "title": "Dyson Supersonic Hair Dryer Iron/Fuchsia HD07",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 429.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/dyson-supersonic-hair-dryer-iron-fuchsia-hd07"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "VACU-0134",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15s-submarine",
+      "query": "Dyson V15s Detect Submarine",
+      "offer": {
+        "title": "Dyson V15s Detect Submarine Wet and Dry Cordless Vacuum Cleaner",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 749.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/dyson-v15s-detect-submarine-wet-and-dry-cordless"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "VACU-0135",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15s-submarine",
+      "query": "Dyson V15s Submarine Wet Dry Vacuum",
+      "offer": {
+        "title": "Dyson V15s Submarine Cordless Vacuum with Wet Roller Head",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 759.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/dyson-v15s-submarine-cordless-vacuum-with-wet-ro"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "VACU-0136",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15s-submarine",
+      "query": "Dyson V15s Detect Submarine refurbished",
+      "offer": {
+        "title": "Dyson V15s Detect Submarine - Dyson Official Outlet Refurbished",
+        "merchant": "Dyson Official Outlet",
+        "merchantDomain": "dyson.com",
+        "itemPriceUsd": 549.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.dyson.com/p/dyson-v15s-submarine"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "VACU-0137",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15s-submarine",
+      "query": "Dyson V15s Detect Submarine",
+      "offer": {
+        "title": "Replacement Wet Roller Brush Bar for Dyson V15s Detect Submarine",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 34.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000136"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0138",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15s-submarine",
+      "query": "Dyson V15s Detect Submarine",
+      "offer": {
+        "title": "Trigger Lock and Crevice Tool Kit for Dyson V15s Submarine",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 15.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000137"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0139",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15s-submarine",
+      "query": "Dyson V15s Detect Submarine",
+      "offer": {
+        "title": "Dyson V15 Detect Cordless Vacuum Cleaner (Dry Only)",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 599.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/dyson-v15-detect-cordless-vacuum-cleaner-dry-onl"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0140",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15s-submarine",
+      "query": "Dyson V15s Detect Submarine",
+      "offer": {
+        "title": "Dyson WashG1 Wet Floor Cleaner",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 699.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/dyson-washg1-wet-floor-cleaner"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0141",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15s-submarine",
+      "query": "Dyson V15s Detect Submarine",
+      "offer": {
+        "title": "Dyson V8 Cordless Stick Vacuum",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 349.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/dyson-v8-cordless-stick-vacuum"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0142",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15s-submarine",
+      "query": "Dyson V15s Detect Submarine",
+      "offer": {
+        "title": "Dyson V15s Detect Submarine Wet and Dry Cordless Vacuum Cleaner - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 629.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/dyson-v15s-submarine"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "VACU-0143",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15s-submarine",
+      "query": "Dyson V15s Detect Submarine",
+      "offer": {
+        "title": "Dyson V15s Detect Submarine Wet and Dry Cordless Vacuum Cleaner - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 549.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/dyson-v15s-submarine"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "VACU-0144",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15s-submarine",
+      "query": "Dyson V15s Detect Submarine",
+      "offer": {
+        "title": "Dyson V15s Detect Submarine Wet and Dry Cordless Vacuum Cleaner",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 940.49,
+        "shippingUsd": 0,
+        "originalPriceUsd": 1348.99,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 892.99,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/dyson-v15s-submarine"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "VACU-0145",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15s-submarine",
+      "query": "Dyson V15s Detect Submarine",
+      "offer": {
+        "title": "Dyson V15s Detect Submarine Wet and Dry Cordless Vacuum Cleaner - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 302.49,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000144"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "VACU-0146",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15s-submarine",
+      "query": "Dyson V15s Detect Submarine",
+      "offer": {
+        "title": "Dyson V15s Detect Submarine Mega Bundle with Extra Battery & Floor Dok",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 1099.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/dyson-v15s-detect-submarine-mega-bundle-with-ext"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "VACU-0147",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v15s-submarine",
+      "query": "Dyson V15s Detect Submarine",
+      "offer": {
+        "title": "Dyson Airwrap Multi-Styler Complete Long Nickel/Copper",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 599.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/dyson-airwrap-multi-styler-complete-long-nickel-"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "VACU-0148",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v11",
+      "query": "Dyson V11 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V11 Cordless Stick Vacuum Cleaner, Nickel/Blue",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 399.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/dyson-v11-cordless-stick-vacuum-cleaner-nickel-b"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "VACU-0149",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v11",
+      "query": "Dyson V11",
+      "offer": {
+        "title": "Dyson V11 Cordless Vacuum with High Torque Cleaner Head",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 409.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/dyson-v11-cordless-vacuum-with-high-torque-clean"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "VACU-0150",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v11",
+      "query": "Dyson V11 Cordless Vacuum refurbished",
+      "offer": {
+        "title": "Dyson V11 Cordless Vacuum - Dyson Official Refurbished",
+        "merchant": "Dyson Official Outlet",
+        "merchantDomain": "dyson.com",
+        "itemPriceUsd": 269.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.dyson.com/p/dyson-v11"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "VACU-0151",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v11",
+      "query": "Dyson V11 Cordless Vacuum",
+      "offer": {
+        "title": "Replacement Click-In Battery Pack 25.2V for Dyson V11 Vacuum",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 54.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000150"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0152",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v11",
+      "query": "Dyson V11 Cordless Vacuum",
+      "offer": {
+        "title": "Torque Drive Cleaner Head Replacement Only for Dyson V11",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 79,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000151"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0153",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v11",
+      "query": "Dyson V11 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V11 Cordless Stick Vacuum Cleaner, Nickel/Blue",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 72,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/dyson-v11"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "VACU-0154",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v11",
+      "query": "Dyson V11 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V15 Detect Cordless Vacuum Cleaner",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 649.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/dyson-v15-detect-cordless-vacuum-cleaner"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0155",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v11",
+      "query": "Dyson V11 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V8 Cordless Vacuum Cleaner",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/dyson-v8-cordless-vacuum-cleaner"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0156",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v11",
+      "query": "Dyson V11 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V10 Animal Cordless Stick Vacuum",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 399.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/dyson-v10-animal-cordless-stick-vacuum"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0157",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v11",
+      "query": "Dyson V11 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V11 Cordless Stick Vacuum Cleaner, Nickel/Blue - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 335.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/dyson-v11"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "VACU-0158",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v11",
+      "query": "Dyson V11 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V11 Cordless Stick Vacuum Cleaner, Nickel/Blue - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 269.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/dyson-v11"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "VACU-0159",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v11",
+      "query": "Dyson V11 Cordless Vacuum refurbished",
+      "offer": {
+        "title": "Dyson V11 Cordless Vacuum - Dyson Official Refurbished (Save 53% off MSRP!)",
+        "merchant": "Dyson Outlet",
+        "merchantDomain": "dyson.com",
+        "itemPriceUsd": 269.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 569.99,
+        "claimedDiscountPct": 53,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.dyson.com/deal/dyson-v11"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "VACU-0160",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v11",
+      "query": "Dyson V11 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V11 Value Bundle with Floor Dok and 5 Bonus Tools",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 619.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/dyson-v11-value-bundle-with-floor-dok-and-5-bonu"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "VACU-0161",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v11",
+      "query": "Dyson V11 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson Purifier Hot+Cool Formaldehyde HP09 Air Purifier Fan",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 699.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/dyson-purifier-hot-cool-formaldehyde-hp09-air-pu"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "VACU-0162",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v8",
+      "query": "Dyson V8 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V8 Cordless Stick Vacuum Cleaner, Silver/Nickel",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/dyson-v8-cordless-stick-vacuum-cleaner-silver-ni"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "VACU-0163",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v8",
+      "query": "Dyson V8",
+      "offer": {
+        "title": "Dyson V8 Plus Cordless Vacuum with Motorbar Cleaner Head",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 309.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/dyson-v8-plus-cordless-vacuum-with-motorbar-clea"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "VACU-0164",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v8",
+      "query": "Dyson V8 Cordless Vacuum refurbished",
+      "offer": {
+        "title": "Dyson V8 Cordless Vacuum - Dyson Certified Refurbished",
+        "merchant": "Dyson Official Outlet",
+        "merchantDomain": "dyson.com",
+        "itemPriceUsd": 199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.dyson.com/p/dyson-v8"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "VACU-0165",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v8",
+      "query": "Dyson V8 Cordless Vacuum",
+      "offer": {
+        "title": "6000mAh Replacement Battery Compatible with Dyson V8 Vacuum",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 32.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000164"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0166",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v8",
+      "query": "Dyson V8 Cordless Vacuum",
+      "offer": {
+        "title": "Pre and Post Motor Filter Pack for Dyson V8 Cordless Vacuum",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 14.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000165"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0167",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v8",
+      "query": "Dyson V8 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V11 Cordless Stick Vacuum Cleaner",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 469.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20000166?_skw=Dyson%20V8%20Cordless%20Vacuum"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0168",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v8",
+      "query": "Dyson V8 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V15 Detect Cordless Vacuum",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 649.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/dyson-v15-detect-cordless-vacuum"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0169",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v8",
+      "query": "Dyson V8 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V7 Motorhead Cordless Stick Vacuum",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 249.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/dyson-v7-motorhead-cordless-stick-vacuum"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0170",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v8",
+      "query": "Dyson V8 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V8 Cordless Stick Vacuum Cleaner, Silver/Nickel - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 251.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/dyson-v8"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "VACU-0171",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v8",
+      "query": "Dyson V8 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V8 Cordless Stick Vacuum Cleaner, Silver/Nickel - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/dyson-v8"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "VACU-0172",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v8",
+      "query": "Dyson V8 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V8 Cordless Stick Vacuum Cleaner, Silver/Nickel",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 465.29,
+        "shippingUsd": 0,
+        "originalPriceUsd": 667.39,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 441.79,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/dyson-v8"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "VACU-0173",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v8",
+      "query": "Dyson V8 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V8 Cordless Stick Vacuum Cleaner, Silver/Nickel - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 109.99,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000172"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "VACU-0174",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v8",
+      "query": "Dyson V8 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson V8 Starter Bundle with Wall Dock & Extra Filter Kit",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 499.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/dyson-v8-starter-bundle-with-wall-dock-extra-fil"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "VACU-0175",
+      "category": "vacuums-floor-care",
+      "familyId": "dyson-v8",
+      "query": "Dyson V8 Cordless Vacuum",
+      "offer": {
+        "title": "Dyson Airstrait Wet-to-Dry Hair Straightener Prussian Blue",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 499.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/dyson-airstrait-wet-to-dry-hair-straightener-pru"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "VACU-0176",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-qrevo-s",
+      "query": "Roborock Qrevo S",
+      "offer": {
+        "title": "Roborock Qrevo S Robot Vacuum and Mop with Multifunctional Auto-Empty Dock",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 519.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/roborock-qrevo-s-robot-vacuum-and-mop-with-multi"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "VACU-0177",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-qrevo-s",
+      "query": "Roborock Qrevo S Robot Vacuum",
+      "offer": {
+        "title": "Roborock Qrevo S 7000Pa Self-Drying Robot Vacuum and Mop, Black",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 529.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/roborock-qrevo-s-7000pa-self-drying-robot-vacuum"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "VACU-0178",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-qrevo-s",
+      "query": "Roborock Qrevo S refurbished",
+      "offer": {
+        "title": "Roborock Qrevo S Robot Vacuum - eBay Certified Refurbished",
+        "merchant": "Roborock Official Outlet",
+        "merchantDomain": "roborock.com",
+        "itemPriceUsd": 369.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.roborock.com/p/roborock-qrevo-s"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "VACU-0179",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-qrevo-s",
+      "query": "Roborock Qrevo S",
+      "offer": {
+        "title": "12-Pack Dust Bags and Mop Pads Compatible with Roborock Qrevo S",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 23.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000178"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0180",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-qrevo-s",
+      "query": "Roborock Qrevo S",
+      "offer": {
+        "title": "Replacement Main Brush and Side Brushes Kit for Roborock Qrevo S",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 18.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000179"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0181",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-qrevo-s",
+      "query": "Roborock Qrevo S",
+      "offer": {
+        "title": "Roborock Qrevo S Robot Vacuum and Mop with Multifunctional Auto-Empty Dock",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 93.6,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/roborock-qrevo-s"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "VACU-0182",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-qrevo-s",
+      "query": "Roborock Qrevo S",
+      "offer": {
+        "title": "Roborock Qrevo Master Robot Vacuum and Mop with FlexiArm",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/roborock-qrevo-master-robot-vacuum-and-mop-with-"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0183",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-qrevo-s",
+      "query": "Roborock Qrevo S",
+      "offer": {
+        "title": "Roborock Qrevo Pro Robot Vacuum and Mop",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 699.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/roborock-qrevo-pro-robot-vacuum-and-mop"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0184",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-qrevo-s",
+      "query": "Roborock Qrevo S",
+      "offer": {
+        "title": "Roborock S8 MaxV Ultra Robot Vacuum and Mop",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1399.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/roborock-s8-maxv-ultra-robot-vacuum-and-mop"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0185",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-qrevo-s",
+      "query": "Roborock Qrevo S",
+      "offer": {
+        "title": "Roborock Qrevo S Robot Vacuum and Mop with Multifunctional Auto-Empty Dock - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 436.79,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/roborock-qrevo-s"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "VACU-0186",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-qrevo-s",
+      "query": "Roborock Qrevo S",
+      "offer": {
+        "title": "Roborock Qrevo S Robot Vacuum and Mop with Multifunctional Auto-Empty Dock - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 369.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/roborock-qrevo-s"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "VACU-0187",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-qrevo-s",
+      "query": "Roborock Qrevo S refurbished",
+      "offer": {
+        "title": "Roborock Qrevo S Robot Vacuum - eBay Certified Refurbished (Save 54% off MSRP!)",
+        "merchant": "Roborock Outlet",
+        "merchantDomain": "roborock.com",
+        "itemPriceUsd": 369.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 799.99,
+        "claimedDiscountPct": 54,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.roborock.com/deal/roborock-qrevo-s"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "VACU-0188",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-qrevo-s",
+      "query": "Roborock Qrevo S",
+      "offer": {
+        "title": "Roborock Qrevo S Value Bundle with 12 Dust Bags & 1L Cleaning Solution",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 629.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/roborock-qrevo-s-value-bundle-with-12-dust-bags-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "VACU-0189",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-qrevo-s",
+      "query": "Roborock Qrevo S",
+      "offer": {
+        "title": "Roborock Dyad Pro Wet and Dry Cordless Stick Vacuum",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 349.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/roborock-dyad-pro-wet-and-dry-cordless-stick-vac"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "VACU-0190",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-s8-maxv-ultra",
+      "query": "Roborock S8 MaxV Ultra",
+      "offer": {
+        "title": "Roborock S8 MaxV Ultra Robot Vacuum and Mop with 8-in-1 RockDock Ultra",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 1099.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/roborock-s8-maxv-ultra-robot-vacuum-and-mop-with"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "VACU-0191",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-s8-maxv-ultra",
+      "query": "Roborock S8 MaxV Ultra Robot Vacuum",
+      "offer": {
+        "title": "Roborock S8 MaxV Ultra 10000Pa Robot Vacuum & Mop, White",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 1109.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/roborock-s8-maxv-ultra-10000pa-robot-vacuum-mop-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "VACU-0192",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-s8-maxv-ultra",
+      "query": "Roborock S8 MaxV Ultra refurbished",
+      "offer": {
+        "title": "Roborock S8 MaxV Ultra - Official Refurbished with 2-Yr Warranty",
+        "merchant": "Roborock Official Outlet",
+        "merchantDomain": "roborock.com",
+        "itemPriceUsd": 799.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.roborock.com/p/roborock-s8-maxv-ultra"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "VACU-0193",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-s8-maxv-ultra",
+      "query": "Roborock S8 MaxV Ultra",
+      "offer": {
+        "title": "Replacement Mop Cloths & HEPA Filters for Roborock S8 MaxV Ultra",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000192"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0194",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-s8-maxv-ultra",
+      "query": "Roborock S8 MaxV Ultra",
+      "offer": {
+        "title": "Auto-Empty Dust Bags 8-Pack for Roborock S8 MaxV Ultra Dock",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 19.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000193"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0195",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-s8-maxv-ultra",
+      "query": "Roborock S8 MaxV Ultra",
+      "offer": {
+        "title": "Roborock S8 Pro Ultra Robot Vacuum and Mop",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 999.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/roborock-s8-pro-ultra-robot-vacuum-and-mop"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0196",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-s8-maxv-ultra",
+      "query": "Roborock S8 MaxV Ultra",
+      "offer": {
+        "title": "Roborock S8 Max Ultra Robot Vacuum and Mop",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 1199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/roborock-s8-max-ultra-robot-vacuum-and-mop"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0197",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-s8-maxv-ultra",
+      "query": "Roborock S8 MaxV Ultra",
+      "offer": {
+        "title": "Roborock Qrevo S Robot Vacuum and Mop",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 519.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/roborock-qrevo-s-robot-vacuum-and-mop"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0198",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-s8-maxv-ultra",
+      "query": "Roborock S8 MaxV Ultra",
+      "offer": {
+        "title": "Roborock S8 MaxV Ultra Robot Vacuum and Mop with 8-in-1 RockDock Ultra - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 923.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/roborock-s8-maxv-ultra"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "VACU-0199",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-s8-maxv-ultra",
+      "query": "Roborock S8 MaxV Ultra",
+      "offer": {
+        "title": "Roborock S8 MaxV Ultra Robot Vacuum and Mop with 8-in-1 RockDock Ultra - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 799.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/roborock-s8-maxv-ultra"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "VACU-0200",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-s8-maxv-ultra",
+      "query": "Roborock S8 MaxV Ultra",
+      "offer": {
+        "title": "Roborock S8 MaxV Ultra Robot Vacuum and Mop with 8-in-1 RockDock Ultra",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 1781.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 2555.99,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 1691.99,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/roborock-s8-maxv-ultra"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "VACU-0201",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-s8-maxv-ultra",
+      "query": "Roborock S8 MaxV Ultra",
+      "offer": {
+        "title": "Roborock S8 MaxV Ultra Robot Vacuum and Mop with 8-in-1 RockDock Ultra - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 439.99,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000200"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "VACU-0202",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-s8-maxv-ultra",
+      "query": "Roborock S8 MaxV Ultra",
+      "offer": {
+        "title": "Roborock S8 MaxV Ultra Mega Bundle with Refill Kit",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 1499.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/roborock-s8-maxv-ultra-mega-bundle-with-refill-k"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "VACU-0203",
+      "category": "vacuums-floor-care",
+      "familyId": "roborock-s8-maxv-ultra",
+      "query": "Roborock S8 MaxV Ultra",
+      "offer": {
+        "title": "Roborock Flexi Pro Wet Dry Cordless Stick Vacuum Cleaner",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 399.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/roborock-flexi-pro-wet-dry-cordless-stick-vacuum"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "VACU-0204",
+      "category": "vacuums-floor-care",
+      "familyId": "shark-stratos-iz862h",
+      "query": "Shark Stratos Cordless Vacuum IZ862H",
+      "offer": {
+        "title": "Shark Stratos Cordless Vacuum IZ862H with Clean Sense IQ and MultiFLEX",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/shark-stratos-cordless-vacuum-iz862h-with-clean-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "VACU-0205",
+      "category": "vacuums-floor-care",
+      "familyId": "shark-stratos-iz862h",
+      "query": "Shark IZ862H",
+      "offer": {
+        "title": "Shark IZ862H Stratos Cordless Stick Vacuum Cleaner, Charcoal",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 309.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/shark-iz862h-stratos-cordless-stick-vacuum-clean"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "VACU-0206",
+      "category": "vacuums-floor-care",
+      "familyId": "shark-stratos-iz862h",
+      "query": "Shark Stratos Cordless Vacuum IZ862H refurbished",
+      "offer": {
+        "title": "Shark Stratos Cordless IZ862H - Factory Refurbished",
+        "merchant": "Shark Official Outlet",
+        "merchantDomain": "shark.com",
+        "itemPriceUsd": 199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.shark.com/p/shark-stratos-iz862h"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "VACU-0207",
+      "category": "vacuums-floor-care",
+      "familyId": "shark-stratos-iz862h",
+      "query": "Shark Stratos Cordless Vacuum IZ862H",
+      "offer": {
+        "title": "OEM Replacement Battery XBATR725SL for Shark Stratos IZ862H",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 69.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000206"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0208",
+      "category": "vacuums-floor-care",
+      "familyId": "shark-stratos-iz862h",
+      "query": "Shark Stratos Cordless Vacuum IZ862H",
+      "offer": {
+        "title": "Replacement Foam & Felt Filters for Shark Stratos IZ862H Vacuum",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 15.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000207"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0209",
+      "category": "vacuums-floor-care",
+      "familyId": "shark-stratos-iz862h",
+      "query": "Shark Stratos Cordless Vacuum IZ862H",
+      "offer": {
+        "title": "Shark Stratos Cordless Vacuum IZ862H with Clean Sense IQ and MultiFLEX",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 54,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/shark-stratos-iz862h"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "VACU-0210",
+      "category": "vacuums-floor-care",
+      "familyId": "shark-stratos-iz862h",
+      "query": "Shark Stratos Cordless Vacuum IZ862H",
+      "offer": {
+        "title": "Shark Stratos Upright Vacuum with DuoClean PowerFins AZ3002",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 349.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "AZ3002",
+        "rawProductUrl": "https://www.ebay.com/itm/20000209?_skw=Shark%20Stratos%20Cordless%20Vacuum%20IZ862H"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0211",
+      "category": "vacuums-floor-care",
+      "familyId": "shark-stratos-iz862h",
+      "query": "Shark Stratos Cordless Vacuum IZ862H",
+      "offer": {
+        "title": "Shark Vertex Pro Cordless Stick Vacuum IZ682H",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 279.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "IZ682H",
+        "rawProductUrl": "https://www.walmart.com/ip/shark-vertex-pro-cordless-stick-vacuum-iz682h"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0212",
+      "category": "vacuums-floor-care",
+      "familyId": "shark-stratos-iz862h",
+      "query": "Shark Stratos Cordless Vacuum IZ862H",
+      "offer": {
+        "title": "Shark Navigator Lift-Away Upright Vacuum NV352",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 159.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "NV352",
+        "rawProductUrl": "https://www.walmart.com/ip/shark-navigator-lift-away-upright-vacuum-nv352"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0213",
+      "category": "vacuums-floor-care",
+      "familyId": "shark-stratos-iz862h",
+      "query": "Shark Stratos Cordless Vacuum IZ862H",
+      "offer": {
+        "title": "Shark Stratos Cordless Vacuum IZ862H with Clean Sense IQ and MultiFLEX - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 251.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/shark-stratos-iz862h"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "VACU-0214",
+      "category": "vacuums-floor-care",
+      "familyId": "shark-stratos-iz862h",
+      "query": "Shark Stratos Cordless Vacuum IZ862H",
+      "offer": {
+        "title": "Shark Stratos Cordless Vacuum IZ862H with Clean Sense IQ and MultiFLEX - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/shark-stratos-iz862h"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "VACU-0215",
+      "category": "vacuums-floor-care",
+      "familyId": "shark-stratos-iz862h",
+      "query": "Shark Stratos Cordless Vacuum IZ862H refurbished",
+      "offer": {
+        "title": "Shark Stratos Cordless IZ862H - Factory Refurbished (Save 60% off MSRP!)",
+        "merchant": "Shark Outlet",
+        "merchantDomain": "shark.com",
+        "itemPriceUsd": 199.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 499.99,
+        "claimedDiscountPct": 60,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.shark.com/deal/shark-stratos-iz862h"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "VACU-0216",
+      "category": "vacuums-floor-care",
+      "familyId": "shark-stratos-iz862h",
+      "query": "Shark Stratos Cordless Vacuum IZ862H",
+      "offer": {
+        "title": "Shark Stratos Cordless IZ862H Value Bundle with Extra Battery & Odor Cartridges",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 429.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/shark-stratos-cordless-iz862h-value-bundle-with-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "VACU-0217",
+      "category": "vacuums-floor-care",
+      "familyId": "shark-stratos-iz862h",
+      "query": "Shark Stratos Cordless Vacuum IZ862H",
+      "offer": {
+        "title": "Shark FlexStyle Air Styling & Drying System HD430",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 269.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/shark-flexstyle-air-styling-drying-system-hd430"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "VACU-0218",
+      "category": "vacuums-floor-care",
+      "familyId": "bissell-little-green-1400b",
+      "query": "BISSELL Little Green 1400B",
+      "offer": {
+        "title": "BISSELL Little Green Multi-Purpose Portable Carpet and Upholstery Cleaner 1400B",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 98,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/bissell-little-green-multi-purpose-portable-carp"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "VACU-0219",
+      "category": "vacuums-floor-care",
+      "familyId": "bissell-little-green-1400b",
+      "query": "Bissell Little Green Portable Carpet Cleaner",
+      "offer": {
+        "title": "BISSELL 1400M Little Green Portable Carpet Cleaner with HydroRinse Tool",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 108,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/bissell-1400m-little-green-portable-carpet-clean"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "VACU-0220",
+      "category": "vacuums-floor-care",
+      "familyId": "bissell-little-green-1400b",
+      "query": "BISSELL Little Green 1400B refurbished",
+      "offer": {
+        "title": "BISSELL Little Green 1400B - Manufacturer Refurbished",
+        "merchant": "Bissell Official Outlet",
+        "merchantDomain": "bissell.com",
+        "itemPriceUsd": 68,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.bissell.com/p/bissell-little-green-1400b"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "VACU-0221",
+      "category": "vacuums-floor-care",
+      "familyId": "bissell-little-green-1400b",
+      "query": "BISSELL Little Green 1400B",
+      "offer": {
+        "title": "Replacement Dirty Water Tank Only for BISSELL Little Green 1400B",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000220"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0222",
+      "category": "vacuums-floor-care",
+      "familyId": "bissell-little-green-1400b",
+      "query": "BISSELL Little Green 1400B",
+      "offer": {
+        "title": "BISSELL Spot & Stain Cleaning Formula 32oz for Little Green 1400B",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 12.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000221"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "VACU-0223",
+      "category": "vacuums-floor-care",
+      "familyId": "bissell-little-green-1400b",
+      "query": "BISSELL Little Green 1400B",
+      "offer": {
+        "title": "BISSELL Little Green ProHeat Portable Carpet Cleaner 2513G",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 133.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "2513G",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/bissell-little-green-proheat-portable-carpet-cle"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0224",
+      "category": "vacuums-floor-care",
+      "familyId": "bissell-little-green-1400b",
+      "query": "BISSELL Little Green 1400B",
+      "offer": {
+        "title": "BISSELL Little Green HydroSteam Carpet Cleaner 3618",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 229.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "3618",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/bissell-little-green-hydrosteam-carpet-cleaner-3"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0225",
+      "category": "vacuums-floor-care",
+      "familyId": "bissell-little-green-1400b",
+      "query": "BISSELL Little Green 1400B",
+      "offer": {
+        "title": "BISSELL SpotClean Pro Portable Carpet Cleaner 3624",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 175,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "3624",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/bissell-spotclean-pro-portable-carpet-cleaner-36"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "VACU-0226",
+      "category": "vacuums-floor-care",
+      "familyId": "bissell-little-green-1400b",
+      "query": "BISSELL Little Green 1400B",
+      "offer": {
+        "title": "BISSELL Little Green Multi-Purpose Portable Carpet and Upholstery Cleaner 1400B - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 82.32,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/bissell-little-green-1400b"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "VACU-0227",
+      "category": "vacuums-floor-care",
+      "familyId": "bissell-little-green-1400b",
+      "query": "BISSELL Little Green 1400B",
+      "offer": {
+        "title": "BISSELL Little Green Multi-Purpose Portable Carpet and Upholstery Cleaner 1400B - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 68,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/bissell-little-green-1400b"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "VACU-0228",
+      "category": "vacuums-floor-care",
+      "familyId": "bissell-little-green-1400b",
+      "query": "BISSELL Little Green 1400B",
+      "offer": {
+        "title": "BISSELL Little Green Multi-Purpose Portable Carpet and Upholstery Cleaner 1400B",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 122.35,
+        "shippingUsd": 0,
+        "originalPriceUsd": 175.5,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 116.17,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/bissell-little-green-1400b"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "VACU-0229",
+      "category": "vacuums-floor-care",
+      "familyId": "bissell-little-green-1400b",
+      "query": "BISSELL Little Green 1400B",
+      "offer": {
+        "title": "BISSELL Little Green Multi-Purpose Portable Carpet and Upholstery Cleaner 1400B - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 37.4,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000228"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "VACU-0230",
+      "category": "vacuums-floor-care",
+      "familyId": "bissell-little-green-1400b",
+      "query": "BISSELL Little Green 1400B",
+      "offer": {
+        "title": "BISSELL Little Green 1400B Starter Bundle with 3x Cleaning Formulas",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 149.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/bissell-little-green-1400b-starter-bundle-with-3"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "VACU-0231",
+      "category": "vacuums-floor-care",
+      "familyId": "bissell-little-green-1400b",
+      "query": "BISSELL Little Green 1400B",
+      "offer": {
+        "title": "BISSELL CrossWave HydroSteam Plus Wet Dry Vacuum 35151",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/bissell-crosswave-hydrosteam-plus-wet-dry-vacuum"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    }
+  ]
+}

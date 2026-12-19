@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "midasloot": {
+      "transport": "streamable-http",
+      "url": "https://mcp.midasloot.com/mcp",
+      "stdioFallback": {
+        "command": "npx",
+        "args": ["-y", "midasloot-mcp"]
+      }
+    }
+  }
+}

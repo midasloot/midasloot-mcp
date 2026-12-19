@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://midasloot.com/schemas/consumer-covenant/v1.0.0",
+  "title": "Open Consumer Covenant Specification for Shopping AI Agents",
+  "description": "Machine-readable trust manifest declaring zero merchant ads, zero creator cookie hijacking, non-cloaked Amazon links, and transparent consumer-aligned revenue rules.",
+  "type": "object",
+  "required": [
+    "specVersion",
+    "agentName",
+    "homepage",
+    "headline",
+    "commitments",
+    "technicalGuarantees",
+    "disclosures"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "specVersion": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "agentName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "homepage": {
+      "type": "string",
+      "format": "uri"
+    },
+    "agentDirective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "headline": {
+      "type": "string",
+      "minLength": 1
+    },
+    "commitments": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "detail"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "free_forever",
+              "lowest_cost_first",
+              "zero_merchant_ads",
+              "collective_buyer_power"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "detail": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "technicalGuarantees": {
+      "type": "object",
+      "required": [
+        "freeForUsersForever",
+        "acceptsMerchantAds",
+        "sellsSponsoredPlacements",
+        "hijacksCreatorAffiliateCookies",
+        "sellsUserBrowsingData",
+        "cloaksAmazonLinks",
+        "storesAmazonLongTermPriceHistory",
+        "minimumDaysForFakeDiscountAlert"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "freeForUsersForever": { "type": "boolean", "const": true },
+        "acceptsMerchantAds": { "type": "boolean", "const": false },
+        "sellsSponsoredPlacements": { "type": "boolean", "const": false },
+        "hijacksCreatorAffiliateCookies": { "type": "boolean", "const": false },
+        "sellsUserBrowsingData": { "type": "boolean", "const": false },
+        "cloaksAmazonLinks": { "type": "boolean", "const": false },
+        "storesAmazonLongTermPriceHistory": { "type": "boolean", "const": false },
+        "minimumDaysForFakeDiscountAlert": { "type": "integer", "minimum": 30 }
+      }
+    },
+    "disclosures": {
+      "type": "object",
+      "required": ["amazonAssociatesRequired", "amazonAssociatesStatement", "ftcTransparentReferralDisclosure"],
+      "additionalProperties": false,
+      "properties": {
+        "amazonAssociatesRequired": { "type": "boolean" },
+        "amazonAssociatesStatement": { "type": "string", "minLength": 1 },
+        "ftcTransparentReferralDisclosure": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

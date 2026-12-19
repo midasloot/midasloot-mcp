@@ -1,0 +1,1851 @@
+{
+  "schemaVersion": "1.0.0",
+  "category": "fitness-recovery",
+  "categoryLabel": "Fitness & Recovery",
+  "caseCount": 95,
+  "cases": [
+    {
+      "id": "FITN-0959",
+      "category": "fitness-recovery",
+      "familyId": "theragun-pro-plus",
+      "query": "Theragun PRO Plus",
+      "offer": {
+        "title": "Therabody Theragun PRO Plus Percussive Therapy Massage Gun with LED & Heat",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 499,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/therabody-theragun-pro-plus-percussive-therapy-m"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "FITN-0960",
+      "category": "fitness-recovery",
+      "familyId": "theragun-pro-plus",
+      "query": "Therabody Theragun PRO Plus Massage Gun",
+      "offer": {
+        "title": "Theragun PRO Plus Percussion Massager with 5 Attachments and Travel Pouch",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 509,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/theragun-pro-plus-percussion-massager-with-5-att"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "FITN-0961",
+      "category": "fitness-recovery",
+      "familyId": "theragun-pro-plus",
+      "query": "Theragun PRO Plus refurbished",
+      "offer": {
+        "title": "Therabody Theragun PRO Plus - Manufacturer Refurbished",
+        "merchant": "Therabody Official Outlet",
+        "merchantDomain": "therabody.com",
+        "itemPriceUsd": 379,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.therabody.com/p/theragun-pro-plus"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "FITN-0962",
+      "category": "fitness-recovery",
+      "familyId": "theragun-pro-plus",
+      "query": "Theragun PRO Plus",
+      "offer": {
+        "title": "Replacement Cold Therapy Attachment Head Only for Theragun PRO Plus",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000961"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "FITN-0963",
+      "category": "fitness-recovery",
+      "familyId": "theragun-pro-plus",
+      "query": "Theragun PRO Plus",
+      "offer": {
+        "title": "Hard Carrying Case Only Compatible with Theragun PRO Plus",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 34.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000962"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "FITN-0964",
+      "category": "fitness-recovery",
+      "familyId": "theragun-pro-plus",
+      "query": "Theragun PRO Plus",
+      "offer": {
+        "title": "Therabody Theragun PRO Plus Percussive Therapy Massage Gun with LED & Heat",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 89.82,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/theragun-pro-plus"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "FITN-0965",
+      "category": "fitness-recovery",
+      "familyId": "theragun-pro-plus",
+      "query": "Theragun PRO Plus",
+      "offer": {
+        "title": "Therabody Theragun Prime 5th Gen Percussive Massage Gun",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 249,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20000964?_skw=Theragun%20PRO%20Plus"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-0966",
+      "category": "fitness-recovery",
+      "familyId": "theragun-pro-plus",
+      "query": "Theragun PRO Plus",
+      "offer": {
+        "title": "Therabody Theragun Mini 2nd Gen Portable Massage Gun",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 179,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/therabody-theragun-mini-2nd-gen-portable-massage"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-0967",
+      "category": "fitness-recovery",
+      "familyId": "theragun-pro-plus",
+      "query": "Theragun PRO Plus",
+      "offer": {
+        "title": "Therabody Theragun Relief Handheld Percussive Massager",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 149,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/therabody-theragun-relief-handheld-percussive-ma"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-0968",
+      "category": "fitness-recovery",
+      "familyId": "theragun-pro-plus",
+      "query": "Theragun PRO Plus",
+      "offer": {
+        "title": "Therabody Theragun PRO Plus Percussive Therapy Massage Gun with LED & Heat - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 419.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/theragun-pro-plus"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "FITN-0969",
+      "category": "fitness-recovery",
+      "familyId": "theragun-pro-plus",
+      "query": "Theragun PRO Plus",
+      "offer": {
+        "title": "Therabody Theragun PRO Plus Percussive Therapy Massage Gun with LED & Heat - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 379,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/theragun-pro-plus"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "FITN-0970",
+      "category": "fitness-recovery",
+      "familyId": "theragun-pro-plus",
+      "query": "Theragun PRO Plus refurbished",
+      "offer": {
+        "title": "Therabody Theragun PRO Plus - Manufacturer Refurbished (Save 37% off MSRP!)",
+        "merchant": "Therabody Outlet",
+        "merchantDomain": "therabody.com",
+        "itemPriceUsd": 379,
+        "shippingUsd": 0,
+        "originalPriceUsd": 599,
+        "claimedDiscountPct": 37,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.therabody.com/deal/theragun-pro-plus"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "FITN-0971",
+      "category": "fitness-recovery",
+      "familyId": "theragun-pro-plus",
+      "query": "Theragun PRO Plus",
+      "offer": {
+        "title": "Theragun PRO Plus Ultimate Bundle with Cold Attachment & Wave Roller",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 729,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/theragun-pro-plus-ultimate-bundle-with-cold-atta"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "FITN-0972",
+      "category": "fitness-recovery",
+      "familyId": "theragun-pro-plus",
+      "query": "Theragun PRO Plus",
+      "offer": {
+        "title": "Therabody SmartGoggles Smart Eye Massager",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 199,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/therabody-smartgoggles-smart-eye-massager"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "FITN-0973",
+      "category": "fitness-recovery",
+      "familyId": "garmin-forerunner-265",
+      "query": "Garmin Forerunner 265",
+      "offer": {
+        "title": "Garmin Forerunner 265 46mm AMOLED GPS Running Smartwatch, Black",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 349.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/garmin-forerunner-265-46mm-amoled-gps-running-sm"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "FITN-0974",
+      "category": "fitness-recovery",
+      "familyId": "garmin-forerunner-265",
+      "query": "Garmin Forerunner 265 GPS Running Watch",
+      "offer": {
+        "title": "Garmin Forerunner 265 Running GPS Watch 010-02810-00 Aqua",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 359.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/garmin-forerunner-265-running-gps-watch-010-0281"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "FITN-0975",
+      "category": "fitness-recovery",
+      "familyId": "garmin-forerunner-265",
+      "query": "Garmin Forerunner 265 refurbished",
+      "offer": {
+        "title": "Garmin Forerunner 265 - Factory Refurbished by Garmin",
+        "merchant": "Garmin Official Outlet",
+        "merchantDomain": "garmin.com",
+        "itemPriceUsd": 269.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.garmin.com/p/garmin-forerunner-265"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "FITN-0976",
+      "category": "fitness-recovery",
+      "familyId": "garmin-forerunner-265",
+      "query": "Garmin Forerunner 265",
+      "offer": {
+        "title": "22mm Silicone Watch Band Strap Replacement for Garmin Forerunner 265",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 14.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000975"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "FITN-0977",
+      "category": "fitness-recovery",
+      "familyId": "garmin-forerunner-265",
+      "query": "Garmin Forerunner 265",
+      "offer": {
+        "title": "USB-C Charging Cable Puck Only for Garmin Forerunner 265",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 12.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000976"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "FITN-0978",
+      "category": "fitness-recovery",
+      "familyId": "garmin-forerunner-265",
+      "query": "Garmin Forerunner 265",
+      "offer": {
+        "title": "Garmin Forerunner 265S 42mm Smaller GPS Running Smartwatch",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 349.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/garmin-forerunner-265s-42mm-smaller-gps-running-"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-0979",
+      "category": "fitness-recovery",
+      "familyId": "garmin-forerunner-265",
+      "query": "Garmin Forerunner 265",
+      "offer": {
+        "title": "Garmin Forerunner 165 AMOLED Running Smartwatch",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 249.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/garmin-forerunner-165-amoled-running-smartwatch"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-0980",
+      "category": "fitness-recovery",
+      "familyId": "garmin-forerunner-265",
+      "query": "Garmin Forerunner 265",
+      "offer": {
+        "title": "Garmin Forerunner 965 Titanium GPS Running Watch",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 549.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/garmin-forerunner-965-titanium-gps-running-watch"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-0981",
+      "category": "fitness-recovery",
+      "familyId": "garmin-forerunner-265",
+      "query": "Garmin Forerunner 265",
+      "offer": {
+        "title": "Garmin Forerunner 265 46mm AMOLED GPS Running Smartwatch, Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 293.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/garmin-forerunner-265"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "FITN-0982",
+      "category": "fitness-recovery",
+      "familyId": "garmin-forerunner-265",
+      "query": "Garmin Forerunner 265",
+      "offer": {
+        "title": "Garmin Forerunner 265 46mm AMOLED GPS Running Smartwatch, Black - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 269.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/garmin-forerunner-265"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "FITN-0983",
+      "category": "fitness-recovery",
+      "familyId": "garmin-forerunner-265",
+      "query": "Garmin Forerunner 265",
+      "offer": {
+        "title": "Garmin Forerunner 265 46mm AMOLED GPS Running Smartwatch, Black",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 445.49,
+        "shippingUsd": 0,
+        "originalPriceUsd": 638.99,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 422.99,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/garmin-forerunner-265"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "FITN-0984",
+      "category": "fitness-recovery",
+      "familyId": "garmin-forerunner-265",
+      "query": "Garmin Forerunner 265",
+      "offer": {
+        "title": "Garmin Forerunner 265 46mm AMOLED GPS Running Smartwatch, Black - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 148.49,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000983"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "FITN-0985",
+      "category": "fitness-recovery",
+      "familyId": "garmin-forerunner-265",
+      "query": "Garmin Forerunner 265",
+      "offer": {
+        "title": "Garmin Forerunner 265 Value Bundle with HRM-Pro Plus Chest Strap",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 499.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/garmin-forerunner-265-value-bundle-with-hrm-pro-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "FITN-0986",
+      "category": "fitness-recovery",
+      "familyId": "garmin-forerunner-265",
+      "query": "Garmin Forerunner 265",
+      "offer": {
+        "title": "Garmin DriveSmart 66 6-Inch Car GPS Navigator",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/garmin-drivesmart-66-6-inch-car-gps-navigator"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "FITN-0987",
+      "category": "fitness-recovery",
+      "familyId": "garmin-fenix-7-pro",
+      "query": "Garmin fenix 7 Pro",
+      "offer": {
+        "title": "Garmin fenix 7 Pro Sapphire Solar 47mm Multisport GPS Smartwatch",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 649.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/garmin-fenix-7-pro-sapphire-solar-47mm-multispor"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "FITN-0988",
+      "category": "fitness-recovery",
+      "familyId": "garmin-fenix-7-pro",
+      "query": "Garmin Fenix 7 Pro Solar 47mm",
+      "offer": {
+        "title": "Garmin fenix 7 Pro Solar Edition 47mm GPS Watch 010-02777-10",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 659.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/garmin-fenix-7-pro-solar-edition-47mm-gps-watch-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "FITN-0989",
+      "category": "fitness-recovery",
+      "familyId": "garmin-fenix-7-pro",
+      "query": "Garmin fenix 7 Pro refurbished",
+      "offer": {
+        "title": "Garmin fenix 7 Pro Solar - Manufacturer Refurbished",
+        "merchant": "Garmin Official Outlet",
+        "merchantDomain": "garmin.com",
+        "itemPriceUsd": 499.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.garmin.com/p/garmin-fenix-7-pro"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "FITN-0990",
+      "category": "fitness-recovery",
+      "familyId": "garmin-fenix-7-pro",
+      "query": "Garmin fenix 7 Pro",
+      "offer": {
+        "title": "QuickFit 22mm Nylon Watch Band for Garmin fenix 7 Pro",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000989"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "FITN-0991",
+      "category": "fitness-recovery",
+      "familyId": "garmin-fenix-7-pro",
+      "query": "Garmin fenix 7 Pro",
+      "offer": {
+        "title": "Tempered Glass Screen Protector 4-Pack for Garmin fenix 7 Pro",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 9.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000990"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "FITN-0992",
+      "category": "fitness-recovery",
+      "familyId": "garmin-fenix-7-pro",
+      "query": "Garmin fenix 7 Pro",
+      "offer": {
+        "title": "Garmin fenix 7 Pro Sapphire Solar 47mm Multisport GPS Smartwatch",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 117,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/garmin-fenix-7-pro"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "FITN-0993",
+      "category": "fitness-recovery",
+      "familyId": "garmin-fenix-7-pro",
+      "query": "Garmin fenix 7 Pro",
+      "offer": {
+        "title": "Garmin fenix 7X Pro Sapphire Solar 51mm GPS Smartwatch",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 799.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/garmin-fenix-7x-pro-sapphire-solar-51mm-gps-smar"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-0994",
+      "category": "fitness-recovery",
+      "familyId": "garmin-fenix-7-pro",
+      "query": "Garmin fenix 7 Pro",
+      "offer": {
+        "title": "Garmin fenix 7S Pro Solar 42mm GPS Watch",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 649.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/garmin-fenix-7s-pro-solar-42mm-gps-watch"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-0995",
+      "category": "fitness-recovery",
+      "familyId": "garmin-fenix-7-pro",
+      "query": "Garmin fenix 7 Pro",
+      "offer": {
+        "title": "Garmin fenix 8 47mm AMOLED Multisport Watch",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 999.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/garmin-fenix-8-47mm-amoled-multisport-watch"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-0996",
+      "category": "fitness-recovery",
+      "familyId": "garmin-fenix-7-pro",
+      "query": "Garmin fenix 7 Pro",
+      "offer": {
+        "title": "Garmin fenix 7 Pro Sapphire Solar 47mm Multisport GPS Smartwatch - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 545.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/garmin-fenix-7-pro"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "FITN-0997",
+      "category": "fitness-recovery",
+      "familyId": "garmin-fenix-7-pro",
+      "query": "Garmin fenix 7 Pro",
+      "offer": {
+        "title": "Garmin fenix 7 Pro Sapphire Solar 47mm Multisport GPS Smartwatch - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 499.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/garmin-fenix-7-pro"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "FITN-0998",
+      "category": "fitness-recovery",
+      "familyId": "garmin-fenix-7-pro",
+      "query": "Garmin fenix 7 Pro refurbished",
+      "offer": {
+        "title": "Garmin fenix 7 Pro Solar - Manufacturer Refurbished (Save 44% off MSRP!)",
+        "merchant": "Garmin Outlet",
+        "merchantDomain": "garmin.com",
+        "itemPriceUsd": 499.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 899.99,
+        "claimedDiscountPct": 44,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.garmin.com/deal/garmin-fenix-7-pro"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "FITN-0999",
+      "category": "fitness-recovery",
+      "familyId": "garmin-fenix-7-pro",
+      "query": "Garmin fenix 7 Pro",
+      "offer": {
+        "title": "Garmin fenix 7 Pro Deluxe Bundle with Extra Titanium Band & Charger Dock",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 849.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/garmin-fenix-7-pro-deluxe-bundle-with-extra-tita"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "FITN-1000",
+      "category": "fitness-recovery",
+      "familyId": "garmin-fenix-7-pro",
+      "query": "Garmin fenix 7 Pro",
+      "offer": {
+        "title": "Garmin Dash Cam Mini 3 Ultracompact 1080p Dash Camera",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 149.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/garmin-dash-cam-mini-3-ultracompact-1080p-dash-c"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "FITN-1001",
+      "category": "fitness-recovery",
+      "familyId": "oura-ring-4",
+      "query": "Oura Ring 4",
+      "offer": {
+        "title": "Oura Ring 4 Smart Ring Titanium Size 9, Silver",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 349,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/oura-ring-4-smart-ring-titanium-size-9-silver"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "FITN-1002",
+      "category": "fitness-recovery",
+      "familyId": "oura-ring-4",
+      "query": "Oura Ring Gen 4 Smart Ring",
+      "offer": {
+        "title": "Oura Ring Gen 4 Health & Sleep Tracker Smart Ring, Stealth",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 359,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/oura-ring-gen-4-health-sleep-tracker-smart-ring-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "FITN-1003",
+      "category": "fitness-recovery",
+      "familyId": "oura-ring-4",
+      "query": "Oura Ring 4 refurbished",
+      "offer": {
+        "title": "Oura Ring 4 Smart Ring - Official Refurbished",
+        "merchant": "Oura Official Outlet",
+        "merchantDomain": "oura.com",
+        "itemPriceUsd": 259,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.oura.com/p/oura-ring-4"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "FITN-1004",
+      "category": "fitness-recovery",
+      "familyId": "oura-ring-4",
+      "query": "Oura Ring 4",
+      "offer": {
+        "title": "Oura Ring 4 Sizing Kit (Sizes 4-15) - Find Your Perfect Fit Before Ordering",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 10,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001003"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "FITN-1005",
+      "category": "fitness-recovery",
+      "familyId": "oura-ring-4",
+      "query": "Oura Ring 4",
+      "offer": {
+        "title": "Replacement Charging Dock and USB-C Cable Only for Oura Ring 4",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 59,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001004"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "FITN-1006",
+      "category": "fitness-recovery",
+      "familyId": "oura-ring-4",
+      "query": "Oura Ring 4",
+      "offer": {
+        "title": "Oura Ring Gen 3 Horizon Smart Ring Silver",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 249,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20001005?_skw=Oura%20Ring%204"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-1007",
+      "category": "fitness-recovery",
+      "familyId": "oura-ring-4",
+      "query": "Oura Ring 4",
+      "offer": {
+        "title": "Oura Ring Gen 3 Heritage Smart Ring Black",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 229,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/oura-ring-gen-3-heritage-smart-ring-black"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-1008",
+      "category": "fitness-recovery",
+      "familyId": "oura-ring-4",
+      "query": "Oura Ring 4",
+      "offer": {
+        "title": "Oura Ring 4 Smart Ring Titanium Size 9, Silver - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 293.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/oura-ring-4"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "FITN-1009",
+      "category": "fitness-recovery",
+      "familyId": "oura-ring-4",
+      "query": "Oura Ring 4",
+      "offer": {
+        "title": "Oura Ring 4 Smart Ring Titanium Size 9, Silver - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 259,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/oura-ring-4"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "FITN-1010",
+      "category": "fitness-recovery",
+      "familyId": "oura-ring-4",
+      "query": "Oura Ring 4",
+      "offer": {
+        "title": "Oura Ring 4 Smart Ring Titanium Size 9, Silver",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 345.51,
+        "shippingUsd": 0,
+        "originalPriceUsd": 495.58,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 328.06,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/oura-ring-4"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "FITN-1011",
+      "category": "fitness-recovery",
+      "familyId": "oura-ring-4",
+      "query": "Oura Ring 4",
+      "offer": {
+        "title": "Oura Ring 4 Smart Ring Titanium Size 9, Silver - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 142.45,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30001010"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "FITN-1012",
+      "category": "fitness-recovery",
+      "familyId": "oura-ring-4",
+      "query": "Oura Ring 4",
+      "offer": {
+        "title": "Oura Ring 4 Starter Bundle with Extra Charger Dock & Silicone Sleeve",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 419,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/oura-ring-4-starter-bundle-with-extra-charger-do"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "FITN-1013",
+      "category": "fitness-recovery",
+      "familyId": "oura-ring-4",
+      "query": "Oura Ring 4",
+      "offer": {
+        "title": "Apple AirPods Pro 2nd Gen USB-C Wireless Earbuds",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 189.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/apple-airpods-pro-2nd-gen-usb-c-wireless-earbuds"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "FITN-1014",
+      "category": "fitness-recovery",
+      "familyId": "bowflex-selecttech-552",
+      "query": "Bowflex SelectTech 552 Dumbbells",
+      "offer": {
+        "title": "Bowflex SelectTech 552 Adjustable Dumbbells (Pair) 5 to 52.5 lbs",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 349,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/bowflex-selecttech-552-adjustable-dumbbells-pair"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "FITN-1015",
+      "category": "fitness-recovery",
+      "familyId": "bowflex-selecttech-552",
+      "query": "Bowflex SelectTech 552 Adjustable Dumbbells Pair",
+      "offer": {
+        "title": "Bowflex SelectTech 552 Two-Dumbbell Set 100131",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 359,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/bowflex-selecttech-552-two-dumbbell-set-100131"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "FITN-1016",
+      "category": "fitness-recovery",
+      "familyId": "bowflex-selecttech-552",
+      "query": "Bowflex SelectTech 552 Dumbbells refurbished",
+      "offer": {
+        "title": "Bowflex SelectTech 552 Adjustable Dumbbells Pair - Factory Refurbished",
+        "merchant": "Bowflex Official Outlet",
+        "merchantDomain": "bowflex.com",
+        "itemPriceUsd": 259,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.bowflex.com/p/bowflex-selecttech-552"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "FITN-1017",
+      "category": "fitness-recovery",
+      "familyId": "bowflex-selecttech-552",
+      "query": "Bowflex SelectTech 552 Dumbbells",
+      "offer": {
+        "title": "Bowflex SelectTech Dumbbell Stand with Media Rack Only for 552",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 149,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001016"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "FITN-1018",
+      "category": "fitness-recovery",
+      "familyId": "bowflex-selecttech-552",
+      "query": "Bowflex SelectTech 552 Dumbbells",
+      "offer": {
+        "title": "Replacement Weight Plate Disc #3 Only for Bowflex SelectTech 552",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 29.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001017"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "FITN-1019",
+      "category": "fitness-recovery",
+      "familyId": "bowflex-selecttech-552",
+      "query": "Bowflex SelectTech 552 Dumbbells",
+      "offer": {
+        "title": "Bowflex SelectTech 552 Adjustable Dumbbells (Pair) 5 to 52.5 lbs",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 62.82,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/bowflex-selecttech-552"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "FITN-1020",
+      "category": "fitness-recovery",
+      "familyId": "bowflex-selecttech-552",
+      "query": "Bowflex SelectTech 552 Dumbbells",
+      "offer": {
+        "title": "Bowflex SelectTech 1090 Adjustable Dumbbell (Up to 90 lbs)",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 599,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/bowflex-selecttech-1090-adjustable-dumbbell-up-t"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-1021",
+      "category": "fitness-recovery",
+      "familyId": "bowflex-selecttech-552",
+      "query": "Bowflex SelectTech 552 Dumbbells",
+      "offer": {
+        "title": "Bowflex SelectTech 840 Adjustable Kettlebell",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 149,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/bowflex-selecttech-840-adjustable-kettlebell"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-1022",
+      "category": "fitness-recovery",
+      "familyId": "bowflex-selecttech-552",
+      "query": "Bowflex SelectTech 552 Dumbbells",
+      "offer": {
+        "title": "Bowflex SelectTech 552 Adjustable Dumbbells (Pair) 5 to 52.5 lbs - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 293.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/bowflex-selecttech-552"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "FITN-1023",
+      "category": "fitness-recovery",
+      "familyId": "bowflex-selecttech-552",
+      "query": "Bowflex SelectTech 552 Dumbbells",
+      "offer": {
+        "title": "Bowflex SelectTech 552 Adjustable Dumbbells (Pair) 5 to 52.5 lbs - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 259,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/bowflex-selecttech-552"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "FITN-1024",
+      "category": "fitness-recovery",
+      "familyId": "bowflex-selecttech-552",
+      "query": "Bowflex SelectTech 552 Dumbbells refurbished",
+      "offer": {
+        "title": "Bowflex SelectTech 552 Adjustable Dumbbells Pair - Factory Refurbished (Save 40% off MSRP!)",
+        "merchant": "Bowflex Outlet",
+        "merchantDomain": "bowflex.com",
+        "itemPriceUsd": 259,
+        "shippingUsd": 0,
+        "originalPriceUsd": 429,
+        "claimedDiscountPct": 40,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.bowflex.com/deal/bowflex-selecttech-552"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "FITN-1025",
+      "category": "fitness-recovery",
+      "familyId": "bowflex-selecttech-552",
+      "query": "Bowflex SelectTech 552 Dumbbells",
+      "offer": {
+        "title": "Bowflex SelectTech 552 Single Dumbbell (Sold Individually, Qty 1 Dumbbell)",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 199,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/bowflex-selecttech-552-single-dumbbell-sold-indi"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "bare_or_missing_core_for_complete",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "FITN-1026",
+      "category": "fitness-recovery",
+      "familyId": "bowflex-selecttech-552",
+      "query": "Bowflex SelectTech 552 Dumbbells",
+      "offer": {
+        "title": "Bowflex VeloCore 16-Inch Stationary Exercise Bike",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 1499,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/bowflex-velocore-16-inch-stationary-exercise-bik"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "FITN-1027",
+      "category": "fitness-recovery",
+      "familyId": "concept2-rowerg",
+      "query": "Concept2 RowErg",
+      "offer": {
+        "title": "Concept2 RowErg Indoor Rowing Machine with PM5 Performance Monitor, Black",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 990,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/concept2-rowerg-indoor-rowing-machine-with-pm5-p"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "FITN-1028",
+      "category": "fitness-recovery",
+      "familyId": "concept2-rowerg",
+      "query": "Concept2 Model D RowErg Indoor Rower",
+      "offer": {
+        "title": "Concept2 Model D Indoor Rower RowErg Standard Legs with PM5",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 1000,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/concept2-model-d-indoor-rower-rowerg-standard-le"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "FITN-1029",
+      "category": "fitness-recovery",
+      "familyId": "concept2-rowerg",
+      "query": "Concept2 RowErg refurbished",
+      "offer": {
+        "title": "Concept2 RowErg Indoor Rower - Official Refurbished",
+        "merchant": "Concept2 Official Outlet",
+        "merchantDomain": "concept2.com",
+        "itemPriceUsd": 799,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.concept2.com/p/concept2-rowerg"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "FITN-1030",
+      "category": "fitness-recovery",
+      "familyId": "concept2-rowerg",
+      "query": "Concept2 RowErg",
+      "offer": {
+        "title": "Concept2 PM5 Performance Monitor Only Replacement for RowErg",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 165,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001029"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "FITN-1031",
+      "category": "fitness-recovery",
+      "familyId": "concept2-rowerg",
+      "query": "Concept2 RowErg",
+      "offer": {
+        "title": "Memory Foam Seat Pad Cushion Only for Concept2 RowErg",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001030"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "FITN-1032",
+      "category": "fitness-recovery",
+      "familyId": "concept2-rowerg",
+      "query": "Concept2 RowErg",
+      "offer": {
+        "title": "Concept2 SkiErg Indoor Nordic Skier with PM5",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 850,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/concept2-skierg-indoor-nordic-skier-with-pm5"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-1033",
+      "category": "fitness-recovery",
+      "familyId": "concept2-rowerg",
+      "query": "Concept2 RowErg",
+      "offer": {
+        "title": "Concept2 BikeErg Stationary Exercise Bike with PM5",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 1100,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/concept2-bikeerg-stationary-exercise-bike-with-p"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-1034",
+      "category": "fitness-recovery",
+      "familyId": "concept2-rowerg",
+      "query": "Concept2 RowErg",
+      "offer": {
+        "title": "Concept2 RowErg Indoor Rowing Machine with PM5 Performance Monitor, Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 831.6,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/concept2-rowerg"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "FITN-1035",
+      "category": "fitness-recovery",
+      "familyId": "concept2-rowerg",
+      "query": "Concept2 RowErg",
+      "offer": {
+        "title": "Concept2 RowErg Indoor Rowing Machine with PM5 Performance Monitor, Black - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 799,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/concept2-rowerg"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "FITN-1036",
+      "category": "fitness-recovery",
+      "familyId": "concept2-rowerg",
+      "query": "Concept2 RowErg",
+      "offer": {
+        "title": "Concept2 RowErg Indoor Rowing Machine with PM5 Performance Monitor, Black",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 980.1,
+        "shippingUsd": 0,
+        "originalPriceUsd": 1405.8,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 930.6,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/concept2-rowerg"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "FITN-1037",
+      "category": "fitness-recovery",
+      "familyId": "concept2-rowerg",
+      "query": "Concept2 RowErg",
+      "offer": {
+        "title": "Concept2 RowErg Indoor Rowing Machine with PM5 Performance Monitor, Black - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 439.45,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30001036"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "FITN-1038",
+      "category": "fitness-recovery",
+      "familyId": "concept2-rowerg",
+      "query": "Concept2 RowErg",
+      "offer": {
+        "title": "Concept2 RowErg Value Bundle with Heavy Duty Floor Mat & Seat Pad",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 1129,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/concept2-rowerg-value-bundle-with-heavy-duty-flo"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "FITN-1039",
+      "category": "fitness-recovery",
+      "familyId": "concept2-rowerg",
+      "query": "Concept2 RowErg",
+      "offer": {
+        "title": "Sony WH-1000XM5 Wireless Noise Cancelling Headphones",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 298,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/sony-wh-1000xm5-wireless-noise-cancelling-headph"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "FITN-1040",
+      "category": "fitness-recovery",
+      "familyId": "hyperice-normatec-3-legs",
+      "query": "Hyperice Normatec 3 Legs",
+      "offer": {
+        "title": "Hyperice Normatec 3 Legs Dynamic Air Compression Recovery System, Standard",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 699,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/hyperice-normatec-3-legs-dynamic-air-compression"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "FITN-1041",
+      "category": "fitness-recovery",
+      "familyId": "hyperice-normatec-3-legs",
+      "query": "Normatec 3 Compression Boots",
+      "offer": {
+        "title": "Hyperice Normatec 3 Leg Compression Boots System 60080",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 709,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/hyperice-normatec-3-leg-compression-boots-system"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "FITN-1042",
+      "category": "fitness-recovery",
+      "familyId": "hyperice-normatec-3-legs",
+      "query": "Hyperice Normatec 3 Legs refurbished",
+      "offer": {
+        "title": "Hyperice Normatec 3 Legs - Official Refurbished",
+        "merchant": "Hyperice Official Outlet",
+        "merchantDomain": "hyperice.com",
+        "itemPriceUsd": 519,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.hyperice.com/p/hyperice-normatec-3-legs"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "FITN-1043",
+      "category": "fitness-recovery",
+      "familyId": "hyperice-normatec-3-legs",
+      "query": "Hyperice Normatec 3 Legs",
+      "offer": {
+        "title": "Replacement Air Hose Only Compatible with Hyperice Normatec 3",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 59,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001042"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "FITN-1044",
+      "category": "fitness-recovery",
+      "familyId": "hyperice-normatec-3-legs",
+      "query": "Hyperice Normatec 3 Legs",
+      "offer": {
+        "title": "Normatec Backpack Carrying Case Only for Normatec 3",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001043"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "FITN-1045",
+      "category": "fitness-recovery",
+      "familyId": "hyperice-normatec-3-legs",
+      "query": "Hyperice Normatec 3 Legs",
+      "offer": {
+        "title": "Hyperice Normatec 3 Legs Dynamic Air Compression Recovery System, Standard",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 125.82,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/hyperice-normatec-3-legs"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "FITN-1046",
+      "category": "fitness-recovery",
+      "familyId": "hyperice-normatec-3-legs",
+      "query": "Hyperice Normatec 3 Legs",
+      "offer": {
+        "title": "Hyperice Normatec 3 Lower Body System (Legs + Hips)",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 999,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20001045?_skw=Hyperice%20Normatec%203%20Legs"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-1047",
+      "category": "fitness-recovery",
+      "familyId": "hyperice-normatec-3-legs",
+      "query": "Hyperice Normatec 3 Legs",
+      "offer": {
+        "title": "Hyperice Normatec Go Portable Calf Compression Boots",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 349,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/hyperice-normatec-go-portable-calf-compression-b"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-1048",
+      "category": "fitness-recovery",
+      "familyId": "hyperice-normatec-3-legs",
+      "query": "Hyperice Normatec 3 Legs",
+      "offer": {
+        "title": "Hyperice Normatec 2.0 Leg Recovery System",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 549,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/hyperice-normatec-2-0-leg-recovery-system"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "FITN-1049",
+      "category": "fitness-recovery",
+      "familyId": "hyperice-normatec-3-legs",
+      "query": "Hyperice Normatec 3 Legs",
+      "offer": {
+        "title": "Hyperice Normatec 3 Legs Dynamic Air Compression Recovery System, Standard - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 587.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/hyperice-normatec-3-legs"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "FITN-1050",
+      "category": "fitness-recovery",
+      "familyId": "hyperice-normatec-3-legs",
+      "query": "Hyperice Normatec 3 Legs",
+      "offer": {
+        "title": "Hyperice Normatec 3 Legs Dynamic Air Compression Recovery System, Standard - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 519,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/hyperice-normatec-3-legs"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "FITN-1051",
+      "category": "fitness-recovery",
+      "familyId": "hyperice-normatec-3-legs",
+      "query": "Hyperice Normatec 3 Legs refurbished",
+      "offer": {
+        "title": "Hyperice Normatec 3 Legs - Official Refurbished (Save 35% off MSRP!)",
+        "merchant": "Hyperice Outlet",
+        "merchantDomain": "hyperice.com",
+        "itemPriceUsd": 519,
+        "shippingUsd": 0,
+        "originalPriceUsd": 799,
+        "claimedDiscountPct": 35,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.hyperice.com/deal/hyperice-normatec-3-legs"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "FITN-1052",
+      "category": "fitness-recovery",
+      "familyId": "hyperice-normatec-3-legs",
+      "query": "Hyperice Normatec 3 Legs",
+      "offer": {
+        "title": "Hyperice Normatec 3 Legs Mega Bundle with Carrying Case & Hip Attachment",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 999,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/hyperice-normatec-3-legs-mega-bundle-with-carryi"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "FITN-1053",
+      "category": "fitness-recovery",
+      "familyId": "hyperice-normatec-3-legs",
+      "query": "Hyperice Normatec 3 Legs",
+      "offer": {
+        "title": "Hyperice Hypervolt 2 Pro Percussion Massage Gun",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 299,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/hyperice-hypervolt-2-pro-percussion-massage-gun"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    }
+  ]
+}

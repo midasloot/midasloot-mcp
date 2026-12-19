@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "midasloot": {
+      "type": "http",
+      "url": "https://mcp.midasloot.com/mcp"
+    }
+  }
+}

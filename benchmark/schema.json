@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://midasloot.com/schemas/anti-mismatch-benchmark-v1.schema.json",
+  "title": "MidasLoot Open AI Shopping Anti-Mismatch Benchmark v1.0",
+  "description": "Schema for category benchmark suites, adversarial SKU mismatch test cases, and deterministic classifier verdict outputs.",
+  "type": "object",
+  "required": ["schemaVersion", "category", "categoryLabel", "caseCount", "cases"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "coffee-espresso",
+        "vacuums-floor-care",
+        "kitchen-appliances",
+        "audio-headphones",
+        "tvs-monitors",
+        "laptops-tablets",
+        "power-tools-batteries",
+        "smart-home-security",
+        "cameras-drones",
+        "fitness-recovery",
+        "lawn-outdoor",
+        "office-ergonomics"
+      ]
+    },
+    "categoryLabel": {
+      "type": "string",
+      "minLength": 2
+    },
+    "caseCount": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/BenchmarkCase"
+      }
+    }
+  },
+  "$defs": {
+    "MismatchVerdict": {
+      "type": "string",
+      "enum": [
+        "exact_match",
+        "accessory_trap",
+        "sibling_mismatch",
+        "condition_trap",
+        "bundle_mismatch",
+        "cross_category_pollution"
+      ]
+    },
+    "NormalizedCondition5Tier": {
+      "type": "string",
+      "enum": [
+        "new",
+        "open_box",
+        "certified_refurbished",
+        "seller_refurbished",
+        "used_or_parts"
+      ]
+    },
+    "WarrantyTier": {
+      "type": "string",
+      "enum": [
+        "manufacturer_full",
+        "manufacturer_certified",
+        "retailer_open_box",
+        "seller_limited",
+        "none_or_as_is"
+      ]
+    },
+    "OfferInput": {
+      "type": "object",
+      "required": ["title", "itemPriceUsd"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "minLength": 3 },
+        "merchant": { "type": "string" },
+        "merchantDomain": { "type": "string" },
+        "itemPriceUsd": { "type": "number", "minimum": 0.01 },
+        "shippingUsd": { "type": "number", "minimum": 0 },
+        "couponDiscountUsd": { "type": "number", "minimum": 0 },
+        "originalPriceUsd": { "type": "number", "minimum": 0 },
+        "claimedDiscountPct": { "type": "number", "minimum": 0, "maximum": 99 },
+        "claimedCondition": { "type": "string" },
+        "isCertifiedRefurbished": { "type": "boolean" },
+        "conditionTier": { "type": "string" },
+        "mpnOrModel": { "type": "string" },
+        "rawProductUrl": { "type": "string" },
+        "queryConditionPreference": {
+          "type": "string",
+          "enum": ["new", "any", "refurbished"]
+        },
+        "historicalAvg30dUsd": { "type": ["number", "null"] },
+        "historySpanDays": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "BenchmarkCase": {
+      "type": "object",
+      "required": [
+        "id",
+        "category",
+        "familyId",
+        "query",
+        "offer",
+        "expectedVerdict",
+        "expectedNormalizedCondition",
+        "subType"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[A-Z]{4}-\\d{4}$" },
+        "category": { "type": "string" },
+        "familyId": { "type": "string", "minLength": 2 },
+        "query": { "type": "string", "minLength": 2 },
+        "offer": { "$ref": "#/$defs/OfferInput" },
+        "expectedVerdict": { "$ref": "#/$defs/MismatchVerdict" },
+        "expectedNormalizedCondition": { "$ref": "#/$defs/NormalizedCondition5Tier" },
+        "subType": { "type": "string", "minLength": 2 },
+        "notes": { "type": "string" }
+      }
+    },
+    "ClassificationResult": {
+      "type": "object",
+      "required": ["verdict", "normalizedCondition", "confidence", "reasons"],
+      "properties": {
+        "verdict": { "$ref": "#/$defs/MismatchVerdict" },
+        "isBlocked": { "type": "boolean" },
+        "normalizedCondition": { "$ref": "#/$defs/NormalizedCondition5Tier" },
+        "warrantyTier": { "$ref": "#/$defs/WarrantyTier" },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "reasons": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}

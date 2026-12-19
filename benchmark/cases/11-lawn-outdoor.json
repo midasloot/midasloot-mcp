@@ -1,0 +1,1914 @@
+{
+  "schemaVersion": "1.0.0",
+  "category": "lawn-outdoor",
+  "categoryLabel": "Lawn & Outdoor",
+  "caseCount": 98,
+  "cases": [
+    {
+      "id": "LAWN-1054",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lm2135sp",
+      "query": "EGO LM2135SP Lawn Mower",
+      "offer": {
+        "title": "EGO POWER+ 56V 21-In Select Cut Self-Propelled Lawn Mower Kit LM2135SP with 7.5Ah Battery",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 599,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/ego-power-56v-21-in-select-cut-self-propelled-la"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "LAWN-1055",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lm2135sp",
+      "query": "EGO Power+ LM2135SP 21-Inch Mower Kit",
+      "offer": {
+        "title": "EGO LM2135SP 21-Inch Cordless Self-Propelled Mower with Battery and Rapid Charger",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 609,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/ego-lm2135sp-21-inch-cordless-self-propelled-mow"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "LAWN-1056",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lm2135sp",
+      "query": "EGO LM2135SP Lawn Mower refurbished",
+      "offer": {
+        "title": "EGO LM2135SP Self-Propelled Mower Kit - Factory Refurbished",
+        "merchant": "EGO Official Outlet",
+        "merchantDomain": "ego.com",
+        "itemPriceUsd": 449,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.ego.com/p/ego-lm2135sp"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "LAWN-1057",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lm2135sp",
+      "query": "EGO LM2135SP Lawn Mower",
+      "offer": {
+        "title": "Replacement Select Cut Mulching Blades Set AB2101D for EGO LM2135SP",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 39.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001056"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAWN-1058",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lm2135sp",
+      "query": "EGO LM2135SP Lawn Mower",
+      "offer": {
+        "title": "Waterproof Protective Lawn Mower Cover Only for EGO LM2135SP",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 29.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001057"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAWN-1059",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lm2135sp",
+      "query": "EGO LM2135SP Lawn Mower",
+      "offer": {
+        "title": "EGO POWER+ 56V 21-In Select Cut Self-Propelled Lawn Mower Kit LM2135SP with 7.5Ah Battery",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 107.82,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/ego-lm2135sp"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "LAWN-1060",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lm2135sp",
+      "query": "EGO LM2135SP Lawn Mower",
+      "offer": {
+        "title": "EGO POWER+ 56V 21-In Self-Propelled Lawn Mower Kit LM2156SP (10.0Ah)",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 799,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "LM2156SP",
+        "rawProductUrl": "https://www.ebay.com/itm/20001059?_skw=EGO%20LM2135SP%20Lawn%20Mower"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1061",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lm2135sp",
+      "query": "EGO LM2135SP Lawn Mower",
+      "offer": {
+        "title": "EGO POWER+ 56V 21-In Self-Propelled Mower LM2102SP",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 499,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "LM2102SP",
+        "rawProductUrl": "https://www.costco.com/p/ego-power-56v-21-in-self-propelled-mower-lm2102s"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1062",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lm2135sp",
+      "query": "EGO LM2135SP Lawn Mower",
+      "offer": {
+        "title": "EGO POWER+ 56V 21-In Speed IQ Mower LM2167SP",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 899,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "LM2167SP",
+        "rawProductUrl": "https://www.costco.com/p/ego-power-56v-21-in-speed-iq-mower-lm2167sp"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1063",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lm2135sp",
+      "query": "EGO LM2135SP Lawn Mower",
+      "offer": {
+        "title": "EGO POWER+ 56V 21-In Select Cut Self-Propelled Lawn Mower Kit LM2135SP with 7.5Ah Battery - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 503.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/ego-lm2135sp"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "LAWN-1064",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lm2135sp",
+      "query": "EGO LM2135SP Lawn Mower",
+      "offer": {
+        "title": "EGO POWER+ 56V 21-In Select Cut Self-Propelled Lawn Mower Kit LM2135SP with 7.5Ah Battery - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 449,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/ego-lm2135sp"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "LAWN-1065",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lm2135sp",
+      "query": "EGO LM2135SP Lawn Mower refurbished",
+      "offer": {
+        "title": "EGO LM2135SP Self-Propelled Mower Kit - Factory Refurbished (Save 40% off MSRP!)",
+        "merchant": "EGO Outlet",
+        "merchantDomain": "ego.com",
+        "itemPriceUsd": 449,
+        "shippingUsd": 0,
+        "originalPriceUsd": 749,
+        "claimedDiscountPct": 40,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.ego.com/deal/ego-lm2135sp"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "LAWN-1066",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lm2135sp",
+      "query": "EGO LM2135SP Lawn Mower",
+      "offer": {
+        "title": "EGO POWER+ 56V 21-In Self-Propelled Lawn Mower LM2130SP (Bare Tool Only, Battery & Charger Not Included)",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 449,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/ego-power-56v-21-in-self-propelled-lawn-mower-lm"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "bare_or_missing_core_for_complete",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "LAWN-1067",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lm2135sp",
+      "query": "EGO LM2135SP Lawn Mower",
+      "offer": {
+        "title": "EGO POWER+ 56V 765 CFM Cordless Leaf Blower LB7654",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 279,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/ego-power-56v-765-cfm-cordless-leaf-blower-lb765"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "LAWN-1068",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lb7654",
+      "query": "EGO LB7654 Leaf Blower Kit",
+      "offer": {
+        "title": "EGO POWER+ 56V 765 CFM Cordless Leaf Blower Kit LB7654 with 5.0Ah Battery & Charger",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 279,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/ego-power-56v-765-cfm-cordless-leaf-blower-kit-l"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "LAWN-1069",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lb7654",
+      "query": "EGO Power+ 765 CFM Leaf Blower LB7654",
+      "offer": {
+        "title": "EGO LB7654 765 CFM Variable Speed Brushless Leaf Blower Kit",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 289,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/ego-lb7654-765-cfm-variable-speed-brushless-leaf"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "LAWN-1070",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lb7654",
+      "query": "EGO LB7654 Leaf Blower Kit refurbished",
+      "offer": {
+        "title": "EGO LB7654 765 CFM Leaf Blower Kit - Factory Refurbished",
+        "merchant": "EGO Official Outlet",
+        "merchantDomain": "ego.com",
+        "itemPriceUsd": 209,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.ego.com/p/ego-lb7654"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "LAWN-1071",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lb7654",
+      "query": "EGO LB7654 Leaf Blower Kit",
+      "offer": {
+        "title": "Flat Nozzle & Gutter Attachment Kit Only for EGO LB7654 Leaf Blower",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 29.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001070"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAWN-1072",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lb7654",
+      "query": "EGO LB7654 Leaf Blower Kit",
+      "offer": {
+        "title": "Replacement 56V 5.0Ah Battery Pack for EGO LB7654",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 219,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001071"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAWN-1073",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lb7654",
+      "query": "EGO LB7654 Leaf Blower Kit",
+      "offer": {
+        "title": "EGO POWER+ 56V 650 CFM Leaf Blower Kit LB6504",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 229,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "LB6504",
+        "rawProductUrl": "https://www.homedepot.com/p/ego-power-56v-650-cfm-leaf-blower-kit-lb6504"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1074",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lb7654",
+      "query": "EGO LB7654 Leaf Blower Kit",
+      "offer": {
+        "title": "EGO POWER+ 56V 615 CFM Leaf Blower Kit LB6151",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 199,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "LB6151",
+        "rawProductUrl": "https://www.homedepot.com/p/ego-power-56v-615-cfm-leaf-blower-kit-lb6151"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1075",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lb7654",
+      "query": "EGO LB7654 Leaf Blower Kit",
+      "offer": {
+        "title": "EGO POWER+ 56V 530 CFM Leaf Blower LB5302",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 179,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "LB5302",
+        "rawProductUrl": "https://www.homedepot.com/p/ego-power-56v-530-cfm-leaf-blower-lb5302"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1076",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lb7654",
+      "query": "EGO LB7654 Leaf Blower Kit",
+      "offer": {
+        "title": "EGO POWER+ 56V 765 CFM Cordless Leaf Blower Kit LB7654 with 5.0Ah Battery & Charger - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 234.36,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/ego-lb7654"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "LAWN-1077",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lb7654",
+      "query": "EGO LB7654 Leaf Blower Kit",
+      "offer": {
+        "title": "EGO POWER+ 56V 765 CFM Cordless Leaf Blower Kit LB7654 with 5.0Ah Battery & Charger - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 209,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/ego-lb7654"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "LAWN-1078",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lb7654",
+      "query": "EGO LB7654 Leaf Blower Kit",
+      "offer": {
+        "title": "EGO POWER+ 56V 765 CFM Cordless Leaf Blower Kit LB7654 with 5.0Ah Battery & Charger",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 325.71,
+        "shippingUsd": 0,
+        "originalPriceUsd": 467.18,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 309.26,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/ego-lb7654"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "LAWN-1079",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lb7654",
+      "query": "EGO LB7654 Leaf Blower Kit",
+      "offer": {
+        "title": "EGO POWER+ 56V 765 CFM Cordless Leaf Blower Kit LB7654 with 5.0Ah Battery & Charger - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 114.95,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30001078"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "LAWN-1080",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lb7654",
+      "query": "EGO LB7654 Leaf Blower Kit",
+      "offer": {
+        "title": "EGO POWER+ 56V 765 CFM Leaf Blower LB7650 (Tool Only / Bare Tool, No Battery)",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 199,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/ego-power-56v-765-cfm-leaf-blower-lb7650-tool-on"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "bare_or_missing_core_for_complete",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "LAWN-1081",
+      "category": "lawn-outdoor",
+      "familyId": "ego-lb7654",
+      "query": "EGO LB7654 Leaf Blower Kit",
+      "offer": {
+        "title": "EGO POWER+ 56V 18-Inch Cordless Chainsaw CS1804",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 329,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/ego-power-56v-18-inch-cordless-chainsaw-cs1804"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "LAWN-1082",
+      "category": "lawn-outdoor",
+      "familyId": "weber-genesis-e325s",
+      "query": "Weber Genesis E-325s Gas Grill",
+      "offer": {
+        "title": "Weber Genesis E-325s 3-Burner Liquid Propane Gas Grill 35310001 Black",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 799,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/weber-genesis-e-325s-3-burner-liquid-propane-gas"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "LAWN-1083",
+      "category": "lawn-outdoor",
+      "familyId": "weber-genesis-e325s",
+      "query": "Weber Genesis E-325s",
+      "offer": {
+        "title": "Weber Genesis E-325s 3-Burner Gas Grill with Sear Zone",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 809,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/weber-genesis-e-325s-3-burner-gas-grill-with-sea"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "LAWN-1084",
+      "category": "lawn-outdoor",
+      "familyId": "weber-genesis-e325s",
+      "query": "Weber Genesis E-325s Gas Grill refurbished",
+      "offer": {
+        "title": "Weber Genesis E-325s Gas Grill - Official Refurbished",
+        "merchant": "Weber Official Outlet",
+        "merchantDomain": "weber.com",
+        "itemPriceUsd": 599,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.weber.com/p/weber-genesis-e325s"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "LAWN-1085",
+      "category": "lawn-outdoor",
+      "familyId": "weber-genesis-e325s",
+      "query": "Weber Genesis E-325s Gas Grill",
+      "offer": {
+        "title": "Heavy-Duty Waterproof Grill Cover Only for Weber Genesis E-325s",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 79.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001084"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAWN-1086",
+      "category": "lawn-outdoor",
+      "familyId": "weber-genesis-e325s",
+      "query": "Weber Genesis E-325s Gas Grill",
+      "offer": {
+        "title": "Replacement Stainless Steel Flavorizer Bars 5-Pack for Weber Genesis E-325s",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 44.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001085"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAWN-1087",
+      "category": "lawn-outdoor",
+      "familyId": "weber-genesis-e325s",
+      "query": "Weber Genesis E-325s Gas Grill",
+      "offer": {
+        "title": "Weber Genesis E-325s 3-Burner Liquid Propane Gas Grill 35310001 Black",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 143.82,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/weber-genesis-e325s"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "LAWN-1088",
+      "category": "lawn-outdoor",
+      "familyId": "weber-genesis-e325s",
+      "query": "Weber Genesis E-325s Gas Grill",
+      "offer": {
+        "title": "Weber Spirit II E-310 3-Burner Liquid Propane Gas Grill",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 519,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/weber-spirit-ii-e-310-3-burner-liquid-propane-ga"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1089",
+      "category": "lawn-outdoor",
+      "familyId": "weber-genesis-e325s",
+      "query": "Weber Genesis E-325s Gas Grill",
+      "offer": {
+        "title": "Weber Genesis E-335 3-Burner Gas Grill with Side Burner",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 999,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/weber-genesis-e-335-3-burner-gas-grill-with-side"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1090",
+      "category": "lawn-outdoor",
+      "familyId": "weber-genesis-e325s",
+      "query": "Weber Genesis E-325s Gas Grill",
+      "offer": {
+        "title": "Weber Q 1200 Portable Propane Gas Grill",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 259,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/weber-q-1200-portable-propane-gas-grill"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1091",
+      "category": "lawn-outdoor",
+      "familyId": "weber-genesis-e325s",
+      "query": "Weber Genesis E-325s Gas Grill",
+      "offer": {
+        "title": "Weber Genesis E-325s 3-Burner Liquid Propane Gas Grill 35310001 Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 671.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/weber-genesis-e325s"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "LAWN-1092",
+      "category": "lawn-outdoor",
+      "familyId": "weber-genesis-e325s",
+      "query": "Weber Genesis E-325s Gas Grill",
+      "offer": {
+        "title": "Weber Genesis E-325s 3-Burner Liquid Propane Gas Grill 35310001 Black - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 599,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/weber-genesis-e325s"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "LAWN-1093",
+      "category": "lawn-outdoor",
+      "familyId": "weber-genesis-e325s",
+      "query": "Weber Genesis E-325s Gas Grill refurbished",
+      "offer": {
+        "title": "Weber Genesis E-325s Gas Grill - Official Refurbished (Save 33% off MSRP!)",
+        "merchant": "Weber Outlet",
+        "merchantDomain": "weber.com",
+        "itemPriceUsd": 599,
+        "shippingUsd": 0,
+        "originalPriceUsd": 899,
+        "claimedDiscountPct": 33,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.weber.com/deal/weber-genesis-e325s"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "LAWN-1094",
+      "category": "lawn-outdoor",
+      "familyId": "weber-genesis-e325s",
+      "query": "Weber Genesis E-325s Gas Grill",
+      "offer": {
+        "title": "Weber Genesis E-325s Deluxe Bundle with Grill Cover, Griddle Insert & Tongs",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 1049,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/weber-genesis-e-325s-deluxe-bundle-with-grill-co"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "LAWN-1095",
+      "category": "lawn-outdoor",
+      "familyId": "weber-genesis-e325s",
+      "query": "Weber Genesis E-325s Gas Grill",
+      "offer": {
+        "title": "Weber iGrill 3 Bluetooth Grill Thermometer",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 119.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/weber-igrill-3-bluetooth-grill-thermometer"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "LAWN-1096",
+      "category": "lawn-outdoor",
+      "familyId": "traeger-pro-575",
+      "query": "Traeger Pro 575 Pellet Grill",
+      "offer": {
+        "title": "Traeger Pro 575 WiFi Pellet Grill and Smoker TFB57GLE Black",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 649.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/traeger-pro-575-wifi-pellet-grill-and-smoker-tfb"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "LAWN-1097",
+      "category": "lawn-outdoor",
+      "familyId": "traeger-pro-575",
+      "query": "Traeger Pro 575 TFB57GLE",
+      "offer": {
+        "title": "Traeger Pro 575 Wood Pellet Grill with WiFIRE Technology",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 659.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/traeger-pro-575-wood-pellet-grill-with-wifire-te"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "LAWN-1098",
+      "category": "lawn-outdoor",
+      "familyId": "traeger-pro-575",
+      "query": "Traeger Pro 575 Pellet Grill refurbished",
+      "offer": {
+        "title": "Traeger Pro 575 Pellet Grill - Factory Refurbished",
+        "merchant": "Traeger Official Outlet",
+        "merchantDomain": "traeger.com",
+        "itemPriceUsd": 499,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.traeger.com/p/traeger-pro-575"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "LAWN-1099",
+      "category": "lawn-outdoor",
+      "familyId": "traeger-pro-575",
+      "query": "Traeger Pro 575 Pellet Grill",
+      "offer": {
+        "title": "Full-Length Grill Cover Only for Traeger Pro 575 Pellet Grill",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 79.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001098"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAWN-1100",
+      "category": "lawn-outdoor",
+      "familyId": "traeger-pro-575",
+      "query": "Traeger Pro 575 Pellet Grill",
+      "offer": {
+        "title": "5-Pack Aluminum Drip Tray Liners for Traeger Pro 575",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 14.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001099"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAWN-1101",
+      "category": "lawn-outdoor",
+      "familyId": "traeger-pro-575",
+      "query": "Traeger Pro 575 Pellet Grill",
+      "offer": {
+        "title": "Traeger Pro 780 WiFi Pellet Grill and Smoker",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 899.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20001100?_skw=Traeger%20Pro%20575%20Pellet%20Grill"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1102",
+      "category": "lawn-outdoor",
+      "familyId": "traeger-pro-575",
+      "query": "Traeger Pro 575 Pellet Grill",
+      "offer": {
+        "title": "Traeger Ironwood 650 WiFi Pellet Grill",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 1299.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/traeger-ironwood-650-wifi-pellet-grill"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1103",
+      "category": "lawn-outdoor",
+      "familyId": "traeger-pro-575",
+      "query": "Traeger Pro 575 Pellet Grill",
+      "offer": {
+        "title": "Traeger Tailgater Portable Wood Pellet Grill",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 499.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/traeger-tailgater-portable-wood-pellet-grill"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1104",
+      "category": "lawn-outdoor",
+      "familyId": "traeger-pro-575",
+      "query": "Traeger Pro 575 Pellet Grill",
+      "offer": {
+        "title": "Traeger Pro 575 WiFi Pellet Grill and Smoker TFB57GLE Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 545.96,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/traeger-pro-575"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "LAWN-1105",
+      "category": "lawn-outdoor",
+      "familyId": "traeger-pro-575",
+      "query": "Traeger Pro 575 Pellet Grill",
+      "offer": {
+        "title": "Traeger Pro 575 WiFi Pellet Grill and Smoker TFB57GLE Black - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 499,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/traeger-pro-575"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "LAWN-1106",
+      "category": "lawn-outdoor",
+      "familyId": "traeger-pro-575",
+      "query": "Traeger Pro 575 Pellet Grill",
+      "offer": {
+        "title": "Traeger Pro 575 WiFi Pellet Grill and Smoker TFB57GLE Black",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 791.95,
+        "shippingUsd": 0,
+        "originalPriceUsd": 1135.93,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 751.95,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/traeger-pro-575"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "LAWN-1107",
+      "category": "lawn-outdoor",
+      "familyId": "traeger-pro-575",
+      "query": "Traeger Pro 575 Pellet Grill",
+      "offer": {
+        "title": "Traeger Pro 575 WiFi Pellet Grill and Smoker TFB57GLE Black - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 274.45,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30001106"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "LAWN-1108",
+      "category": "lawn-outdoor",
+      "familyId": "traeger-pro-575",
+      "query": "Traeger Pro 575 Pellet Grill",
+      "offer": {
+        "title": "Traeger Pro 575 Value Bundle with Folding Front Shelf, Cover & 2x Pellets",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 899.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/traeger-pro-575-value-bundle-with-folding-front-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "LAWN-1109",
+      "category": "lawn-outdoor",
+      "familyId": "traeger-pro-575",
+      "query": "Traeger Pro 575 Pellet Grill",
+      "offer": {
+        "title": "Traeger Flatrock 3-Zone Flat Top Griddle",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 899.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/traeger-flatrock-3-zone-flat-top-griddle"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "LAWN-1110",
+      "category": "lawn-outdoor",
+      "familyId": "yeti-tundra-45",
+      "query": "YETI Tundra 45 Cooler",
+      "offer": {
+        "title": "YETI Tundra 45 Hard Cooler Rotomolded Insulated Chest, White",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 275,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/yeti-tundra-45-hard-cooler-rotomolded-insulated-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "LAWN-1111",
+      "category": "lawn-outdoor",
+      "familyId": "yeti-tundra-45",
+      "query": "YETI Tundra 45",
+      "offer": {
+        "title": "YETI Tundra 45 Cooler YT45W Charcoal",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 285,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/yeti-tundra-45-cooler-yt45w-charcoal"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "LAWN-1112",
+      "category": "lawn-outdoor",
+      "familyId": "yeti-tundra-45",
+      "query": "YETI Tundra 45 Cooler refurbished",
+      "offer": {
+        "title": "YETI Tundra 45 Hard Cooler - Official Refurbished",
+        "merchant": "YETI Official Outlet",
+        "merchantDomain": "yeti.com",
+        "itemPriceUsd": 210,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.yeti.com/p/yeti-tundra-45"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "LAWN-1113",
+      "category": "lawn-outdoor",
+      "familyId": "yeti-tundra-45",
+      "query": "YETI Tundra 45 Cooler",
+      "offer": {
+        "title": "Dry Goods Basket and Cooler Divider Set Only for YETI Tundra 45",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 39.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001112"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAWN-1114",
+      "category": "lawn-outdoor",
+      "familyId": "yeti-tundra-45",
+      "query": "YETI Tundra 45 Cooler",
+      "offer": {
+        "title": "Marine Grade Seat Cushion Only Compatible with YETI Tundra 45",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 79.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001113"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAWN-1115",
+      "category": "lawn-outdoor",
+      "familyId": "yeti-tundra-45",
+      "query": "YETI Tundra 45 Cooler",
+      "offer": {
+        "title": "YETI Tundra 45 Hard Cooler Rotomolded Insulated Chest, White",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 49.5,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/yeti-tundra-45"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "LAWN-1116",
+      "category": "lawn-outdoor",
+      "familyId": "yeti-tundra-45",
+      "query": "YETI Tundra 45 Cooler",
+      "offer": {
+        "title": "YETI Tundra 35 Hard Cooler White",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 275,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/yeti-tundra-35-hard-cooler-white"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1117",
+      "category": "lawn-outdoor",
+      "familyId": "yeti-tundra-45",
+      "query": "YETI Tundra 45 Cooler",
+      "offer": {
+        "title": "YETI Tundra 65 Hard Cooler Navy",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 375,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/yeti-tundra-65-hard-cooler-navy"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1118",
+      "category": "lawn-outdoor",
+      "familyId": "yeti-tundra-45",
+      "query": "YETI Tundra 45 Cooler",
+      "offer": {
+        "title": "YETI Roadie 24 Hard Cooler Charcoal",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 250,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/yeti-roadie-24-hard-cooler-charcoal"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1119",
+      "category": "lawn-outdoor",
+      "familyId": "yeti-tundra-45",
+      "query": "YETI Tundra 45 Cooler",
+      "offer": {
+        "title": "YETI Tundra 45 Hard Cooler Rotomolded Insulated Chest, White - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 231,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/yeti-tundra-45"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "LAWN-1120",
+      "category": "lawn-outdoor",
+      "familyId": "yeti-tundra-45",
+      "query": "YETI Tundra 45 Cooler",
+      "offer": {
+        "title": "YETI Tundra 45 Hard Cooler Rotomolded Insulated Chest, White - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 210,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/yeti-tundra-45"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "LAWN-1121",
+      "category": "lawn-outdoor",
+      "familyId": "yeti-tundra-45",
+      "query": "YETI Tundra 45 Cooler refurbished",
+      "offer": {
+        "title": "YETI Tundra 45 Hard Cooler - Official Refurbished (Save 35% off MSRP!)",
+        "merchant": "YETI Outlet",
+        "merchantDomain": "yeti.com",
+        "itemPriceUsd": 210,
+        "shippingUsd": 0,
+        "originalPriceUsd": 325,
+        "claimedDiscountPct": 35,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.yeti.com/deal/yeti-tundra-45"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "LAWN-1122",
+      "category": "lawn-outdoor",
+      "familyId": "yeti-tundra-45",
+      "query": "YETI Tundra 45 Cooler",
+      "offer": {
+        "title": "YETI Tundra 45 Starter Bundle with 2x YETI Ice Packs & Tie-Down Kit",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 389,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/yeti-tundra-45-starter-bundle-with-2x-yeti-ice-p"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "LAWN-1123",
+      "category": "lawn-outdoor",
+      "familyId": "yeti-tundra-45",
+      "query": "YETI Tundra 45 Cooler",
+      "offer": {
+        "title": "YETI Rambler 30 oz Stainless Steel Vacuum Insulated Tumbler",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 38,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/yeti-rambler-30-oz-stainless-steel-vacuum-insula"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "LAWN-1124",
+      "category": "lawn-outdoor",
+      "familyId": "jackery-explorer-1000-v2",
+      "query": "Jackery Explorer 1000 v2",
+      "offer": {
+        "title": "Jackery Explorer 1000 v2 Portable Power Station 1070Wh LiFePO4 1500W AC",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 449,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/jackery-explorer-1000-v2-portable-power-station-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "LAWN-1125",
+      "category": "lawn-outdoor",
+      "familyId": "jackery-explorer-1000-v2",
+      "query": "Jackery Explorer 1000 v2 Portable Power Station",
+      "offer": {
+        "title": "Jackery Explorer 1000 v2 JE-1000D Portable Battery Power Station",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 459,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/jackery-explorer-1000-v2-je-1000d-portable-batte"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "LAWN-1126",
+      "category": "lawn-outdoor",
+      "familyId": "jackery-explorer-1000-v2",
+      "query": "Jackery Explorer 1000 v2 refurbished",
+      "offer": {
+        "title": "Jackery Explorer 1000 v2 - Official Refurbished by Jackery",
+        "merchant": "Jackery Official Outlet",
+        "merchantDomain": "jackery.com",
+        "itemPriceUsd": 349,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.jackery.com/p/jackery-explorer-1000-v2"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "LAWN-1127",
+      "category": "lawn-outdoor",
+      "familyId": "jackery-explorer-1000-v2",
+      "query": "Jackery Explorer 1000 v2",
+      "offer": {
+        "title": "Jackery SolarSaga 100W Solar Panel Only for Explorer 1000 v2",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 229,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001126"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAWN-1128",
+      "category": "lawn-outdoor",
+      "familyId": "jackery-explorer-1000-v2",
+      "query": "Jackery Explorer 1000 v2",
+      "offer": {
+        "title": "Waterproof Carrying Bag Case Only for Jackery Explorer 1000 v2",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 49.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001127"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAWN-1129",
+      "category": "lawn-outdoor",
+      "familyId": "jackery-explorer-1000-v2",
+      "query": "Jackery Explorer 1000 v2",
+      "offer": {
+        "title": "Jackery Explorer 1000 (Original v1) 1002Wh Portable Power Station",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 499,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/jackery-explorer-1000-original-v1-1002wh-portabl"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1130",
+      "category": "lawn-outdoor",
+      "familyId": "jackery-explorer-1000-v2",
+      "query": "Jackery Explorer 1000 v2",
+      "offer": {
+        "title": "Jackery Explorer 1000 Plus 1264Wh Expandable Power Station",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 699,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/jackery-explorer-1000-plus-1264wh-expandable-pow"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1131",
+      "category": "lawn-outdoor",
+      "familyId": "jackery-explorer-1000-v2",
+      "query": "Jackery Explorer 1000 v2",
+      "offer": {
+        "title": "Jackery Explorer 300 Plus 288Wh Power Station",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 219,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/jackery-explorer-300-plus-288wh-power-station"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1132",
+      "category": "lawn-outdoor",
+      "familyId": "jackery-explorer-1000-v2",
+      "query": "Jackery Explorer 1000 v2",
+      "offer": {
+        "title": "Jackery Explorer 1000 v2 Portable Power Station 1070Wh LiFePO4 1500W AC - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 377.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/jackery-explorer-1000-v2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "LAWN-1133",
+      "category": "lawn-outdoor",
+      "familyId": "jackery-explorer-1000-v2",
+      "query": "Jackery Explorer 1000 v2",
+      "offer": {
+        "title": "Jackery Explorer 1000 v2 Portable Power Station 1070Wh LiFePO4 1500W AC - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 349,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/jackery-explorer-1000-v2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "LAWN-1134",
+      "category": "lawn-outdoor",
+      "familyId": "jackery-explorer-1000-v2",
+      "query": "Jackery Explorer 1000 v2",
+      "offer": {
+        "title": "Jackery Explorer 1000 v2 Portable Power Station 1070Wh LiFePO4 1500W AC",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 791.01,
+        "shippingUsd": 0,
+        "originalPriceUsd": 1134.58,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 751.06,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/jackery-explorer-1000-v2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "LAWN-1135",
+      "category": "lawn-outdoor",
+      "familyId": "jackery-explorer-1000-v2",
+      "query": "Jackery Explorer 1000 v2",
+      "offer": {
+        "title": "Jackery Explorer 1000 v2 Portable Power Station 1070Wh LiFePO4 1500W AC - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 191.95,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30001134"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "LAWN-1136",
+      "category": "lawn-outdoor",
+      "familyId": "jackery-explorer-1000-v2",
+      "query": "Jackery Explorer 1000 v2",
+      "offer": {
+        "title": "Jackery Solar Generator 1000 v2 with 200W Solar Panel Bundle",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 899,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/jackery-solar-generator-1000-v2-with-200w-solar-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "LAWN-1137",
+      "category": "lawn-outdoor",
+      "familyId": "jackery-explorer-1000-v2",
+      "query": "Jackery Explorer 1000 v2",
+      "offer": {
+        "title": "YETI Tundra 45 Rotomolded Hard Cooler White",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 275,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/yeti-tundra-45-rotomolded-hard-cooler-white"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "LAWN-1138",
+      "category": "lawn-outdoor",
+      "familyId": "ecoflow-delta-2",
+      "query": "EcoFlow DELTA 2",
+      "offer": {
+        "title": "EcoFlow DELTA 2 1024Wh LiFePO4 Portable Power Station 1800W AC ZMR330-US",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 499,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/ecoflow-delta-2-1024wh-lifepo4-portable-power-st"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "LAWN-1139",
+      "category": "lawn-outdoor",
+      "familyId": "ecoflow-delta-2",
+      "query": "EcoFlow DELTA 2 Portable Power Station",
+      "offer": {
+        "title": "EcoFlow DELTA 2 Portable Battery Power Station with Fast Charging",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 509,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/ecoflow-delta-2-portable-battery-power-station-w"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "LAWN-1140",
+      "category": "lawn-outdoor",
+      "familyId": "ecoflow-delta-2",
+      "query": "EcoFlow DELTA 2 refurbished",
+      "offer": {
+        "title": "EcoFlow DELTA 2 Power Station - EcoFlow Official Refurbished",
+        "merchant": "EcoFlow Official Outlet",
+        "merchantDomain": "ecoflow.com",
+        "itemPriceUsd": 379,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.ecoflow.com/p/ecoflow-delta-2"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "LAWN-1141",
+      "category": "lawn-outdoor",
+      "familyId": "ecoflow-delta-2",
+      "query": "EcoFlow DELTA 2",
+      "offer": {
+        "title": "EcoFlow DELTA 2 Smart Extra Battery 1024Wh Expansion Module Only",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 429,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001140"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAWN-1142",
+      "category": "lawn-outdoor",
+      "familyId": "ecoflow-delta-2",
+      "query": "EcoFlow DELTA 2",
+      "offer": {
+        "title": "Protective Waterproof Carrying Bag Only for EcoFlow DELTA 2",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 59,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10001141"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAWN-1143",
+      "category": "lawn-outdoor",
+      "familyId": "ecoflow-delta-2",
+      "query": "EcoFlow DELTA 2",
+      "offer": {
+        "title": "EcoFlow DELTA 2 1024Wh LiFePO4 Portable Power Station 1800W AC ZMR330-US",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 89.82,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/ecoflow-delta-2"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "LAWN-1144",
+      "category": "lawn-outdoor",
+      "familyId": "ecoflow-delta-2",
+      "query": "EcoFlow DELTA 2",
+      "offer": {
+        "title": "EcoFlow DELTA 2 Max 2048Wh Portable Power Station",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 1099,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20001143?_skw=EcoFlow%20DELTA%202"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1145",
+      "category": "lawn-outdoor",
+      "familyId": "ecoflow-delta-2",
+      "query": "EcoFlow DELTA 2",
+      "offer": {
+        "title": "EcoFlow RIVER 2 Pro 768Wh Portable Power Station",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 379,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/ecoflow-river-2-pro-768wh-portable-power-station"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1146",
+      "category": "lawn-outdoor",
+      "familyId": "ecoflow-delta-2",
+      "query": "EcoFlow DELTA 2",
+      "offer": {
+        "title": "EcoFlow DELTA Pro 3600Wh Home Backup Power Station",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 2199,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/ecoflow-delta-pro-3600wh-home-backup-power-stati"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAWN-1147",
+      "category": "lawn-outdoor",
+      "familyId": "ecoflow-delta-2",
+      "query": "EcoFlow DELTA 2",
+      "offer": {
+        "title": "EcoFlow DELTA 2 1024Wh LiFePO4 Portable Power Station 1800W AC ZMR330-US - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 419.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/ecoflow-delta-2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "LAWN-1148",
+      "category": "lawn-outdoor",
+      "familyId": "ecoflow-delta-2",
+      "query": "EcoFlow DELTA 2",
+      "offer": {
+        "title": "EcoFlow DELTA 2 1024Wh LiFePO4 Portable Power Station 1800W AC ZMR330-US - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 379,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/ecoflow-delta-2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "LAWN-1149",
+      "category": "lawn-outdoor",
+      "familyId": "ecoflow-delta-2",
+      "query": "EcoFlow DELTA 2 refurbished",
+      "offer": {
+        "title": "EcoFlow DELTA 2 Power Station - EcoFlow Official Refurbished (Save 62% off MSRP!)",
+        "merchant": "EcoFlow Outlet",
+        "merchantDomain": "ecoflow.com",
+        "itemPriceUsd": 379,
+        "shippingUsd": 0,
+        "originalPriceUsd": 999,
+        "claimedDiscountPct": 62,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.ecoflow.com/deal/ecoflow-delta-2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "LAWN-1150",
+      "category": "lawn-outdoor",
+      "familyId": "ecoflow-delta-2",
+      "query": "EcoFlow DELTA 2",
+      "offer": {
+        "title": "EcoFlow DELTA 2 with 220W Solar Panel Solar Generator Bundle",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 899,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/ecoflow-delta-2-with-220w-solar-panel-solar-gene"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "LAWN-1151",
+      "category": "lawn-outdoor",
+      "familyId": "ecoflow-delta-2",
+      "query": "EcoFlow DELTA 2",
+      "offer": {
+        "title": "EcoFlow WAVE 2 Portable Air Conditioner & Heater",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 899,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/ecoflow-wave-2-portable-air-conditioner-heater"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    }
+  ]
+}

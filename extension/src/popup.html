@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>MidasLoot — AI Money-Saving Butler</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="header">
+      <div class="brand">
+        <img src="icons/icon-32.png" alt="MidasLoot geometric mark" class="brand-icon" width="24" height="24">
+        <div class="brand-text">
+          <span class="brand-name">MidasLoot</span>
+          <span class="brand-sub">AI Money-Saving Butler</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span class="pill pill-safe" title="Minimal permissions · Zero cookie hijacking · Zero ads">Anti-Honey · 0 Ads</span>
+      </div>
+    </header>
+
+    <div class="tablist" role="tablist" aria-label="MidasLoot views">
+      <button type="button" role="tab" id="tab-butler" class="tab-btn" aria-selected="true" tabindex="0">4-Tier Butler</button>
+      <button type="button" role="tab" id="tab-covenant" class="tab-btn" aria-selected="false" tabindex="-1">Consumer Covenant</button>
+      <button type="button" role="tab" id="tab-audit" class="tab-btn" aria-selected="false" tabindex="-1">Zero-Evil Audit</button>
+    </div>
+
+    <main class="panels">
+      <!-- PANEL 1: 4-TIER BUTLER -->
+      <section role="tabpanel" id="panel-butler" aria-labelledby="tab-butler" tabindex="0">
+        <div class="panel-body">
+          <div class="context-card" aria-live="polite">
+            <div class="context-top">
+              <span id="retailer-badge" class="retailer-badge">On-Demand Check</span>
+              <span id="condition-badge" class="condition-badge">Ready</span>
+            </div>
+
+            <div class="field-group">
+              <label for="query-input" class="field-label">Item you are considering</label>
+              <input id="query-input" type="text" class="text-input" placeholder="e.g., Dyson V15 Detect or Sony WH-1000XM5" autocomplete="off" spellcheck="false">
+            </div>
+
+            <div class="price-row">
+              <div class="field-group price-field">
+                <label for="price-input" class="field-label">Listed Price (USD)</label>
+                <div class="input-prefix-wrap">
+                  <span class="input-prefix" aria-hidden="true">$</span>
+                  <input id="price-input" type="number" min="1" max="99999" step="0.01" class="text-input price-input" placeholder="Optional">
+                </div>
+              </div>
+              <div class="scan-actions">
+                <button type="button" id="btn-scan-dom" class="btn btn-secondary btn-compact" title="Read visible price on this tab only (optional on-demand scripting)">
+                  Scan Page Price
+                </button>
+              </div>
+            </div>
+            <p id="status-line" class="status-line">Zero network calls made. Everything stays local until you click.</p>
+          </div>
+
+          <!-- TIER 1 -->
+          <article class="tier-card">
+            <div class="tier-header">
+              <span class="tier-num">TIER 1</span>
+              <h2 class="tier-title">Zero-Cost Walk Away &amp; Fix-First</h2>
+            </div>
+            <p id="tier1-question" class="tier-lead">Do you really need to buy new today?</p>
+            <p id="tier1-cooling" class="tier-muted"></p>
+            <details class="accordion-item" open>
+              <summary>Quick Fix-First &amp; Delay Checklist</summary>
+              <ul id="tier1-checklist" class="check-list"></ul>
+            </details>
+          </article>
+
+          <!-- TIER 2 -->
+          <article class="tier-card">
+            <div class="tier-header">
+              <span class="tier-num">TIER 2</span>
+              <h2 class="tier-title">Basic, Open-Box &amp; Certified Refurb</h2>
+            </div>
+            <p id="tier2-estimate" class="tier-highlight">Typically 30%–45% less than retail new</p>
+            <div id="tier2-channels" class="chip-row" aria-label="Recommended certified channels"></div>
+            <details class="accordion-item">
+              <summary>Warranty &amp; Inspection Checklist</summary>
+              <ul id="tier2-warranty" class="check-list"></ul>
+            </details>
+          </article>
+
+          <!-- TIER 3 -->
+          <article class="tier-card tier-card-accent">
+            <div class="tier-header">
+              <span class="tier-num tier-num-gold">TIER 3</span>
+              <h2 class="tier-title">Live Non-Google First-Hand Superset</h2>
+            </div>
+            <p class="tier-muted">Opens MidasLoot in a new tab on your click — never hijacks merchant cookies or wraps Amazon links.</p>
+            <div class="cta-stack">
+              <button type="button" id="btn-check-midasloot" class="btn btn-primary">
+                Verify Real Prices on MidasLoot
+              </button>
+              <button type="button" id="btn-open-tools" class="btn btn-ghost">
+                Open Ownership &amp; Repair Calculators
+              </button>
+            </div>
+          </article>
+
+          <!-- TIER 4 -->
+          <article class="tier-card">
+            <div class="tier-header">
+              <span class="tier-num">TIER 4</span>
+              <h2 class="tier-title">Install in Your Personal Agent</h2>
+            </div>
+            <p class="tier-muted">Bring this exact zero-ad butler to Claude, ChatGPT, Codex, Cursor, or any MCP client.</p>
+            <div class="cta-row">
+              <button type="button" id="btn-install-agent" class="btn btn-secondary">
+                Connect Personal Agent (MCP)
+              </button>
+              <button type="button" id="btn-copy-cli" class="btn btn-ghost btn-compact" title="Copy CLI install command">
+                Copy CLI
+              </button>
+            </div>
+          </article>
+
+          <!-- OPTIONAL USER-TRIGGERED SIDE CARD / FULL VIEW -->
+          <div class="utility-row">
+            <button type="button" id="btn-pin-sidecard" class="btn btn-ghost btn-compact">
+              Pin Side Card on Page
+            </button>
+            <button type="button" id="btn-open-fullcard" class="btn btn-ghost btn-compact">
+              Open Detached Card
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 2: CANONICAL CONSUMER COVENANT -->
+      <section role="tabpanel" id="panel-covenant" aria-labelledby="tab-covenant" hidden="until-found">
+        <div class="panel-body">
+          <div class="covenant-card">
+            <span class="tier-num tier-num-gold">CANONICAL CONSUMER COVENANT</span>
+            <p id="covenant-headline" class="covenant-headline"></p>
+            <ol id="covenant-list" class="covenant-list"></ol>
+            <div class="covenant-actions">
+              <button type="button" id="btn-open-disclosure" class="btn btn-secondary btn-compact">
+                Read Full Disclosure on midasloot.com
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 3: ZERO-EVIL AUDIT & LOCAL SETTINGS -->
+      <section role="tabpanel" id="panel-audit" aria-labelledby="tab-audit" hidden="until-found">
+        <div class="panel-body">
+          <div class="audit-card">
+            <span class="tier-num">ZERO-EVIL SECURITY GUARANTEES</span>
+            <h2 class="tier-title">100% Open-Core · Auditable in 60 Seconds</h2>
+            <ul id="audit-list" class="check-list"></ul>
+          </div>
+
+          <div class="audit-card">
+            <span class="tier-num">LOCAL-ONLY PREFERENCE</span>
+            <div class="pref-row">
+              <label for="cooling-select" class="field-label">Default Cooling-Off Reminder</label>
+              <select id="cooling-select" class="select-input">
+                <option value="24">24 hours</option>
+                <option value="48">48 hours</option>
+                <option value="72" selected>72 hours (Recommended)</option>
+              </select>
+            </div>
+            <p class="tier-muted">Saved strictly on-device in local extension storage. Never synced to the cloud, never stores browsing or Amazon price history.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p id="footer-covenant-line" class="footer-note"></p>
+    </footer>
+  </div>
+  <script src="popup.js" type="module"></script>
+</body>
+</html>

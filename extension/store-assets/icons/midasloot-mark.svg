@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="32" x2="448" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131824"/>
+      <stop offset="55%" stop-color="#090C12"/>
+      <stop offset="100%" stop-color="#05070B"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="64" y1="32" x2="448" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A5468" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#222836" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#151A24" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="mono" x1="128" y1="128" x2="384" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D7DCE6"/>
+    </linearGradient>
+    <linearGradient id="prism" x1="256" y1="224" x2="256" y2="328" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="100%" stop-color="#C9A24E"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="20" width="472" height="472" rx="112" fill="url(#bg)" stroke="url(#rim)" stroke-width="10"/>
+  <path d="M132 366V154C132 146 142 142 148 148L256 256L364 148C370 142 380 146 380 154V366"
+        stroke="url(#mono)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="256,286 286,326 256,366 226,326" fill="url(#prism)"/>
+</svg>

@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://midasloot.com/schemas/condition-taxonomy/v1.0.0",
+  "title": "Open Retail Product Condition & Refurbished Warranty Taxonomy",
+  "description": "Vendor-neutral 5-tier condition classification, warranty normalization, and honest MSRP discount comparison standard for e-commerce price engines and AI shopping agents.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "tier",
+    "warranty",
+    "isBuyableCompleteUnit",
+    "comparableToNewMsrp"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "tier": {
+      "type": "string",
+      "enum": [
+        "new",
+        "open_box",
+        "certified_refurbished",
+        "seller_refurbished",
+        "used_or_parts"
+      ],
+      "description": "Canonical 5-tier retail product condition bucket."
+    },
+    "subgrade": {
+      "type": ["string", "null"],
+      "enum": [
+        "factory_sealed",
+        "open_box_excellent",
+        "open_box_good",
+        "open_box_fair",
+        "manufacturer_certified",
+        "marketplace_certified",
+        "seller_renewed",
+        "used_like_new",
+        "used_good",
+        "used_acceptable",
+        "for_parts_or_not_working",
+        null
+      ]
+    },
+    "rawConditionLabel": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceConditionCode": {
+      "type": ["string", "null"],
+      "description": "Optional marketplace numeric/enum code (e.g. eBay 1000, 1500, 2000, 2500, 3000, 7000)."
+    },
+    "warranty": {
+      "type": "object",
+      "required": ["issuer", "minWarrantyDays", "isManufacturerBacked"],
+      "additionalProperties": false,
+      "properties": {
+        "issuer": {
+          "type": "string",
+          "enum": ["manufacturer", "authorized_retailer", "marketplace_program", "third_party_seller", "none_or_unknown"]
+        },
+        "minWarrantyDays": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "isManufacturerBacked": {
+          "type": "boolean"
+        }
+      }
+    },
+    "isBuyableCompleteUnit": {
+      "type": "boolean",
+      "description": "False for broken, salvaged, or parts-only listings that must never enter main price comparisons."
+    },
+    "comparableToNewMsrp": {
+      "type": "boolean",
+      "description": "True ONLY for 'new'. Non-new tiers must never be compared against brand-new MSRP without an explicit condition disclosure."
+    }
+  }
+}

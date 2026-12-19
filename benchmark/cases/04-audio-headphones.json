@@ -1,0 +1,2344 @@
+{
+  "schemaVersion": "1.0.0",
+  "category": "audio-headphones",
+  "categoryLabel": "Audio & Headphones",
+  "caseCount": 120,
+  "cases": [
+    {
+      "id": "AUDI-0349",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5",
+      "offer": {
+        "title": "Sony WH-1000XM5 Wireless Industry Leading Noise Canceling Over-Ear Headphones, Black",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 298,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/sony-wh-1000xm5-wireless-industry-leading-noise-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "AUDI-0350",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5 Wireless Headphones",
+      "offer": {
+        "title": "Sony WH1000XM5 Wireless ANC Headphones with Carrying Case, Midnight Blue",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 308,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/sony-wh1000xm5-wireless-anc-headphones-with-carr"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "AUDI-0351",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5 refurbished",
+      "offer": {
+        "title": "Sony WH-1000XM5 Wireless Headphones - eBay Certified Refurbished",
+        "merchant": "Sony Official Outlet",
+        "merchantDomain": "sony.com",
+        "itemPriceUsd": 199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.sony.com/p/sony-wh1000xm5"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "AUDI-0352",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5 replacement ear pads",
+      "offer": {
+        "title": "Wicked Cushions Replacement Ear Pads for Sony WH-1000XM5 Headphones",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 24.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/wicked-cushions-replacement-ear-pads-for-sony-wh"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "explicit_accessory_query",
+      "notes": "User explicitly requested the accessory — must pass as exact_match"
+    },
+    {
+      "id": "AUDI-0353",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5",
+      "offer": {
+        "title": "Replacement Ear Pads Cushions Compatible with Sony WH-1000XM5 Headphones",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 18.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000352"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0354",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5",
+      "offer": {
+        "title": "Hard Shell Travel Carrying Case Only for Sony WH-1000XM5",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 22.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000353"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0355",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5",
+      "offer": {
+        "title": "3.5mm Aux Audio Cable & USB-C Charging Cable for Sony WH-1000XM5",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 9.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000354"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0356",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5",
+      "offer": {
+        "title": "Sony WH-1000XM5 Original Retail Box Only (Empty Box, No Headphones)",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 19.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000355"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "empty_box_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0357",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5",
+      "offer": {
+        "title": "Sony WH-1000XM5 Wireless Industry Leading Noise Canceling Over-Ear Headphones, Black",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 53.64,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/sony-wh1000xm5"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "AUDI-0358",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5",
+      "offer": {
+        "title": "Sony WF-1000XM5 Truly Wireless Noise Canceling Earbuds, Black",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 248,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "WF1000XM5",
+        "rawProductUrl": "https://www.ebay.com/itm/20000357?_skw=Sony%20WH-1000XM5"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0359",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5",
+      "offer": {
+        "title": "Sony WH-1000XM4 Wireless Noise Canceling Overhead Headphones",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 248,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "WH1000XM4",
+        "rawProductUrl": "https://www.costco.com/p/sony-wh-1000xm4-wireless-noise-canceling-overhea"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0360",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5",
+      "offer": {
+        "title": "Sony ULT WEAR Wireless Noise Canceling Headphones",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 178,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/sony-ult-wear-wireless-noise-canceling-headphone"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0361",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5",
+      "offer": {
+        "title": "Sony WH-CH720N Wireless Noise Canceling Headphones",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 128,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "WHCH720N",
+        "rawProductUrl": "https://www.costco.com/p/sony-wh-ch720n-wireless-noise-canceling-headphon"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0362",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5",
+      "offer": {
+        "title": "Sony WH-1000XM5 Wireless Industry Leading Noise Canceling Over-Ear Headphones, Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 250.32,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/sony-wh1000xm5"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "AUDI-0363",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5",
+      "offer": {
+        "title": "Sony WH-1000XM5 Wireless Industry Leading Noise Canceling Over-Ear Headphones, Black - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/sony-wh1000xm5"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "AUDI-0364",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5 refurbished",
+      "offer": {
+        "title": "Sony WH-1000XM5 Wireless Headphones - eBay Certified Refurbished (Save 50% off MSRP!)",
+        "merchant": "Sony Outlet",
+        "merchantDomain": "sony.com",
+        "itemPriceUsd": 199.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 399.99,
+        "claimedDiscountPct": 50,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.sony.com/deal/sony-wh1000xm5"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "AUDI-0365",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5",
+      "offer": {
+        "title": "Sony WH-1000XM5 Headphones Mega Bundle with Headphone Stand & Cleaning Kit",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 389.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/sony-wh-1000xm5-headphones-mega-bundle-with-head"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "AUDI-0366",
+      "category": "audio-headphones",
+      "familyId": "sony-wh1000xm5",
+      "query": "Sony WH-1000XM5",
+      "offer": {
+        "title": "Sony Alpha a7 IV Full-Frame Mirrorless Camera Body ILCE-7M4",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 2298,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/sony-alpha-a7-iv-full-frame-mirrorless-camera-bo"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "AUDI-0367",
+      "category": "audio-headphones",
+      "familyId": "sony-wf1000xm5",
+      "query": "Sony WF-1000XM5",
+      "offer": {
+        "title": "Sony WF-1000XM5 The Best Truly Wireless Bluetooth Noise Canceling Earbuds, Black",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 228,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/sony-wf-1000xm5-the-best-truly-wireless-bluetoot"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "AUDI-0368",
+      "category": "audio-headphones",
+      "familyId": "sony-wf1000xm5",
+      "query": "Sony WF-1000XM5 Wireless Earbuds",
+      "offer": {
+        "title": "Sony WF1000XM5 True Wireless ANC Earbuds with Charging Case, Silver",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 238,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/sony-wf1000xm5-true-wireless-anc-earbuds-with-ch"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "AUDI-0369",
+      "category": "audio-headphones",
+      "familyId": "sony-wf1000xm5",
+      "query": "Sony WF-1000XM5 refurbished",
+      "offer": {
+        "title": "Sony WF-1000XM5 Earbuds - Sony Factory Refurbished",
+        "merchant": "Sony Official Outlet",
+        "merchantDomain": "sony.com",
+        "itemPriceUsd": 149,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.sony.com/p/sony-wf1000xm5"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "AUDI-0370",
+      "category": "audio-headphones",
+      "familyId": "sony-wf1000xm5",
+      "query": "Sony WF-1000XM5",
+      "offer": {
+        "title": "Replacement Charging Case Only for Sony WF-1000XM5 Earbuds",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 69.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000369"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0371",
+      "category": "audio-headphones",
+      "familyId": "sony-wf1000xm5",
+      "query": "Sony WF-1000XM5",
+      "offer": {
+        "title": "Left Earbud Only Replacement for Sony WF-1000XM5",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 79,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000370"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0372",
+      "category": "audio-headphones",
+      "familyId": "sony-wf1000xm5",
+      "query": "Sony WF-1000XM5",
+      "offer": {
+        "title": "Memory Foam Ear Tips 6-Pairs for Sony WF-1000XM5",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 15.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000371"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0373",
+      "category": "audio-headphones",
+      "familyId": "sony-wf1000xm5",
+      "query": "Sony WF-1000XM5",
+      "offer": {
+        "title": "Sony WH-1000XM5 Wireless Over-Ear Headphones",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 298,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "WH1000XM5",
+        "rawProductUrl": "https://www.homedepot.com/p/sony-wh-1000xm5-wireless-over-ear-headphones"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0374",
+      "category": "audio-headphones",
+      "familyId": "sony-wf1000xm5",
+      "query": "Sony WF-1000XM5",
+      "offer": {
+        "title": "Sony WF-1000XM4 Truly Wireless Noise Canceling Earbuds",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 179.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "WF1000XM4",
+        "rawProductUrl": "https://www.homedepot.com/p/sony-wf-1000xm4-truly-wireless-noise-canceling-e"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0375",
+      "category": "audio-headphones",
+      "familyId": "sony-wf1000xm5",
+      "query": "Sony WF-1000XM5",
+      "offer": {
+        "title": "Sony LinkBuds S Truly Wireless Noise Canceling Earbuds",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 148,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/sony-linkbuds-s-truly-wireless-noise-canceling-e"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0376",
+      "category": "audio-headphones",
+      "familyId": "sony-wf1000xm5",
+      "query": "Sony WF-1000XM5",
+      "offer": {
+        "title": "Sony WF-1000XM5 The Best Truly Wireless Bluetooth Noise Canceling Earbuds, Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 191.52,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/sony-wf1000xm5"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "AUDI-0377",
+      "category": "audio-headphones",
+      "familyId": "sony-wf1000xm5",
+      "query": "Sony WF-1000XM5",
+      "offer": {
+        "title": "Sony WF-1000XM5 The Best Truly Wireless Bluetooth Noise Canceling Earbuds, Black - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 149,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/sony-wf1000xm5"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "AUDI-0378",
+      "category": "audio-headphones",
+      "familyId": "sony-wf1000xm5",
+      "query": "Sony WF-1000XM5",
+      "offer": {
+        "title": "Sony WF-1000XM5 The Best Truly Wireless Bluetooth Noise Canceling Earbuds, Black",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 296.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 425.99,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 281.99,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/sony-wf1000xm5"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "AUDI-0379",
+      "category": "audio-headphones",
+      "familyId": "sony-wf1000xm5",
+      "query": "Sony WF-1000XM5",
+      "offer": {
+        "title": "Sony WF-1000XM5 The Best Truly Wireless Bluetooth Noise Canceling Earbuds, Black - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 81.95,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000378"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "AUDI-0380",
+      "category": "audio-headphones",
+      "familyId": "sony-wf1000xm5",
+      "query": "Sony WF-1000XM5",
+      "offer": {
+        "title": "Sony WF-1000XM5 Value Bundle with Wireless Charging Pad & Foam Tips",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 289.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/sony-wf-1000xm5-value-bundle-with-wireless-charg"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "AUDI-0381",
+      "category": "audio-headphones",
+      "familyId": "sony-wf1000xm5",
+      "query": "Sony WF-1000XM5",
+      "offer": {
+        "title": "Sony PlayStation 5 Slim Console Disc Edition",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 499.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/sony-playstation-5-slim-console-disc-edition"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "AUDI-0382",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C",
+      "offer": {
+        "title": "Apple AirPods Pro (2nd Generation) with MagSafe Charging Case (USB-C) MTJV3LL/A",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 189.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/apple-airpods-pro-2nd-generation-with-magsafe-ch"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "AUDI-0383",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "AirPods Pro 2nd Gen USB-C MTJV3",
+      "offer": {
+        "title": "Apple AirPods Pro 2 Wireless Earbuds with Active Noise Cancellation & USB-C Case",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/apple-airpods-pro-2-wireless-earbuds-with-active"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "AUDI-0384",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C refurbished",
+      "offer": {
+        "title": "Apple AirPods Pro 2nd Gen USB-C MTJV3 - Apple Certified Refurbished",
+        "merchant": "Apple Official Outlet",
+        "merchantDomain": "apple.com",
+        "itemPriceUsd": 139,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.apple.com/p/apple-airpods-pro-2-usbc"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "AUDI-0385",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C",
+      "offer": {
+        "title": "Single Left AirPod Replacement Only for AirPods Pro 2nd Gen",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 69.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000384"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0386",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C",
+      "offer": {
+        "title": "Replacement MagSafe Charging Case Only for Apple AirPods Pro 2 USB-C",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 74.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000385"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0387",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C",
+      "offer": {
+        "title": "Silicone Protective Case Cover with Carabiner for AirPods Pro 2",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 11.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000386"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0388",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C",
+      "offer": {
+        "title": "Apple AirPods Pro 2nd Gen Empty Box Only (No Earbuds)",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 15,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000387"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "empty_box_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0389",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C",
+      "offer": {
+        "title": "Apple AirPods Pro (2nd Generation) with MagSafe Charging Case (USB-C) MTJV3LL/A",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 34.2,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/apple-airpods-pro-2-usbc"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "AUDI-0390",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C",
+      "offer": {
+        "title": "Apple AirPods Pro (2nd Generation) with Lightning Charging Case MQD83LL/A",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 179,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "MQD83",
+        "rawProductUrl": "https://www.rei.com/product/apple-airpods-pro-2nd-generation-with-lightning-"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0391",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C",
+      "offer": {
+        "title": "Apple AirPods 4 Wireless Earbuds with Active Noise Cancellation MXP93LL/A",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 169,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "MXP93",
+        "rawProductUrl": "https://www.rei.com/product/apple-airpods-4-wireless-earbuds-with-active-noi"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0392",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C",
+      "offer": {
+        "title": "Apple AirPods Pro (1st Generation) MWP22AM/A",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 149,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "MWP22",
+        "rawProductUrl": "https://www.rei.com/product/apple-airpods-pro-1st-generation-mwp22am-a"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0393",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C",
+      "offer": {
+        "title": "Apple AirPods Max Over-Ear Wireless Headphones",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 479,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/apple-airpods-max-over-ear-wireless-headphones"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0394",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C",
+      "offer": {
+        "title": "Apple AirPods Pro (2nd Generation) with MagSafe Charging Case (USB-C) MTJV3LL/A - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 159.59,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/apple-airpods-pro-2-usbc"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "AUDI-0395",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C",
+      "offer": {
+        "title": "Apple AirPods Pro (2nd Generation) with MagSafe Charging Case (USB-C) MTJV3LL/A - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 139,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/apple-airpods-pro-2-usbc"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "AUDI-0396",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C refurbished",
+      "offer": {
+        "title": "Apple AirPods Pro 2nd Gen USB-C MTJV3 - Apple Certified Refurbished (Save 44% off MSRP!)",
+        "merchant": "Apple Outlet",
+        "merchantDomain": "apple.com",
+        "itemPriceUsd": 139,
+        "shippingUsd": 0,
+        "originalPriceUsd": 249,
+        "claimedDiscountPct": 44,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.apple.com/deal/apple-airpods-pro-2-usbc"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "AUDI-0397",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C",
+      "offer": {
+        "title": "Apple AirPods Pro 2 USB-C Accessory Bundle with Silicone Case & Cleaning Pen",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 239,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/apple-airpods-pro-2-usb-c-accessory-bundle-with-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "AUDI-0398",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-pro-2-usbc",
+      "query": "Apple AirPods Pro 2 USB-C",
+      "offer": {
+        "title": "Apple Watch Series 10 GPS 42mm Aluminum Case",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 399,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/apple-watch-series-10-gps-42mm-aluminum-case"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "AUDI-0399",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-4-anc",
+      "query": "Apple AirPods 4 with Active Noise Cancellation",
+      "offer": {
+        "title": "Apple AirPods 4 with Active Noise Cancellation MXP93LL/A Wireless Earbuds",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 149,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/apple-airpods-4-with-active-noise-cancellation-m"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "AUDI-0400",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-4-anc",
+      "query": "AirPods 4 ANC MXP93",
+      "offer": {
+        "title": "Apple AirPods 4 ANC True Wireless Earbuds with USB-C Charging Case",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 159,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/apple-airpods-4-anc-true-wireless-earbuds-with-u"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "AUDI-0401",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-4-anc",
+      "query": "Apple AirPods 4 with Active Noise Cancellation refurbished",
+      "offer": {
+        "title": "Apple AirPods 4 with ANC MXP93 - Geek Squad Certified Refurbished",
+        "merchant": "Apple Official Outlet",
+        "merchantDomain": "apple.com",
+        "itemPriceUsd": 115,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.apple.com/p/apple-airpods-4-anc"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "AUDI-0402",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-4-anc",
+      "query": "Apple AirPods 4 with Active Noise Cancellation",
+      "offer": {
+        "title": "Right Earbud Only Replacement for Apple AirPods 4 ANC",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 59,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000401"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0403",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-4-anc",
+      "query": "Apple AirPods 4 with Active Noise Cancellation",
+      "offer": {
+        "title": "Protective Hard Shell Case Cover for Apple AirPods 4",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 13.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000402"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0404",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-4-anc",
+      "query": "Apple AirPods 4 with Active Noise Cancellation",
+      "offer": {
+        "title": "Apple AirPods 4 Wireless Earbuds (Without Active Noise Cancellation) MXP63LL/A",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 119,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "MXP63",
+        "rawProductUrl": "https://www.ebay.com/itm/20000403?_skw=Apple%20AirPods%204%20with%20Active%20Noise%20Cancellation"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0405",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-4-anc",
+      "query": "Apple AirPods 4 with Active Noise Cancellation",
+      "offer": {
+        "title": "Apple AirPods Pro (2nd Generation) USB-C MTJV3LL/A",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 189.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "MTJV3",
+        "rawProductUrl": "https://www.amazon.com/dp/apple-airpods-pro-2nd-generation-usb-c-mtjv3ll-a"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0406",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-4-anc",
+      "query": "Apple AirPods 4 with Active Noise Cancellation",
+      "offer": {
+        "title": "Apple AirPods (3rd Generation) with Lightning Case",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 129,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/apple-airpods-3rd-generation-with-lightning-case"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0407",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-4-anc",
+      "query": "Apple AirPods 4 with Active Noise Cancellation",
+      "offer": {
+        "title": "Apple AirPods 4 with Active Noise Cancellation MXP93LL/A Wireless Earbuds - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 125.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/apple-airpods-4-anc"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "AUDI-0408",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-4-anc",
+      "query": "Apple AirPods 4 with Active Noise Cancellation",
+      "offer": {
+        "title": "Apple AirPods 4 with Active Noise Cancellation MXP93LL/A Wireless Earbuds - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 115,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/apple-airpods-4-anc"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "AUDI-0409",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-4-anc",
+      "query": "Apple AirPods 4 with Active Noise Cancellation",
+      "offer": {
+        "title": "Apple AirPods 4 with Active Noise Cancellation MXP93LL/A Wireless Earbuds",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 177.21,
+        "shippingUsd": 0,
+        "originalPriceUsd": 254.18,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 168.26,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/apple-airpods-4-anc"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "AUDI-0410",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-4-anc",
+      "query": "Apple AirPods 4 with Active Noise Cancellation",
+      "offer": {
+        "title": "Apple AirPods 4 with Active Noise Cancellation MXP93LL/A Wireless Earbuds - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 63.25,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000409"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "AUDI-0411",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-4-anc",
+      "query": "Apple AirPods 4 with Active Noise Cancellation",
+      "offer": {
+        "title": "Apple AirPods 4 ANC Starter Bundle with Protective Case & Charging Pad",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 199,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/apple-airpods-4-anc-starter-bundle-with-protecti"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "AUDI-0412",
+      "category": "audio-headphones",
+      "familyId": "apple-airpods-4-anc",
+      "query": "Apple AirPods 4 with Active Noise Cancellation",
+      "offer": {
+        "title": "Apple TV 4K (3rd Generation) Wi-Fi + Ethernet 128GB",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 149,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/apple-tv-4k-3rd-generation-wi-fi-ethernet-128gb"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "AUDI-0413",
+      "category": "audio-headphones",
+      "familyId": "bose-qc-ultra-headphones",
+      "query": "Bose QuietComfort Ultra Headphones",
+      "offer": {
+        "title": "Bose QuietComfort Ultra Wireless Noise Cancelling Over-Ear Headphones, Black",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 329,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/bose-quietcomfort-ultra-wireless-noise-cancellin"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "AUDI-0414",
+      "category": "audio-headphones",
+      "familyId": "bose-qc-ultra-headphones",
+      "query": "Bose QC Ultra Headphones",
+      "offer": {
+        "title": "Bose QC Ultra Headphones with Spatial Audio and Carrying Case, White Smoke",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 339,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/bose-qc-ultra-headphones-with-spatial-audio-and-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "AUDI-0415",
+      "category": "audio-headphones",
+      "familyId": "bose-qc-ultra-headphones",
+      "query": "Bose QuietComfort Ultra Headphones refurbished",
+      "offer": {
+        "title": "Bose QuietComfort Ultra Headphones - Bose Factory Renewed",
+        "merchant": "Bose Official Outlet",
+        "merchantDomain": "bose.com",
+        "itemPriceUsd": 249,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.bose.com/p/bose-qc-ultra-headphones"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "AUDI-0416",
+      "category": "audio-headphones",
+      "familyId": "bose-qc-ultra-headphones",
+      "query": "Bose QuietComfort Ultra Headphones",
+      "offer": {
+        "title": "Replacement Ear Cushions Pads for Bose QuietComfort Ultra Headphones",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000415"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0417",
+      "category": "audio-headphones",
+      "familyId": "bose-qc-ultra-headphones",
+      "query": "Bose QuietComfort Ultra Headphones",
+      "offer": {
+        "title": "Hard Travel Carrying Case Only for Bose QC Ultra Headphones",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 21.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000416"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0418",
+      "category": "audio-headphones",
+      "familyId": "bose-qc-ultra-headphones",
+      "query": "Bose QuietComfort Ultra Headphones",
+      "offer": {
+        "title": "Bose QuietComfort Ultra Wireless Noise Cancelling Over-Ear Headphones, Black",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 59.22,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/bose-qc-ultra-headphones"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "AUDI-0419",
+      "category": "audio-headphones",
+      "familyId": "bose-qc-ultra-headphones",
+      "query": "Bose QuietComfort Ultra Headphones",
+      "offer": {
+        "title": "Bose QuietComfort Ultra Wireless Noise Cancelling Earbuds",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 249,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/bose-quietcomfort-ultra-wireless-noise-cancellin"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0420",
+      "category": "audio-headphones",
+      "familyId": "bose-qc-ultra-headphones",
+      "query": "Bose QuietComfort Ultra Headphones",
+      "offer": {
+        "title": "Bose QuietComfort 45 Wireless Bluetooth Headphones QC45",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 229,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/bose-quietcomfort-45-wireless-bluetooth-headphon"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0421",
+      "category": "audio-headphones",
+      "familyId": "bose-qc-ultra-headphones",
+      "query": "Bose QuietComfort Ultra Headphones",
+      "offer": {
+        "title": "Bose Noise Cancelling Headphones 700",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 279,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/bose-noise-cancelling-headphones-700"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0422",
+      "category": "audio-headphones",
+      "familyId": "bose-qc-ultra-headphones",
+      "query": "Bose QuietComfort Ultra Headphones",
+      "offer": {
+        "title": "Bose QuietComfort Ultra Wireless Noise Cancelling Over-Ear Headphones, Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 276.36,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/bose-qc-ultra-headphones"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "AUDI-0423",
+      "category": "audio-headphones",
+      "familyId": "bose-qc-ultra-headphones",
+      "query": "Bose QuietComfort Ultra Headphones",
+      "offer": {
+        "title": "Bose QuietComfort Ultra Wireless Noise Cancelling Over-Ear Headphones, Black - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 249,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/bose-qc-ultra-headphones"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "AUDI-0424",
+      "category": "audio-headphones",
+      "familyId": "bose-qc-ultra-headphones",
+      "query": "Bose QuietComfort Ultra Headphones refurbished",
+      "offer": {
+        "title": "Bose QuietComfort Ultra Headphones - Bose Factory Renewed (Save 42% off MSRP!)",
+        "merchant": "Bose Outlet",
+        "merchantDomain": "bose.com",
+        "itemPriceUsd": 249,
+        "shippingUsd": 0,
+        "originalPriceUsd": 429,
+        "claimedDiscountPct": 42,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.bose.com/deal/bose-qc-ultra-headphones"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "AUDI-0425",
+      "category": "audio-headphones",
+      "familyId": "bose-qc-ultra-headphones",
+      "query": "Bose QuietComfort Ultra Headphones",
+      "offer": {
+        "title": "Bose QuietComfort Ultra Headphones Value Bundle with Desk Stand & Cable",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 419,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/bose-quietcomfort-ultra-headphones-value-bundle-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "AUDI-0426",
+      "category": "audio-headphones",
+      "familyId": "bose-qc-ultra-headphones",
+      "query": "Bose QuietComfort Ultra Headphones",
+      "offer": {
+        "title": "Bose SoundLink Flex Bluetooth Portable Speaker",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 119,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/bose-soundlink-flex-bluetooth-portable-speaker"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "AUDI-0427",
+      "category": "audio-headphones",
+      "familyId": "sennheiser-momentum-4",
+      "query": "Sennheiser Momentum 4 Wireless Headphones",
+      "offer": {
+        "title": "Sennheiser MOMENTUM 4 Wireless Over-Ear Headphones M4AEBT Black",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 249.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/sennheiser-momentum-4-wireless-over-ear-headphon"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "AUDI-0428",
+      "category": "audio-headphones",
+      "familyId": "sennheiser-momentum-4",
+      "query": "Sennheiser Momentum 4",
+      "offer": {
+        "title": "Sennheiser Momentum 4 Adaptive Noise Cancelling Headphones with Carrying Case",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 259.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/sennheiser-momentum-4-adaptive-noise-cancelling-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "AUDI-0429",
+      "category": "audio-headphones",
+      "familyId": "sennheiser-momentum-4",
+      "query": "Sennheiser Momentum 4 Wireless Headphones refurbished",
+      "offer": {
+        "title": "Sennheiser MOMENTUM 4 Wireless - Official Refurbished",
+        "merchant": "Sennheiser Official Outlet",
+        "merchantDomain": "sennheiser.com",
+        "itemPriceUsd": 179.95,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.sennheiser.com/p/sennheiser-momentum-4"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "AUDI-0430",
+      "category": "audio-headphones",
+      "familyId": "sennheiser-momentum-4",
+      "query": "Sennheiser Momentum 4 Wireless Headphones",
+      "offer": {
+        "title": "Replacement Lambskin Ear Pads for Sennheiser Momentum 4 Headphones",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 26.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000429"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0431",
+      "category": "audio-headphones",
+      "familyId": "sennheiser-momentum-4",
+      "query": "Sennheiser Momentum 4 Wireless Headphones",
+      "offer": {
+        "title": "Headband Cushion Cover Protector for Sennheiser Momentum 4",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 14.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000430"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0432",
+      "category": "audio-headphones",
+      "familyId": "sennheiser-momentum-4",
+      "query": "Sennheiser Momentum 4 Wireless Headphones",
+      "offer": {
+        "title": "Sennheiser ACCENTUM Wireless Bluetooth Headphones",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 149.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/sennheiser-accentum-wireless-bluetooth-headphone"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0433",
+      "category": "audio-headphones",
+      "familyId": "sennheiser-momentum-4",
+      "query": "Sennheiser Momentum 4 Wireless Headphones",
+      "offer": {
+        "title": "Sennheiser MOMENTUM True Wireless 4 Earbuds MTW4",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 249.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/sennheiser-momentum-true-wireless-4-earbuds-mtw4"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0434",
+      "category": "audio-headphones",
+      "familyId": "sennheiser-momentum-4",
+      "query": "Sennheiser Momentum 4 Wireless Headphones",
+      "offer": {
+        "title": "Sennheiser HD 650 Open Back Audiophile Headphones",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 349.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/sennheiser-hd-650-open-back-audiophile-headphone"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0435",
+      "category": "audio-headphones",
+      "familyId": "sennheiser-momentum-4",
+      "query": "Sennheiser Momentum 4 Wireless Headphones",
+      "offer": {
+        "title": "Sennheiser MOMENTUM 4 Wireless Over-Ear Headphones M4AEBT Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 209.96,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/sennheiser-momentum-4"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "AUDI-0436",
+      "category": "audio-headphones",
+      "familyId": "sennheiser-momentum-4",
+      "query": "Sennheiser Momentum 4 Wireless Headphones",
+      "offer": {
+        "title": "Sennheiser MOMENTUM 4 Wireless Over-Ear Headphones M4AEBT Black - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 179.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/sennheiser-momentum-4"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "AUDI-0437",
+      "category": "audio-headphones",
+      "familyId": "sennheiser-momentum-4",
+      "query": "Sennheiser Momentum 4 Wireless Headphones",
+      "offer": {
+        "title": "Sennheiser MOMENTUM 4 Wireless Over-Ear Headphones M4AEBT Black",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 376.15,
+        "shippingUsd": 0,
+        "originalPriceUsd": 539.53,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 357.15,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/sennheiser-momentum-4"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "AUDI-0438",
+      "category": "audio-headphones",
+      "familyId": "sennheiser-momentum-4",
+      "query": "Sennheiser Momentum 4 Wireless Headphones",
+      "offer": {
+        "title": "Sennheiser MOMENTUM 4 Wireless Over-Ear Headphones M4AEBT Black - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 98.97,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000437"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "AUDI-0439",
+      "category": "audio-headphones",
+      "familyId": "sennheiser-momentum-4",
+      "query": "Sennheiser Momentum 4 Wireless Headphones",
+      "offer": {
+        "title": "Sennheiser Momentum 4 Deluxe Bundle with BTD 600 Bluetooth Dongle & Stand",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 329.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/sennheiser-momentum-4-deluxe-bundle-with-btd-600"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "AUDI-0440",
+      "category": "audio-headphones",
+      "familyId": "sennheiser-momentum-4",
+      "query": "Sennheiser Momentum 4 Wireless Headphones",
+      "offer": {
+        "title": "Sennheiser AMBEO Soundbar Mini Dolby Atmos",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 699.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/sennheiser-ambeo-soundbar-mini-dolby-atmos"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "AUDI-0441",
+      "category": "audio-headphones",
+      "familyId": "sonos-era-100",
+      "query": "Sonos Era 100",
+      "offer": {
+        "title": "Sonos Era 100 Wireless Smart Speaker E10G1US1BLK Black",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 199,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/sonos-era-100-wireless-smart-speaker-e10g1us1blk"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "AUDI-0442",
+      "category": "audio-headphones",
+      "familyId": "sonos-era-100",
+      "query": "Sonos Era 100 Smart Speaker",
+      "offer": {
+        "title": "Sonos Era 100 Compact Smart Speaker with Alexa and AirPlay 2, White",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 209,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/sonos-era-100-compact-smart-speaker-with-alexa-a"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "AUDI-0443",
+      "category": "audio-headphones",
+      "familyId": "sonos-era-100",
+      "query": "Sonos Era 100 refurbished",
+      "offer": {
+        "title": "Sonos Era 100 Wireless Speaker - Sonos Certified Refurbished",
+        "merchant": "Sonos Official Outlet",
+        "merchantDomain": "sonos.com",
+        "itemPriceUsd": 159,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.sonos.com/p/sonos-era-100"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "AUDI-0444",
+      "category": "audio-headphones",
+      "familyId": "sonos-era-100",
+      "query": "Sonos Era 100",
+      "offer": {
+        "title": "Wall Mount Bracket Only Compatible with Sonos Era 100 Speaker",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 29.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000443"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0445",
+      "category": "audio-headphones",
+      "familyId": "sonos-era-100",
+      "query": "Sonos Era 100",
+      "offer": {
+        "title": "Adjustable Floor Stand Only for Sonos Era 100",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 69.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000444"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0446",
+      "category": "audio-headphones",
+      "familyId": "sonos-era-100",
+      "query": "Sonos Era 100",
+      "offer": {
+        "title": "Sonos Era 100 Wireless Smart Speaker E10G1US1BLK Black",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 35.82,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/sonos-era-100"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "AUDI-0447",
+      "category": "audio-headphones",
+      "familyId": "sonos-era-100",
+      "query": "Sonos Era 100",
+      "offer": {
+        "title": "Sonos Era 300 Spatial Audio Wireless Smart Speaker",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 449,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20000446?_skw=Sonos%20Era%20100"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0448",
+      "category": "audio-headphones",
+      "familyId": "sonos-era-100",
+      "query": "Sonos Era 100",
+      "offer": {
+        "title": "Sonos One SL Microphone-Free Wireless Speaker",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 179,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/sonos-one-sl-microphone-free-wireless-speaker"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0449",
+      "category": "audio-headphones",
+      "familyId": "sonos-era-100",
+      "query": "Sonos Era 100",
+      "offer": {
+        "title": "Sonos Move 2 Portable Smart Speaker",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 449,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/sonos-move-2-portable-smart-speaker"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0450",
+      "category": "audio-headphones",
+      "familyId": "sonos-era-100",
+      "query": "Sonos Era 100",
+      "offer": {
+        "title": "Sonos Era 100 Wireless Smart Speaker E10G1US1BLK Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 167.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/sonos-era-100"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "AUDI-0451",
+      "category": "audio-headphones",
+      "familyId": "sonos-era-100",
+      "query": "Sonos Era 100",
+      "offer": {
+        "title": "Sonos Era 100 Wireless Smart Speaker E10G1US1BLK Black - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 159,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/sonos-era-100"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "AUDI-0452",
+      "category": "audio-headphones",
+      "familyId": "sonos-era-100",
+      "query": "Sonos Era 100 refurbished",
+      "offer": {
+        "title": "Sonos Era 100 Wireless Speaker - Sonos Certified Refurbished (Save 36% off MSRP!)",
+        "merchant": "Sonos Outlet",
+        "merchantDomain": "sonos.com",
+        "itemPriceUsd": 159,
+        "shippingUsd": 0,
+        "originalPriceUsd": 249,
+        "claimedDiscountPct": 36,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.sonos.com/deal/sonos-era-100"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "AUDI-0453",
+      "category": "audio-headphones",
+      "familyId": "sonos-era-100",
+      "query": "Sonos Era 100",
+      "offer": {
+        "title": "Sonos Era 100 Stereo Pair 2-Pack Wireless Smart Speakers",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 398,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/sonos-era-100-stereo-pair-2-pack-wireless-smart-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "AUDI-0454",
+      "category": "audio-headphones",
+      "familyId": "sonos-era-100",
+      "query": "Sonos Era 100",
+      "offer": {
+        "title": "Sonos Beam Gen 2 Compact Smart Soundbar",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 449,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/sonos-beam-gen-2-compact-smart-soundbar"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "AUDI-0455",
+      "category": "audio-headphones",
+      "familyId": "shokz-openrun-pro-2",
+      "query": "Shokz OpenRun Pro 2",
+      "offer": {
+        "title": "Shokz OpenRun Pro 2 Open-Ear Bone Conduction Sport Headphones S820 Black",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 159.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/shokz-openrun-pro-2-open-ear-bone-conduction-spo"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "AUDI-0456",
+      "category": "audio-headphones",
+      "familyId": "shokz-openrun-pro-2",
+      "query": "Shokz OpenRun Pro 2 S820",
+      "offer": {
+        "title": "Shokz OpenRun Pro 2 Wireless Open-Ear Headphones with Carrying Case, Orange",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 169.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/shokz-openrun-pro-2-wireless-open-ear-headphones"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "AUDI-0457",
+      "category": "audio-headphones",
+      "familyId": "shokz-openrun-pro-2",
+      "query": "Shokz OpenRun Pro 2 refurbished",
+      "offer": {
+        "title": "Shokz OpenRun Pro 2 S820 - Manufacturer Refurbished",
+        "merchant": "Shokz Official Outlet",
+        "merchantDomain": "shokz.com",
+        "itemPriceUsd": 119.95,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.shokz.com/p/shokz-openrun-pro-2"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "AUDI-0458",
+      "category": "audio-headphones",
+      "familyId": "shokz-openrun-pro-2",
+      "query": "Shokz OpenRun Pro 2",
+      "offer": {
+        "title": "Hard Travel Carrying Case Only for Shokz OpenRun Pro 2 Headphones",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 15.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000457"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0459",
+      "category": "audio-headphones",
+      "familyId": "shokz-openrun-pro-2",
+      "query": "Shokz OpenRun Pro 2",
+      "offer": {
+        "title": "USB-C Charging Cable Replacement for Shokz OpenRun Pro 2",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 9.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000458"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "AUDI-0460",
+      "category": "audio-headphones",
+      "familyId": "shokz-openrun-pro-2",
+      "query": "Shokz OpenRun Pro 2",
+      "offer": {
+        "title": "Shokz OpenRun Pro Open-Ear Bone Conduction Headphones S810",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 129.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "S810",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/shokz-openrun-pro-open-ear-bone-conduction-headp"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0461",
+      "category": "audio-headphones",
+      "familyId": "shokz-openrun-pro-2",
+      "query": "Shokz OpenRun Pro 2",
+      "offer": {
+        "title": "Shokz OpenRun Bone Conduction Sport Headphones S803",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 99.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "S803",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/shokz-openrun-bone-conduction-sport-headphones-s"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0462",
+      "category": "audio-headphones",
+      "familyId": "shokz-openrun-pro-2",
+      "query": "Shokz OpenRun Pro 2",
+      "offer": {
+        "title": "Shokz OpenSwim Pro Waterproof Headphones",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 179.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/shokz-openswim-pro-waterproof-headphones"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "AUDI-0463",
+      "category": "audio-headphones",
+      "familyId": "shokz-openrun-pro-2",
+      "query": "Shokz OpenRun Pro 2",
+      "offer": {
+        "title": "Shokz OpenRun Pro 2 Open-Ear Bone Conduction Sport Headphones S820 Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 134.36,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/shokz-openrun-pro-2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "AUDI-0464",
+      "category": "audio-headphones",
+      "familyId": "shokz-openrun-pro-2",
+      "query": "Shokz OpenRun Pro 2",
+      "offer": {
+        "title": "Shokz OpenRun Pro 2 Open-Ear Bone Conduction Sport Headphones S820 Black - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 119.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/shokz-openrun-pro-2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "AUDI-0465",
+      "category": "audio-headphones",
+      "familyId": "shokz-openrun-pro-2",
+      "query": "Shokz OpenRun Pro 2",
+      "offer": {
+        "title": "Shokz OpenRun Pro 2 Open-Ear Bone Conduction Sport Headphones S820 Black",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 178.15,
+        "shippingUsd": 0,
+        "originalPriceUsd": 255.53,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 169.15,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/shokz-openrun-pro-2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "AUDI-0466",
+      "category": "audio-headphones",
+      "familyId": "shokz-openrun-pro-2",
+      "query": "Shokz OpenRun Pro 2",
+      "offer": {
+        "title": "Shokz OpenRun Pro 2 Open-Ear Bone Conduction Sport Headphones S820 Black - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 65.97,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000465"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "AUDI-0467",
+      "category": "audio-headphones",
+      "familyId": "shokz-openrun-pro-2",
+      "query": "Shokz OpenRun Pro 2",
+      "offer": {
+        "title": "Shokz OpenRun Pro 2 Value Bundle with Extra Headband & Carry Pouch",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 199.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/shokz-openrun-pro-2-value-bundle-with-extra-head"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "AUDI-0468",
+      "category": "audio-headphones",
+      "familyId": "shokz-openrun-pro-2",
+      "query": "Shokz OpenRun Pro 2",
+      "offer": {
+        "title": "Apple Watch Ultra 2 GPS + Cellular 49mm Titanium Smartwatch",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 749,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/apple-watch-ultra-2-gps-cellular-49mm-titanium-s"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    }
+  ]
+}

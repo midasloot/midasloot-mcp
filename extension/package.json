@@ -1,0 +1,20 @@
+{
+  "name": "midasloot-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MidasLoot — Open-Core AI Money-Saving Butler Browser Extension (Anti-Honey Edition)",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://midasloot.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/midasloot/midasloot-mcp.git",
+    "directory": "extension"
+  },
+  "scripts": {
+    "icons": "node scripts/generate-icons.mjs",
+    "build": "node build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --config vitest.config.ts"
+  }
+}

@@ -1,0 +1,7 @@
+# OpenAI Codex CLI / Desktop (~/.codex/config.toml)
+# Or run: codex mcp add midasloot --url https://mcp.midasloot.com/mcp
+
+[mcp_servers.midasloot]
+url = "https://mcp.midasloot.com/mcp"
+startup_timeout_sec = 20
+tool_timeout_sec = 30

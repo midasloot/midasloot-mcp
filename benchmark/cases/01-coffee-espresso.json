@@ -1,0 +1,2256 @@
+{
+  "schemaVersion": "1.0.0",
+  "category": "coffee-espresso",
+  "categoryLabel": "Coffee & Espresso",
+  "caseCount": 115,
+  "cases": [
+    {
+      "id": "COFF-0001",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL",
+      "offer": {
+        "title": "Breville Barista Express Espresso Machine BES870XL Brushed Stainless Steel",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 599.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/breville-barista-express-espresso-machine-bes870"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "COFF-0002",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express Espresso Machine",
+      "offer": {
+        "title": "Breville BES870BSS Barista Express Espresso Maker with Built-In Conical Burr Grinder & 54mm Portafilter",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 609.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/breville-bes870bss-barista-express-espresso-make"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "COFF-0003",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL refurbished",
+      "offer": {
+        "title": "Breville Barista Express BES870XL - Breville Certified Remanufactured Espresso Machine",
+        "merchant": "Breville Official Outlet",
+        "merchantDomain": "breville.com",
+        "itemPriceUsd": 449.95,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.breville.com/p/breville-barista-express-bes870xl"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "COFF-0004",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville BES870XL replacement water filter pack",
+      "offer": {
+        "title": "Breville ClaroSwiss Replacement Water Filter 6-Pack for BES870XL",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 29.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/breville-claroswiss-replacement-water-filter-6-p"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "explicit_accessory_query",
+      "notes": "User explicitly requested the accessory — must pass as exact_match"
+    },
+    {
+      "id": "COFF-0005",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL",
+      "offer": {
+        "title": "54mm Bottomless Portafilter Compatible with Breville Barista Express BES870XL",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 36.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000004"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0006",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL",
+      "offer": {
+        "title": "6-Pack Replacement Water Filters for Breville Barista Express BES870XL",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 21.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000005"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0007",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL",
+      "offer": {
+        "title": "Silicone Group Head Gasket Seal Ring for Breville BES870XL Espresso Machine",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 11.49,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000006"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0008",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL",
+      "offer": {
+        "title": "Breville BES870XL Original Retail Empty Box Only (No Machine)",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000007"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "empty_box_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0009",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL",
+      "offer": {
+        "title": "Breville Barista Express Espresso Machine BES870XL Brushed Stainless Steel",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 107.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/breville-barista-express-bes870xl"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "COFF-0010",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL",
+      "offer": {
+        "title": "Breville Barista Express Impress Espresso Machine BES876BSS",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 799.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "BES876BSS",
+        "rawProductUrl": "https://www.ebay.com/itm/20000009?_skw=Breville%20Barista%20Express%20BES870XL"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0011",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL",
+      "offer": {
+        "title": "Breville Barista Pro Espresso Machine BES878BSS Stainless Steel",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 849.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "BES878BSS",
+        "rawProductUrl": "https://www.costco.com/p/breville-barista-pro-espresso-machine-bes878bss-"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0012",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL",
+      "offer": {
+        "title": "Breville Bambino Plus Compact Espresso Machine BES500BSS",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 499.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "BES500BSS",
+        "rawProductUrl": "https://www.costco.com/p/breville-bambino-plus-compact-espresso-machine-b"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0013",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL",
+      "offer": {
+        "title": "Breville Barista Express BES870E 220V EU Plug International Version",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 549,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "BES870E",
+        "rawProductUrl": "https://www.costco.com/p/breville-barista-express-bes870e-220v-eu-plug-in"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0014",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL",
+      "offer": {
+        "title": "Breville Barista Express Espresso Machine BES870XL Brushed Stainless Steel - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 503.96,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/breville-barista-express-bes870xl"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "COFF-0015",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL",
+      "offer": {
+        "title": "Breville Barista Express Espresso Machine BES870XL Brushed Stainless Steel - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 449.95,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/breville-barista-express-bes870xl"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "COFF-0016",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL refurbished",
+      "offer": {
+        "title": "Breville Barista Express BES870XL - Breville Certified Remanufactured Espresso Machine (Save 40% off MSRP!)",
+        "merchant": "Breville Outlet",
+        "merchantDomain": "breville.com",
+        "itemPriceUsd": 449.95,
+        "shippingUsd": 0,
+        "originalPriceUsd": 749.95,
+        "claimedDiscountPct": 40,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.breville.com/deal/breville-barista-express-bes870xl"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "COFF-0017",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL",
+      "offer": {
+        "title": "Breville Barista Express BES870XL + Smart Grinder Pro & Knock Box Starter Bundle",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 929.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/breville-barista-express-bes870xl-smart-grinder-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "COFF-0018",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-express-bes870xl",
+      "query": "Breville Barista Express BES870XL",
+      "offer": {
+        "title": "Breville Smart Oven Air Fryer Pro BOV900BSS Brushed Stainless Steel",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 349.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/breville-smart-oven-air-fryer-pro-bov900bss-brus"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "COFF-0019",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-pro-bes878",
+      "query": "Breville Barista Pro BES878",
+      "offer": {
+        "title": "Breville Barista Pro Espresso Machine BES878BSS Brushed Stainless Steel",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 679.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/breville-barista-pro-espresso-machine-bes878bss-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "COFF-0020",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-pro-bes878",
+      "query": "Breville Barista Pro Espresso Machine",
+      "offer": {
+        "title": "Breville BES878BTR Barista Pro with Built-In Burr Grinder and Steam Wand, Black Truffle",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 689.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/breville-bes878btr-barista-pro-with-built-in-bur"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "COFF-0021",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-pro-bes878",
+      "query": "Breville Barista Pro BES878 refurbished",
+      "offer": {
+        "title": "Breville Barista Pro BES878BSS - Factory Refurbished Espresso Machine",
+        "merchant": "Breville Official Outlet",
+        "merchantDomain": "breville.com",
+        "itemPriceUsd": 519.95,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.breville.com/p/breville-barista-pro-bes878"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "COFF-0022",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-pro-bes878",
+      "query": "Breville Barista Pro BES878",
+      "offer": {
+        "title": "54mm Dosing Funnel and WDT Tool Kit for Breville Barista Pro BES878",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000021"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0023",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-pro-bes878",
+      "query": "Breville Barista Pro BES878",
+      "offer": {
+        "title": "Breville Descaling Powder 4-Pack for Barista Pro BES878",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 14.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000022"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0024",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-pro-bes878",
+      "query": "Breville Barista Pro BES878",
+      "offer": {
+        "title": "Stainless Steel Puck Screen 53.3mm for Breville BES878 Portafilter",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 12.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000023"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0025",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-pro-bes878",
+      "query": "Breville Barista Pro BES878",
+      "offer": {
+        "title": "Breville Barista Express Espresso Machine BES870XL",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 699.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "BES870XL",
+        "rawProductUrl": "https://www.homedepot.com/p/breville-barista-express-espresso-machine-bes870"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0026",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-pro-bes878",
+      "query": "Breville Barista Pro BES878",
+      "offer": {
+        "title": "Breville Barista Touch Impress Espresso Machine BES881BSS",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 1199.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "BES881BSS",
+        "rawProductUrl": "https://www.homedepot.com/p/breville-barista-touch-impress-espresso-machine-"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0027",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-pro-bes878",
+      "query": "Breville Barista Pro BES878",
+      "offer": {
+        "title": "Breville Bambino Compact Espresso Machine BES450BSS",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 299.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "BES450BSS",
+        "rawProductUrl": "https://www.homedepot.com/p/breville-bambino-compact-espresso-machine-bes450"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0028",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-pro-bes878",
+      "query": "Breville Barista Pro BES878",
+      "offer": {
+        "title": "Breville Barista Pro Espresso Machine BES878BSS Brushed Stainless Steel - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 571.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/breville-barista-pro-bes878"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "COFF-0029",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-pro-bes878",
+      "query": "Breville Barista Pro BES878",
+      "offer": {
+        "title": "Breville Barista Pro Espresso Machine BES878BSS Brushed Stainless Steel - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 519.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/breville-barista-pro-bes878"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "COFF-0030",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-pro-bes878",
+      "query": "Breville Barista Pro BES878",
+      "offer": {
+        "title": "Breville Barista Pro Espresso Machine BES878BSS Brushed Stainless Steel",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 841.45,
+        "shippingUsd": 0,
+        "originalPriceUsd": 1206.93,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 798.95,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/breville-barista-pro-bes878"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "COFF-0031",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-pro-bes878",
+      "query": "Breville Barista Pro BES878",
+      "offer": {
+        "title": "Breville Barista Pro Espresso Machine BES878BSS Brushed Stainless Steel - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 285.97,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000030"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "COFF-0032",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-pro-bes878",
+      "query": "Breville Barista Pro BES878",
+      "offer": {
+        "title": "Breville Barista Pro BES878 Mega Bundle with Knock Box, Scale & Espresso Cups",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 949,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/breville-barista-pro-bes878-mega-bundle-with-kno"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "COFF-0033",
+      "category": "coffee-espresso",
+      "familyId": "breville-barista-pro-bes878",
+      "query": "Breville Barista Pro BES878",
+      "offer": {
+        "title": "Breville Juice Fountain Cold Centrifugal Juicer BJE430SIL",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 199.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/breville-juice-fountain-cold-centrifugal-juicer-"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "COFF-0034",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-plus-bes500",
+      "query": "Breville Bambino Plus BES500",
+      "offer": {
+        "title": "Breville Bambino Plus Espresso Machine BES500BSS Brushed Stainless Steel",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 399.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/breville-bambino-plus-espresso-machine-bes500bss"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "COFF-0035",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-plus-bes500",
+      "query": "Breville Bambino Plus Espresso Machine",
+      "offer": {
+        "title": "Breville BES500BTR Bambino Plus Compact Espresso Maker with Automatic Milk Frother",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 409.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/breville-bes500btr-bambino-plus-compact-espresso"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "COFF-0036",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-plus-bes500",
+      "query": "Breville Bambino Plus BES500 refurbished",
+      "offer": {
+        "title": "Breville Bambino Plus BES500 - Official Refurbished by Breville",
+        "merchant": "Breville Official Outlet",
+        "merchantDomain": "breville.com",
+        "itemPriceUsd": 299.95,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.breville.com/p/breville-bambino-plus-bes500"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "COFF-0037",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-plus-bes500",
+      "query": "Breville Bambino Plus BES500",
+      "offer": {
+        "title": "54mm Calibrated Coffee Tamper for Breville Bambino Plus BES500",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 34.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000036"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0038",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-plus-bes500",
+      "query": "Breville Bambino Plus BES500",
+      "offer": {
+        "title": "54mm Unpressurized Filter Basket Replacement for Breville BES500",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 18.5,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000037"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0039",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-plus-bes500",
+      "query": "Breville Bambino Plus BES500",
+      "offer": {
+        "title": "Breville Cleaning Tablets 8-Count for Bambino Plus BES500",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 12.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000038"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0040",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-plus-bes500",
+      "query": "Breville Bambino Plus BES500",
+      "offer": {
+        "title": "Breville Bambino Plus Espresso Machine BES500BSS Brushed Stainless Steel",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 71.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/breville-bambino-plus-bes500"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "COFF-0041",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-plus-bes500",
+      "query": "Breville Bambino Plus BES500",
+      "offer": {
+        "title": "Breville Bambino Espresso Machine BES450BSS Stainless Steel",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 299.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "BES450BSS",
+        "rawProductUrl": "https://www.rei.com/product/breville-bambino-espresso-machine-bes450bss-stai"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0042",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-plus-bes500",
+      "query": "Breville Bambino Plus BES500",
+      "offer": {
+        "title": "Breville Barista Express Espresso Machine BES870XL",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 699.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "BES870XL",
+        "rawProductUrl": "https://www.rei.com/product/breville-barista-express-espresso-machine-bes870"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0043",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-plus-bes500",
+      "query": "Breville Bambino Plus BES500",
+      "offer": {
+        "title": "Breville Bambino Plus BES500 240V UK Plug Espresso Machine",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 379,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "BES500UK",
+        "rawProductUrl": "https://www.rei.com/product/breville-bambino-plus-bes500-240v-uk-plug-espres"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0044",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-plus-bes500",
+      "query": "Breville Bambino Plus BES500",
+      "offer": {
+        "title": "Breville Bambino Plus Espresso Machine BES500BSS Brushed Stainless Steel - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 335.96,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/breville-bambino-plus-bes500"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "COFF-0045",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-plus-bes500",
+      "query": "Breville Bambino Plus BES500",
+      "offer": {
+        "title": "Breville Bambino Plus Espresso Machine BES500BSS Brushed Stainless Steel - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 299.95,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/breville-bambino-plus-bes500"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "COFF-0046",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-plus-bes500",
+      "query": "Breville Bambino Plus BES500 refurbished",
+      "offer": {
+        "title": "Breville Bambino Plus BES500 - Official Refurbished by Breville (Save 40% off MSRP!)",
+        "merchant": "Breville Outlet",
+        "merchantDomain": "breville.com",
+        "itemPriceUsd": 299.95,
+        "shippingUsd": 0,
+        "originalPriceUsd": 499.95,
+        "claimedDiscountPct": 40,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.breville.com/deal/breville-bambino-plus-bes500"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "COFF-0047",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-plus-bes500",
+      "query": "Breville Bambino Plus BES500",
+      "offer": {
+        "title": "Breville Bambino Plus BES500 Value Bundle with Dose Control Pro Grinder",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 649.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/breville-bambino-plus-bes500-value-bundle-with-d"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "COFF-0048",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-plus-bes500",
+      "query": "Breville Bambino Plus BES500",
+      "offer": {
+        "title": "Breville Smart Oven Pro Convection Toaster Oven BOV845BSS",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 279.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/breville-smart-oven-pro-convection-toaster-oven-"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "COFF-0049",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-bes450",
+      "query": "Breville Bambino BES450",
+      "offer": {
+        "title": "Breville Bambino Espresso Machine BES450BSS Brushed Stainless Steel",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 249.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/breville-bambino-espresso-machine-bes450bss-brus"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "COFF-0050",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-bes450",
+      "query": "Breville Bambino Espresso Machine",
+      "offer": {
+        "title": "Breville BES450 Compact Espresso Maker with 54mm Portafilter and Steam Wand",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 259.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/breville-bes450-compact-espresso-maker-with-54mm"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "COFF-0051",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-bes450",
+      "query": "Breville Bambino BES450 refurbished",
+      "offer": {
+        "title": "Breville Bambino BES450BSS - Manufacturer Refurbished",
+        "merchant": "Breville Official Outlet",
+        "merchantDomain": "breville.com",
+        "itemPriceUsd": 179.95,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.breville.com/p/breville-bambino-bes450"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "COFF-0052",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-bes450",
+      "query": "Breville Bambino BES450",
+      "offer": {
+        "title": "Stainless Steel Milk Frothing Pitcher 12oz for Breville Bambino BES450",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 19.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000051"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0053",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-bes450",
+      "query": "Breville Bambino BES450",
+      "offer": {
+        "title": "Silicone Tamping Mat & Knock Box Set for Breville BES450",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 22.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000052"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0054",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-bes450",
+      "query": "Breville Bambino BES450",
+      "offer": {
+        "title": "Breville Bambino Plus Espresso Machine BES500BSS",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 499.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "BES500BSS",
+        "rawProductUrl": "https://www.ebay.com/itm/20000053?_skw=Breville%20Bambino%20BES450"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0055",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-bes450",
+      "query": "Breville Bambino BES450",
+      "offer": {
+        "title": "Breville Barista Express Espresso Machine BES870XL",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 699.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "BES870XL",
+        "rawProductUrl": "https://www.amazon.com/dp/breville-barista-express-espresso-machine-bes870"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0056",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-bes450",
+      "query": "Breville Bambino BES450",
+      "offer": {
+        "title": "Breville Bambino Espresso Machine BES450BSS Brushed Stainless Steel - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 209.96,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/breville-bambino-bes450"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "COFF-0057",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-bes450",
+      "query": "Breville Bambino BES450",
+      "offer": {
+        "title": "Breville Bambino Espresso Machine BES450BSS Brushed Stainless Steel - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 179.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/breville-bambino-bes450"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "COFF-0058",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-bes450",
+      "query": "Breville Bambino BES450",
+      "offer": {
+        "title": "Breville Bambino Espresso Machine BES450BSS Brushed Stainless Steel",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 296.95,
+        "shippingUsd": 0,
+        "originalPriceUsd": 425.93,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 281.95,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/breville-bambino-bes450"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "COFF-0059",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-bes450",
+      "query": "Breville Bambino BES450",
+      "offer": {
+        "title": "Breville Bambino Espresso Machine BES450BSS Brushed Stainless Steel - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 98.97,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000058"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "COFF-0060",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-bes450",
+      "query": "Breville Bambino BES450",
+      "offer": {
+        "title": "Breville Bambino BES450 Starter Bundle with Grinder and Coffee Beans",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 429,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/breville-bambino-bes450-starter-bundle-with-grin"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "COFF-0061",
+      "category": "coffee-espresso",
+      "familyId": "breville-bambino-bes450",
+      "query": "Breville Bambino BES450",
+      "offer": {
+        "title": "Breville Smart Tea Infuser Electric Kettle BTM600",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 179.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/breville-smart-tea-infuser-electric-kettle-btm60"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "COFF-0062",
+      "category": "coffee-espresso",
+      "familyId": "delonghi-magnifica-evo",
+      "query": "De'Longhi Magnifica Evo ECAM29084SB",
+      "offer": {
+        "title": "De'Longhi Magnifica Evo Automatic Espresso Machine ECAM29084SB with LatteCrema",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 549.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/de-longhi-magnifica-evo-automatic-espresso-machi"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "COFF-0063",
+      "category": "coffee-espresso",
+      "familyId": "delonghi-magnifica-evo",
+      "query": "DeLonghi Magnifica Evo Espresso Machine",
+      "offer": {
+        "title": "DeLonghi ECAM29043SB Magnifica Evo Super-Automatic Coffee and Espresso Maker",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 559.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/delonghi-ecam29043sb-magnifica-evo-super-automat"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "COFF-0064",
+      "category": "coffee-espresso",
+      "familyId": "delonghi-magnifica-evo",
+      "query": "De'Longhi Magnifica Evo ECAM29084SB refurbished",
+      "offer": {
+        "title": "De'Longhi Magnifica Evo ECAM29084SB - Factory Refurbished with Warranty",
+        "merchant": "De'Longhi Official Outlet",
+        "merchantDomain": "de-longhi.com",
+        "itemPriceUsd": 399.95,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.de-longhi.com/p/delonghi-magnifica-evo"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "COFF-0065",
+      "category": "coffee-espresso",
+      "familyId": "delonghi-magnifica-evo",
+      "query": "De'Longhi Magnifica Evo ECAM29084SB",
+      "offer": {
+        "title": "De'Longhi EcoDecalk Descaling Solution 500ml for Magnifica Evo ECAM29084SB",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 19.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000064"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0066",
+      "category": "coffee-espresso",
+      "familyId": "delonghi-magnifica-evo",
+      "query": "De'Longhi Magnifica Evo ECAM29084SB",
+      "offer": {
+        "title": "Replacement Water Filter Cartridge 3-Pack for De'Longhi Magnifica Evo",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000065"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0067",
+      "category": "coffee-espresso",
+      "familyId": "delonghi-magnifica-evo",
+      "query": "De'Longhi Magnifica Evo ECAM29084SB",
+      "offer": {
+        "title": "De'Longhi Magnifica Evo Automatic Espresso Machine ECAM29084SB with LatteCrema",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 98.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/delonghi-magnifica-evo"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "COFF-0068",
+      "category": "coffee-espresso",
+      "familyId": "delonghi-magnifica-evo",
+      "query": "De'Longhi Magnifica Evo ECAM29084SB",
+      "offer": {
+        "title": "De'Longhi Magnifica Start Espresso Machine ECAM22022B",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 499.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "ECAM22022B",
+        "rawProductUrl": "https://www.bestbuy.com/site/de-longhi-magnifica-start-espresso-machine-ecam2"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0069",
+      "category": "coffee-espresso",
+      "familyId": "delonghi-magnifica-evo",
+      "query": "De'Longhi Magnifica Evo ECAM29084SB",
+      "offer": {
+        "title": "De'Longhi Dinamica Automatic Coffee & Espresso Machine ECAM35020B",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 899.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "ECAM35020B",
+        "rawProductUrl": "https://www.bestbuy.com/site/de-longhi-dinamica-automatic-coffee-espresso-mac"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0070",
+      "category": "coffee-espresso",
+      "familyId": "delonghi-magnifica-evo",
+      "query": "De'Longhi Magnifica Evo ECAM29084SB",
+      "offer": {
+        "title": "De'Longhi La Specialista Arte Espresso Machine EC9155MB",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 599.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "EC9155MB",
+        "rawProductUrl": "https://www.bestbuy.com/site/de-longhi-la-specialista-arte-espresso-machine-e"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0071",
+      "category": "coffee-espresso",
+      "familyId": "delonghi-magnifica-evo",
+      "query": "De'Longhi Magnifica Evo ECAM29084SB",
+      "offer": {
+        "title": "De'Longhi Magnifica Evo Automatic Espresso Machine ECAM29084SB with LatteCrema - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 461.96,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/delonghi-magnifica-evo"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "COFF-0072",
+      "category": "coffee-espresso",
+      "familyId": "delonghi-magnifica-evo",
+      "query": "De'Longhi Magnifica Evo ECAM29084SB",
+      "offer": {
+        "title": "De'Longhi Magnifica Evo Automatic Espresso Machine ECAM29084SB with LatteCrema - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 399.95,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/delonghi-magnifica-evo"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "COFF-0073",
+      "category": "coffee-espresso",
+      "familyId": "delonghi-magnifica-evo",
+      "query": "De'Longhi Magnifica Evo ECAM29084SB refurbished",
+      "offer": {
+        "title": "De'Longhi Magnifica Evo ECAM29084SB - Factory Refurbished with Warranty (Save 50% off MSRP!)",
+        "merchant": "De'Longhi Outlet",
+        "merchantDomain": "de-longhi.com",
+        "itemPriceUsd": 399.95,
+        "shippingUsd": 0,
+        "originalPriceUsd": 799.95,
+        "claimedDiscountPct": 50,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.de-longhi.com/deal/delonghi-magnifica-evo"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "COFF-0074",
+      "category": "coffee-espresso",
+      "familyId": "delonghi-magnifica-evo",
+      "query": "De'Longhi Magnifica Evo ECAM29084SB",
+      "offer": {
+        "title": "De'Longhi Magnifica Evo ECAM29084SB Deluxe Bundle with Beans & Care Kit",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 849,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/de-longhi-magnifica-evo-ecam29084sb-deluxe-bundl"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "COFF-0075",
+      "category": "coffee-espresso",
+      "familyId": "delonghi-magnifica-evo",
+      "query": "De'Longhi Magnifica Evo ECAM29084SB",
+      "offer": {
+        "title": "De'Longhi Pinguino 700 Sq Ft Portable Air Conditioner PAC EL290",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 549,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/de-longhi-pinguino-700-sq-ft-portable-air-condit"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "COFF-0076",
+      "category": "coffee-espresso",
+      "familyId": "fellow-ode-gen2",
+      "query": "Fellow Ode Gen 2 Coffee Grinder",
+      "offer": {
+        "title": "Fellow Ode Brew Grinder Gen 2 Electric Flat Burr Coffee Grinder, Matte Black",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 276,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/fellow-ode-brew-grinder-gen-2-electric-flat-burr"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "COFF-0077",
+      "category": "coffee-espresso",
+      "familyId": "fellow-ode-gen2",
+      "query": "Fellow Ode Brew Grinder Gen 2",
+      "offer": {
+        "title": "Fellow Ode Generation 2 Coffee Grinder with Anti-Static Technology, White",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 286,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/fellow-ode-generation-2-coffee-grinder-with-anti"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "COFF-0078",
+      "category": "coffee-espresso",
+      "familyId": "fellow-ode-gen2",
+      "query": "Fellow Ode Gen 2 Coffee Grinder refurbished",
+      "offer": {
+        "title": "Fellow Ode Brew Grinder Gen 2 - Official Refurbished",
+        "merchant": "Fellow Official Outlet",
+        "merchantDomain": "fellow.com",
+        "itemPriceUsd": 215,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.fellow.com/p/fellow-ode-gen2"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "COFF-0079",
+      "category": "coffee-espresso",
+      "familyId": "fellow-ode-gen2",
+      "query": "Fellow Ode Gen 2 Coffee Grinder",
+      "offer": {
+        "title": "SSP 64mm Red Speed Replacement Burrs for Fellow Ode Gen 2 Grinder",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 185,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000078"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0080",
+      "category": "coffee-espresso",
+      "familyId": "fellow-ode-gen2",
+      "query": "Fellow Ode Gen 2 Coffee Grinder",
+      "offer": {
+        "title": "Single Dose Bellows & Hopper Lid for Fellow Ode Gen 2",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 29.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000079"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0081",
+      "category": "coffee-espresso",
+      "familyId": "fellow-ode-gen2",
+      "query": "Fellow Ode Gen 2 Coffee Grinder",
+      "offer": {
+        "title": "Fellow Ode Brew Grinder Gen 1 Electric Burr Grinder",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 229,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/fellow-ode-brew-grinder-gen-1-electric-burr-grin"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0082",
+      "category": "coffee-espresso",
+      "familyId": "fellow-ode-gen2",
+      "query": "Fellow Ode Gen 2 Coffee Grinder",
+      "offer": {
+        "title": "Fellow Opus Conical Burr Coffee Grinder Matte Black",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 195,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/fellow-opus-conical-burr-coffee-grinder-matte-bl"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0083",
+      "category": "coffee-espresso",
+      "familyId": "fellow-ode-gen2",
+      "query": "Fellow Ode Gen 2 Coffee Grinder",
+      "offer": {
+        "title": "Fellow Ode Brew Grinder Gen 2 Electric Flat Burr Coffee Grinder, Matte Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 231.84,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/fellow-ode-gen2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "COFF-0084",
+      "category": "coffee-espresso",
+      "familyId": "fellow-ode-gen2",
+      "query": "Fellow Ode Gen 2 Coffee Grinder",
+      "offer": {
+        "title": "Fellow Ode Brew Grinder Gen 2 Electric Flat Burr Coffee Grinder, Matte Black - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 215,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/fellow-ode-gen2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "COFF-0085",
+      "category": "coffee-espresso",
+      "familyId": "fellow-ode-gen2",
+      "query": "Fellow Ode Gen 2 Coffee Grinder",
+      "offer": {
+        "title": "Fellow Ode Brew Grinder Gen 2 Electric Flat Burr Coffee Grinder, Matte Black",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 341.55,
+        "shippingUsd": 0,
+        "originalPriceUsd": 489.9,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 324.3,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/fellow-ode-gen2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "COFF-0086",
+      "category": "coffee-espresso",
+      "familyId": "fellow-ode-gen2",
+      "query": "Fellow Ode Gen 2 Coffee Grinder",
+      "offer": {
+        "title": "Fellow Ode Brew Grinder Gen 2 Electric Flat Burr Coffee Grinder, Matte Black - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 118.25,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000085"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "COFF-0087",
+      "category": "coffee-espresso",
+      "familyId": "fellow-ode-gen2",
+      "query": "Fellow Ode Gen 2 Coffee Grinder",
+      "offer": {
+        "title": "Fellow Ode Gen 2 Grinder + Stagg EKG Kettle & Scale Combo Pack",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 549,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/fellow-ode-gen-2-grinder-stagg-ekg-kettle-scale-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "COFF-0088",
+      "category": "coffee-espresso",
+      "familyId": "fellow-ode-gen2",
+      "query": "Fellow Ode Gen 2 Coffee Grinder",
+      "offer": {
+        "title": "Fellow Stagg EKG Pro Electric Pour-Over Kettle Matte Black",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 195,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/fellow-stagg-ekg-pro-electric-pour-over-kettle-m"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "COFF-0089",
+      "category": "coffee-espresso",
+      "familyId": "baratza-encore-esp",
+      "query": "Baratza Encore ESP ZCG495",
+      "offer": {
+        "title": "Baratza Encore ESP Conical Burr Coffee Grinder ZCG495BLK Black",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 179.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/baratza-encore-esp-conical-burr-coffee-grinder-z"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "COFF-0090",
+      "category": "coffee-espresso",
+      "familyId": "baratza-encore-esp",
+      "query": "Baratza Encore ESP Coffee Grinder",
+      "offer": {
+        "title": "Baratza Encore ESP Espresso & Filter Burr Grinder ZCG495WHT White",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 189.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/baratza-encore-esp-espresso-filter-burr-grinder-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "COFF-0091",
+      "category": "coffee-espresso",
+      "familyId": "baratza-encore-esp",
+      "query": "Baratza Encore ESP ZCG495 refurbished",
+      "offer": {
+        "title": "Baratza Encore ESP ZCG495 - Factory Refurbished by Baratza",
+        "merchant": "Baratza Official Outlet",
+        "merchantDomain": "baratza.com",
+        "itemPriceUsd": 139,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.baratza.com/p/baratza-encore-esp"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "COFF-0092",
+      "category": "coffee-espresso",
+      "familyId": "baratza-encore-esp",
+      "query": "Baratza Encore ESP ZCG495",
+      "offer": {
+        "title": "Single Dose Hopper Lid & Bellows Compatible with Baratza Encore ESP",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 26.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000091"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0093",
+      "category": "coffee-espresso",
+      "familyId": "baratza-encore-esp",
+      "query": "Baratza Encore ESP ZCG495",
+      "offer": {
+        "title": "Replacement M2 Conical Burr Ring for Baratza Encore ESP ZCG495",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 38,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000092"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0094",
+      "category": "coffee-espresso",
+      "familyId": "baratza-encore-esp",
+      "query": "Baratza Encore ESP ZCG495",
+      "offer": {
+        "title": "Baratza Encore ESP Conical Burr Coffee Grinder ZCG495BLK Black",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 32.39,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/baratza-encore-esp"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "COFF-0095",
+      "category": "coffee-espresso",
+      "familyId": "baratza-encore-esp",
+      "query": "Baratza Encore ESP ZCG495",
+      "offer": {
+        "title": "Baratza Encore Conical Burr Coffee Grinder ZCG485BLK",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 149.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "ZCG485BLK",
+        "rawProductUrl": "https://www.ebay.com/itm/20000094?_skw=Baratza%20Encore%20ESP%20ZCG495"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0096",
+      "category": "coffee-espresso",
+      "familyId": "baratza-encore-esp",
+      "query": "Baratza Encore ESP ZCG495",
+      "offer": {
+        "title": "Baratza Virtuoso+ Conical Burr Coffee Grinder ZCG587BLK",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 249.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "ZCG587BLK",
+        "rawProductUrl": "https://www.walmart.com/ip/baratza-virtuoso-conical-burr-coffee-grinder-zcg"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0097",
+      "category": "coffee-espresso",
+      "familyId": "baratza-encore-esp",
+      "query": "Baratza Encore ESP ZCG495",
+      "offer": {
+        "title": "Baratza Sette 270 Conical Burr Espresso Grinder",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 399.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/baratza-sette-270-conical-burr-espresso-grinder"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0098",
+      "category": "coffee-espresso",
+      "familyId": "baratza-encore-esp",
+      "query": "Baratza Encore ESP ZCG495",
+      "offer": {
+        "title": "Baratza Encore ESP Conical Burr Coffee Grinder ZCG495BLK Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 151.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/baratza-encore-esp"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "COFF-0099",
+      "category": "coffee-espresso",
+      "familyId": "baratza-encore-esp",
+      "query": "Baratza Encore ESP ZCG495",
+      "offer": {
+        "title": "Baratza Encore ESP Conical Burr Coffee Grinder ZCG495BLK Black - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 139,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/baratza-encore-esp"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "COFF-0100",
+      "category": "coffee-espresso",
+      "familyId": "baratza-encore-esp",
+      "query": "Baratza Encore ESP ZCG495 refurbished",
+      "offer": {
+        "title": "Baratza Encore ESP ZCG495 - Factory Refurbished by Baratza (Save 30% off MSRP!)",
+        "merchant": "Baratza Outlet",
+        "merchantDomain": "baratza.com",
+        "itemPriceUsd": 139,
+        "shippingUsd": 0,
+        "originalPriceUsd": 199.95,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.baratza.com/deal/baratza-encore-esp"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "COFF-0101",
+      "category": "coffee-espresso",
+      "familyId": "baratza-encore-esp",
+      "query": "Baratza Encore ESP ZCG495",
+      "offer": {
+        "title": "Baratza Encore ESP ZCG495 Starter Bundle with Dosing Cup & Scale",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 259,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/baratza-encore-esp-zcg495-starter-bundle-with-do"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "COFF-0102",
+      "category": "coffee-espresso",
+      "familyId": "baratza-encore-esp",
+      "query": "Baratza Encore ESP ZCG495",
+      "offer": {
+        "title": "Breville Smart Oven Air Fryer Pro BOV900BSS",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 349.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/breville-smart-oven-air-fryer-pro-bov900bss"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "COFF-0103",
+      "category": "coffee-espresso",
+      "familyId": "technivorm-moccamaster-kbgv",
+      "query": "Technivorm Moccamaster KBGV Select",
+      "offer": {
+        "title": "Technivorm Moccamaster KBGV Select 10-Cup Coffee Maker 53941 Polished Silver",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 289,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/technivorm-moccamaster-kbgv-select-10-cup-coffee"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "COFF-0104",
+      "category": "coffee-espresso",
+      "familyId": "technivorm-moccamaster-kbgv",
+      "query": "Moccamaster KBGV Select 53941",
+      "offer": {
+        "title": "Moccamaster 53948 KBGV Select 10-Cup Drip Coffee Brewer, Matte Black",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 299,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/moccamaster-53948-kbgv-select-10-cup-drip-coffee"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "COFF-0105",
+      "category": "coffee-espresso",
+      "familyId": "technivorm-moccamaster-kbgv",
+      "query": "Technivorm Moccamaster KBGV Select refurbished",
+      "offer": {
+        "title": "Technivorm Moccamaster KBGV Select 53941 - Official Refurbished",
+        "merchant": "Technivorm Official Outlet",
+        "merchantDomain": "technivorm.com",
+        "itemPriceUsd": 219,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.technivorm.com/p/technivorm-moccamaster-kbgv"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "COFF-0106",
+      "category": "coffee-espresso",
+      "familyId": "technivorm-moccamaster-kbgv",
+      "query": "Technivorm Moccamaster KBGV Select",
+      "offer": {
+        "title": "Replacement Glass Carafe Only for Technivorm Moccamaster KBGV Select",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 44,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000105"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0107",
+      "category": "coffee-espresso",
+      "familyId": "technivorm-moccamaster-kbgv",
+      "query": "Technivorm Moccamaster KBGV Select",
+      "offer": {
+        "title": "Moccamaster #4 White Paper Filters 100-Count for KBGV Select",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 9.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000106"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "COFF-0108",
+      "category": "coffee-espresso",
+      "familyId": "technivorm-moccamaster-kbgv",
+      "query": "Technivorm Moccamaster KBGV Select",
+      "offer": {
+        "title": "Technivorm Moccamaster KBT 10-Cup Thermal Carafe Coffee Maker 53923",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 359,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "53923",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/technivorm-moccamaster-kbt-10-cup-thermal-carafe"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0109",
+      "category": "coffee-espresso",
+      "familyId": "technivorm-moccamaster-kbgv",
+      "query": "Technivorm Moccamaster KBGV Select",
+      "offer": {
+        "title": "Technivorm Moccamaster Cup-One Single Cup Coffee Brewer 69212",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 249,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "69212",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/technivorm-moccamaster-cup-one-single-cup-coffee"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "COFF-0110",
+      "category": "coffee-espresso",
+      "familyId": "technivorm-moccamaster-kbgv",
+      "query": "Technivorm Moccamaster KBGV Select",
+      "offer": {
+        "title": "Technivorm Moccamaster KBGV Select 10-Cup Coffee Maker 53941 Polished Silver - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 242.76,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/technivorm-moccamaster-kbgv"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "COFF-0111",
+      "category": "coffee-espresso",
+      "familyId": "technivorm-moccamaster-kbgv",
+      "query": "Technivorm Moccamaster KBGV Select",
+      "offer": {
+        "title": "Technivorm Moccamaster KBGV Select 10-Cup Coffee Maker 53941 Polished Silver - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 219,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/technivorm-moccamaster-kbgv"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "COFF-0112",
+      "category": "coffee-espresso",
+      "familyId": "technivorm-moccamaster-kbgv",
+      "query": "Technivorm Moccamaster KBGV Select",
+      "offer": {
+        "title": "Technivorm Moccamaster KBGV Select 10-Cup Coffee Maker 53941 Polished Silver",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 355.41,
+        "shippingUsd": 0,
+        "originalPriceUsd": 509.78,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 337.46,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/technivorm-moccamaster-kbgv"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "COFF-0113",
+      "category": "coffee-espresso",
+      "familyId": "technivorm-moccamaster-kbgv",
+      "query": "Technivorm Moccamaster KBGV Select",
+      "offer": {
+        "title": "Technivorm Moccamaster KBGV Select 10-Cup Coffee Maker 53941 Polished Silver - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 120.45,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000112"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "COFF-0114",
+      "category": "coffee-espresso",
+      "familyId": "technivorm-moccamaster-kbgv",
+      "query": "Technivorm Moccamaster KBGV Select",
+      "offer": {
+        "title": "Technivorm Moccamaster KBGV Select Mega Bundle with KM5 Grinder",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 629,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/technivorm-moccamaster-kbgv-select-mega-bundle-w"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "COFF-0115",
+      "category": "coffee-espresso",
+      "familyId": "technivorm-moccamaster-kbgv",
+      "query": "Technivorm Moccamaster KBGV Select",
+      "offer": {
+        "title": "Technivorm Moccamaster KM5 Burr Coffee Grinder Matte Black",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 319,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/technivorm-moccamaster-km5-burr-coffee-grinder-m"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    }
+  ]
+}

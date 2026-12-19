@@ -1,0 +1,2298 @@
+{
+  "schemaVersion": "1.0.0",
+  "category": "kitchen-appliances",
+  "categoryLabel": "Kitchen Appliances",
+  "caseCount": 117,
+  "cases": [
+    {
+      "id": "KITC-0232",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301",
+      "offer": {
+        "title": "Ninja CREAMi NC301 7-in-1 Ice Cream Maker (Includes 2 Pints), Silver",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 179.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/ninja-creami-nc301-7-in-1-ice-cream-maker-includ"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "KITC-0233",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja CREAMi NC301 7-in-1 Ice Cream Maker",
+      "offer": {
+        "title": "Ninja NC301WH CREAMi 7-One-Touch Programs Frozen Treat & Ice Cream Maker",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 189.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/ninja-nc301wh-creami-7-one-touch-programs-frozen"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "KITC-0234",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301 refurbished",
+      "offer": {
+        "title": "Ninja CREAMi NC301 7-in-1 Ice Cream Maker - Factory Refurbished",
+        "merchant": "Ninja Official Outlet",
+        "merchantDomain": "ninja.com",
+        "itemPriceUsd": 129.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.ninja.com/p/ninja-creami-nc301"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "KITC-0235",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301 extra pints 4 pack",
+      "offer": {
+        "title": "Ninja CREAMi 4-Pack 16oz Pints and Lids for NC301 Series",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/ninja-creami-4-pack-16oz-pints-and-lids-for-nc30"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "explicit_accessory_query",
+      "notes": "User explicitly requested the accessory — must pass as exact_match"
+    },
+    {
+      "id": "KITC-0236",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301",
+      "offer": {
+        "title": "Ninja XBCN301CCO Replacement Motor Base Power Base for NC301",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 69.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "XBCN301CCO",
+        "rawProductUrl": "https://www.ebay.com/itm/10000235"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "oem_part_sku_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0237",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301",
+      "offer": {
+        "title": "4-Pack Extra Pints and Lids Compatible with Ninja Creami NC301",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 19.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000236"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0238",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301",
+      "offer": {
+        "title": "Outer Bowl Lid and Creamify Paddle Blade Replacement for Ninja NC301",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 29.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000237"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0239",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301",
+      "offer": {
+        "title": "Ninja Creami NC301 Empty Box Only (Original Retail Packaging)",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 18,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000238"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "empty_box_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0240",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301",
+      "offer": {
+        "title": "Ninja CREAMi NC301 7-in-1 Ice Cream Maker (Includes 2 Pints), Silver",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 32.4,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/ninja-creami-nc301"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "KITC-0241",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301",
+      "offer": {
+        "title": "Ninja CREAMi Deluxe 11-in-1 Ice Cream and Frozen Treat Maker NC501",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 219.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "NC501",
+        "rawProductUrl": "https://www.ebay.com/itm/20000240?_skw=Ninja%20Creami%20NC301"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0242",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301",
+      "offer": {
+        "title": "Ninja CREAMi 5-in-1 Ice Cream Maker NC300",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 149,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "NC300",
+        "rawProductUrl": "https://www.costco.com/p/ninja-creami-5-in-1-ice-cream-maker-nc300"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0243",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301",
+      "offer": {
+        "title": "Ninja CREAMi Ice Cream Maker NC350 Walmart Edition",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 149,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "NC350",
+        "rawProductUrl": "https://www.costco.com/p/ninja-creami-ice-cream-maker-nc350-walmart-editi"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0244",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301",
+      "offer": {
+        "title": "Ninja CREAMi Swirl Soft Serve Ice Cream Maker NC701",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 349.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "NC701",
+        "rawProductUrl": "https://www.costco.com/p/ninja-creami-swirl-soft-serve-ice-cream-maker-nc"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0245",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301",
+      "offer": {
+        "title": "Ninja CREAMi NC301 7-in-1 Ice Cream Maker (Includes 2 Pints), Silver - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 151.19,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/ninja-creami-nc301"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "KITC-0246",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301",
+      "offer": {
+        "title": "Ninja CREAMi NC301 7-in-1 Ice Cream Maker (Includes 2 Pints), Silver - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 129.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/ninja-creami-nc301"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "KITC-0247",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301 refurbished",
+      "offer": {
+        "title": "Ninja CREAMi NC301 7-in-1 Ice Cream Maker - Factory Refurbished (Save 35% off MSRP!)",
+        "merchant": "Ninja Outlet",
+        "merchantDomain": "ninja.com",
+        "itemPriceUsd": 129.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 199.99,
+        "claimedDiscountPct": 35,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.ninja.com/deal/ninja-creami-nc301"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "KITC-0248",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301",
+      "offer": {
+        "title": "Ninja CREAMi NC301 7-in-1 Ice Cream Maker Value Bundle + 4 Extra Pints & Sleeves",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 239.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/ninja-creami-nc301-7-in-1-ice-cream-maker-value-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "KITC-0249",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-nc301",
+      "query": "Ninja Creami NC301",
+      "offer": {
+        "title": "Ninja Foodi 8-Qt DualZone 2-Basket Air Fryer DZ201",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 159.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/ninja-foodi-8-qt-dualzone-2-basket-air-fryer-dz2"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "KITC-0250",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-deluxe-nc501",
+      "query": "Ninja Creami Deluxe NC501",
+      "offer": {
+        "title": "Ninja CREAMi Deluxe 11-in-1 Ice Cream & Frozen Treat Maker NC501 (Includes 2 XL Pints)",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 219.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/ninja-creami-deluxe-11-in-1-ice-cream-frozen-tre"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "KITC-0251",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-deluxe-nc501",
+      "query": "Ninja CREAMi Deluxe 11-in-1 Ice Cream Maker",
+      "offer": {
+        "title": "Ninja NC501C CREAMi Deluxe 11-in-1 Frozen Drink and Ice Cream Maker, Silver",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 229.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/ninja-nc501c-creami-deluxe-11-in-1-frozen-drink-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "KITC-0252",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-deluxe-nc501",
+      "query": "Ninja Creami Deluxe NC501 refurbished",
+      "offer": {
+        "title": "Ninja CREAMi Deluxe NC501 - Manufacturer Refurbished",
+        "merchant": "Ninja Official Outlet",
+        "merchantDomain": "ninja.com",
+        "itemPriceUsd": 159.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.ninja.com/p/ninja-creami-deluxe-nc501"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "KITC-0253",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-deluxe-nc501",
+      "query": "Ninja Creami Deluxe NC501",
+      "offer": {
+        "title": "4-Pack 24oz XL Pint Containers and Lids for Ninja Creami Deluxe NC501",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 22.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000252"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0254",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-deluxe-nc501",
+      "query": "Ninja Creami Deluxe NC501",
+      "offer": {
+        "title": "Replacement Creamify Paddle Blade for Ninja NC501 Deluxe",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 16.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000253"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0255",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-deluxe-nc501",
+      "query": "Ninja Creami Deluxe NC501",
+      "offer": {
+        "title": "Ninja CREAMi 7-in-1 Ice Cream Maker NC301",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 179.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "NC301",
+        "rawProductUrl": "https://www.homedepot.com/p/ninja-creami-7-in-1-ice-cream-maker-nc301"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0256",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-deluxe-nc501",
+      "query": "Ninja Creami Deluxe NC501",
+      "offer": {
+        "title": "Ninja CREAMi 5-in-1 Ice Cream Maker NC299AMZ",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 159.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "NC299",
+        "rawProductUrl": "https://www.homedepot.com/p/ninja-creami-5-in-1-ice-cream-maker-nc299amz"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0257",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-deluxe-nc501",
+      "query": "Ninja Creami Deluxe NC501",
+      "offer": {
+        "title": "Ninja CREAMi Breeze Ice Cream Maker NC401",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 189.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "NC401",
+        "rawProductUrl": "https://www.homedepot.com/p/ninja-creami-breeze-ice-cream-maker-nc401"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0258",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-deluxe-nc501",
+      "query": "Ninja Creami Deluxe NC501",
+      "offer": {
+        "title": "Ninja CREAMi Deluxe 11-in-1 Ice Cream & Frozen Treat Maker NC501 (Includes 2 XL Pints) - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 184.79,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/ninja-creami-deluxe-nc501"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "KITC-0259",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-deluxe-nc501",
+      "query": "Ninja Creami Deluxe NC501",
+      "offer": {
+        "title": "Ninja CREAMi Deluxe 11-in-1 Ice Cream & Frozen Treat Maker NC501 (Includes 2 XL Pints) - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 159.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/ninja-creami-deluxe-nc501"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "KITC-0260",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-deluxe-nc501",
+      "query": "Ninja Creami Deluxe NC501",
+      "offer": {
+        "title": "Ninja CREAMi Deluxe 11-in-1 Ice Cream & Frozen Treat Maker NC501 (Includes 2 XL Pints)",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 247.49,
+        "shippingUsd": 0,
+        "originalPriceUsd": 354.99,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 234.99,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/ninja-creami-deluxe-nc501"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "KITC-0261",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-deluxe-nc501",
+      "query": "Ninja Creami Deluxe NC501",
+      "offer": {
+        "title": "Ninja CREAMi Deluxe 11-in-1 Ice Cream & Frozen Treat Maker NC501 (Includes 2 XL Pints) - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 87.99,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000260"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "KITC-0262",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-deluxe-nc501",
+      "query": "Ninja Creami Deluxe NC501",
+      "offer": {
+        "title": "Ninja CREAMi Deluxe NC501 Mega Bundle with 6 XL Pints & Recipe Book",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/ninja-creami-deluxe-nc501-mega-bundle-with-6-xl-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "KITC-0263",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-creami-deluxe-nc501",
+      "query": "Ninja Creami Deluxe NC501",
+      "offer": {
+        "title": "Ninja Woodfire Outdoor Grill & Smoker OG701",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/ninja-woodfire-outdoor-grill-smoker-og701"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "KITC-0264",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-dualzone-dz201",
+      "query": "Ninja DualZone Air Fryer DZ201",
+      "offer": {
+        "title": "Ninja Foodi 8-Qt 6-in-1 DualZone 2-Basket Air Fryer DZ201, Grey",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 139.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/ninja-foodi-8-qt-6-in-1-dualzone-2-basket-air-fr"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "KITC-0265",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-dualzone-dz201",
+      "query": "Ninja Foodi DZ201 8-Qt Air Fryer",
+      "offer": {
+        "title": "Ninja DZ201 Foodi DualZone 8-Quart Air Fryer with DualZone Technology",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 149.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/ninja-dz201-foodi-dualzone-8-quart-air-fryer-wit"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "KITC-0266",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-dualzone-dz201",
+      "query": "Ninja DualZone Air Fryer DZ201 refurbished",
+      "offer": {
+        "title": "Ninja Foodi DualZone Air Fryer DZ201 - Official Refurbished",
+        "merchant": "Ninja Official Outlet",
+        "merchantDomain": "ninja.com",
+        "itemPriceUsd": 99.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.ninja.com/p/ninja-dualzone-dz201"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "KITC-0267",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-dualzone-dz201",
+      "query": "Ninja DualZone Air Fryer DZ201",
+      "offer": {
+        "title": "100-Pack Parchment Paper Air Fryer Liners for Ninja DualZone DZ201",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 13.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000266"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0268",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-dualzone-dz201",
+      "query": "Ninja DualZone Air Fryer DZ201",
+      "offer": {
+        "title": "Replacement Crisper Plate & Silicone Liners for Ninja DZ201",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 18.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000267"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0269",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-dualzone-dz201",
+      "query": "Ninja DualZone Air Fryer DZ201",
+      "offer": {
+        "title": "Ninja Foodi 8-Qt 6-in-1 DualZone 2-Basket Air Fryer DZ201, Grey",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 25.2,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/ninja-dualzone-dz201"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "KITC-0270",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-dualzone-dz201",
+      "query": "Ninja DualZone Air Fryer DZ201",
+      "offer": {
+        "title": "Ninja DoubleStack XL 2-Basket Air Fryer SL201",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 179.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "SL201",
+        "rawProductUrl": "https://www.rei.com/product/ninja-doublestack-xl-2-basket-air-fryer-sl201"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0271",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-dualzone-dz201",
+      "query": "Ninja DualZone Air Fryer DZ201",
+      "offer": {
+        "title": "Ninja Foodi 10-Qt XL DualZone Air Fryer DZ401",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "DZ401",
+        "rawProductUrl": "https://www.rei.com/product/ninja-foodi-10-qt-xl-dualzone-air-fryer-dz401"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0272",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-dualzone-dz201",
+      "query": "Ninja DualZone Air Fryer DZ201",
+      "offer": {
+        "title": "Ninja Foodi FlexBasket Air Fryer DZ071",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 169.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "DZ071",
+        "rawProductUrl": "https://www.rei.com/product/ninja-foodi-flexbasket-air-fryer-dz071"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0273",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-dualzone-dz201",
+      "query": "Ninja DualZone Air Fryer DZ201",
+      "offer": {
+        "title": "Ninja Foodi 8-Qt 6-in-1 DualZone 2-Basket Air Fryer DZ201, Grey - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 117.59,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/ninja-dualzone-dz201"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "KITC-0274",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-dualzone-dz201",
+      "query": "Ninja DualZone Air Fryer DZ201",
+      "offer": {
+        "title": "Ninja Foodi 8-Qt 6-in-1 DualZone 2-Basket Air Fryer DZ201, Grey - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 99.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/ninja-dualzone-dz201"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "KITC-0275",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-dualzone-dz201",
+      "query": "Ninja DualZone Air Fryer DZ201 refurbished",
+      "offer": {
+        "title": "Ninja Foodi DualZone Air Fryer DZ201 - Official Refurbished (Save 50% off MSRP!)",
+        "merchant": "Ninja Outlet",
+        "merchantDomain": "ninja.com",
+        "itemPriceUsd": 99.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 199.99,
+        "claimedDiscountPct": 50,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.ninja.com/deal/ninja-dualzone-dz201"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "KITC-0276",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-dualzone-dz201",
+      "query": "Ninja DualZone Air Fryer DZ201",
+      "offer": {
+        "title": "Ninja DualZone DZ201 Value Bundle with Grill Racks & Liners",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 189.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/ninja-dualzone-dz201-value-bundle-with-grill-rac"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "KITC-0277",
+      "category": "kitchen-appliances",
+      "familyId": "ninja-dualzone-dz201",
+      "query": "Ninja DualZone Air Fryer DZ201",
+      "offer": {
+        "title": "Ninja CREAMi 7-in-1 Ice Cream Maker NC301",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 179.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/ninja-creami-7-in-1-ice-cream-maker-nc301"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "KITC-0278",
+      "category": "kitchen-appliances",
+      "familyId": "kitchenaid-artisan-ksm150ps",
+      "query": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS",
+      "offer": {
+        "title": "KitchenAid Artisan Series 5-Qt Tilt-Head Stand Mixer KSM150PSER Empire Red",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 349.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/kitchenaid-artisan-series-5-qt-tilt-head-stand-m"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "KITC-0279",
+      "category": "kitchen-appliances",
+      "familyId": "kitchenaid-artisan-ksm150ps",
+      "query": "KitchenAid Artisan 5 Quart Stand Mixer",
+      "offer": {
+        "title": "KitchenAid KSM150PS Artisan 5-Quart Stand Mixer with Stainless Steel Bowl & Flat Beater",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 359.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/kitchenaid-ksm150ps-artisan-5-quart-stand-mixer-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "KITC-0280",
+      "category": "kitchen-appliances",
+      "familyId": "kitchenaid-artisan-ksm150ps",
+      "query": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS refurbished",
+      "offer": {
+        "title": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS - KitchenAid Certified Refurbished",
+        "merchant": "KitchenAid Official Outlet",
+        "merchantDomain": "kitchenaid.com",
+        "itemPriceUsd": 259.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.kitchenaid.com/p/kitchenaid-artisan-ksm150ps"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "KITC-0281",
+      "category": "kitchen-appliances",
+      "familyId": "kitchenaid-artisan-ksm150ps",
+      "query": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS",
+      "offer": {
+        "title": "KitchenAid Ice Cream Maker Attachment 2-Quart for Stand Mixers",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 79.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000280"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0282",
+      "category": "kitchen-appliances",
+      "familyId": "kitchenaid-artisan-ksm150ps",
+      "query": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS",
+      "offer": {
+        "title": "KitchenAid 3-Piece Pasta Roller Attachment Set KSMPRA",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 169.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000281"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0283",
+      "category": "kitchen-appliances",
+      "familyId": "kitchenaid-artisan-ksm150ps",
+      "query": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS",
+      "offer": {
+        "title": "Flex Edge Beater & Pouring Shield Replacement for KitchenAid 5-Qt",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 29.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000282"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0284",
+      "category": "kitchen-appliances",
+      "familyId": "kitchenaid-artisan-ksm150ps",
+      "query": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS",
+      "offer": {
+        "title": "KitchenAid Artisan Mini 3.5-Qt Tilt-Head Stand Mixer KSM3311X",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "KSM3311X",
+        "rawProductUrl": "https://www.ebay.com/itm/20000283?_skw=KitchenAid%20Artisan%205-Qt%20Stand%20Mixer%20KSM150PS"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0285",
+      "category": "kitchen-appliances",
+      "familyId": "kitchenaid-artisan-ksm150ps",
+      "query": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS",
+      "offer": {
+        "title": "KitchenAid Classic Series 4.5-Qt Tilt-Head Stand Mixer K45SS",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 259.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "K45SS",
+        "rawProductUrl": "https://www.amazon.com/dp/kitchenaid-classic-series-4-5-qt-tilt-head-stand"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0286",
+      "category": "kitchen-appliances",
+      "familyId": "kitchenaid-artisan-ksm150ps",
+      "query": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS",
+      "offer": {
+        "title": "KitchenAid 5.5-Qt Bowl-Lift Stand Mixer KSM55SXXX",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 379.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "KSM55SXXX",
+        "rawProductUrl": "https://www.amazon.com/dp/kitchenaid-5-5-qt-bowl-lift-stand-mixer-ksm55sxx"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0287",
+      "category": "kitchen-appliances",
+      "familyId": "kitchenaid-artisan-ksm150ps",
+      "query": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS",
+      "offer": {
+        "title": "KitchenAid Artisan Series 5-Qt Tilt-Head Stand Mixer KSM150PSER Empire Red - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 293.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/kitchenaid-artisan-ksm150ps"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "KITC-0288",
+      "category": "kitchen-appliances",
+      "familyId": "kitchenaid-artisan-ksm150ps",
+      "query": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS",
+      "offer": {
+        "title": "KitchenAid Artisan Series 5-Qt Tilt-Head Stand Mixer KSM150PSER Empire Red - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 259.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/kitchenaid-artisan-ksm150ps"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "KITC-0289",
+      "category": "kitchen-appliances",
+      "familyId": "kitchenaid-artisan-ksm150ps",
+      "query": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS",
+      "offer": {
+        "title": "KitchenAid Artisan Series 5-Qt Tilt-Head Stand Mixer KSM150PSER Empire Red",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 445.49,
+        "shippingUsd": 0,
+        "originalPriceUsd": 638.99,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 422.99,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/kitchenaid-artisan-ksm150ps"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "KITC-0290",
+      "category": "kitchen-appliances",
+      "familyId": "kitchenaid-artisan-ksm150ps",
+      "query": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS",
+      "offer": {
+        "title": "KitchenAid Artisan Series 5-Qt Tilt-Head Stand Mixer KSM150PSER Empire Red - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 142.99,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000289"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "KITC-0291",
+      "category": "kitchen-appliances",
+      "familyId": "kitchenaid-artisan-ksm150ps",
+      "query": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS",
+      "offer": {
+        "title": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS Deluxe Bundle with Pasta Roller & Grinder",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 549.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/kitchenaid-artisan-5-qt-stand-mixer-ksm150ps-del"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "KITC-0292",
+      "category": "kitchen-appliances",
+      "familyId": "kitchenaid-artisan-ksm150ps",
+      "query": "KitchenAid Artisan 5-Qt Stand Mixer KSM150PS",
+      "offer": {
+        "title": "KitchenAid 2-Slice Toaster with Manual High-Lift Lever KMT2115",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 59.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/kitchenaid-2-slice-toaster-with-manual-high-lift"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "KITC-0293",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-explorian-e310",
+      "query": "Vitamix Explorian E310",
+      "offer": {
+        "title": "Vitamix Explorian Blender E310 Professional-Grade 48oz Container, Black",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 289.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/vitamix-explorian-blender-e310-professional-grad"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "KITC-0294",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-explorian-e310",
+      "query": "Vitamix E310 Blender",
+      "offer": {
+        "title": "Vitamix E310 Explorian Countertop Blender with 10 Variable Speeds",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 299.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/vitamix-e310-explorian-countertop-blender-with-1"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "KITC-0295",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-explorian-e310",
+      "query": "Vitamix Explorian E310 refurbished",
+      "offer": {
+        "title": "Vitamix Explorian E310 - Vitamix Certified Reconditioned",
+        "merchant": "Vitamix Official Outlet",
+        "merchantDomain": "vitamix.com",
+        "itemPriceUsd": 219.95,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.vitamix.com/p/vitamix-explorian-e310"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "KITC-0296",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-explorian-e310",
+      "query": "Vitamix Explorian E310",
+      "offer": {
+        "title": "Replacement 48oz Container Pitcher Only for Vitamix Explorian E310",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 119.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000295"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0297",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-explorian-e310",
+      "query": "Vitamix Explorian E310",
+      "offer": {
+        "title": "Replacement Tamper and Lid Set Compatible with Vitamix E310",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 21.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000296"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0298",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-explorian-e310",
+      "query": "Vitamix Explorian E310",
+      "offer": {
+        "title": "Vitamix Explorian Blender E310 Professional-Grade 48oz Container, Black",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 52.19,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/vitamix-explorian-e310"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "KITC-0299",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-explorian-e310",
+      "query": "Vitamix Explorian E310",
+      "offer": {
+        "title": "Vitamix Explorian E320 Blender 64oz",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 349.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "E320",
+        "rawProductUrl": "https://www.bestbuy.com/site/vitamix-explorian-e320-blender-64oz"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0300",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-explorian-e310",
+      "query": "Vitamix Explorian E310",
+      "offer": {
+        "title": "Vitamix 5200 Professional-Grade Blender 64oz",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 449.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "5200",
+        "rawProductUrl": "https://www.bestbuy.com/site/vitamix-5200-professional-grade-blender-64oz"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0301",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-explorian-e310",
+      "query": "Vitamix Explorian E310",
+      "offer": {
+        "title": "Vitamix Ascent A3500 Smart Blender",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 599.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "A3500",
+        "rawProductUrl": "https://www.bestbuy.com/site/vitamix-ascent-a3500-smart-blender"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0302",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-explorian-e310",
+      "query": "Vitamix Explorian E310",
+      "offer": {
+        "title": "Vitamix Explorian Blender E310 Professional-Grade 48oz Container, Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 243.56,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/vitamix-explorian-e310"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "KITC-0303",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-explorian-e310",
+      "query": "Vitamix Explorian E310",
+      "offer": {
+        "title": "Vitamix Explorian Blender E310 Professional-Grade 48oz Container, Black - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 219.95,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/vitamix-explorian-e310"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "KITC-0304",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-explorian-e310",
+      "query": "Vitamix Explorian E310 refurbished",
+      "offer": {
+        "title": "Vitamix Explorian E310 - Vitamix Certified Reconditioned (Save 37% off MSRP!)",
+        "merchant": "Vitamix Outlet",
+        "merchantDomain": "vitamix.com",
+        "itemPriceUsd": 219.95,
+        "shippingUsd": 0,
+        "originalPriceUsd": 349.95,
+        "claimedDiscountPct": 37,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.vitamix.com/deal/vitamix-explorian-e310"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "KITC-0305",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-explorian-e310",
+      "query": "Vitamix Explorian E310",
+      "offer": {
+        "title": "Vitamix Explorian E310 Value Bundle with Personal Cup Adapter",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 399.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/vitamix-explorian-e310-value-bundle-with-persona"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "KITC-0306",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-explorian-e310",
+      "query": "Vitamix Explorian E310",
+      "offer": {
+        "title": "Vitamix 5-Speed Immersion Blender Stainless Steel",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 129.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/vitamix-5-speed-immersion-blender-stainless-stee"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "KITC-0307",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-5200",
+      "query": "Vitamix 5200 Blender",
+      "offer": {
+        "title": "Vitamix 5200 Professional-Grade Blender 64oz Container, Black",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 449.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/vitamix-5200-professional-grade-blender-64oz-con"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "KITC-0308",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-5200",
+      "query": "Vitamix 5200",
+      "offer": {
+        "title": "Vitamix VM0103 5200 Legacy Countertop Blender with 64-Ounce Container",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 459.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/vitamix-vm0103-5200-legacy-countertop-blender-wi"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "KITC-0309",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-5200",
+      "query": "Vitamix 5200 Blender refurbished",
+      "offer": {
+        "title": "Vitamix 5200 Blender - Vitamix Certified Reconditioned",
+        "merchant": "Vitamix Official Outlet",
+        "merchantDomain": "vitamix.com",
+        "itemPriceUsd": 319.95,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.vitamix.com/p/vitamix-5200"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "KITC-0310",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-5200",
+      "query": "Vitamix 5200 Blender",
+      "offer": {
+        "title": "64oz Replacement Blade Assembly and Wrench for Vitamix 5200",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 39.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000309"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0311",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-5200",
+      "query": "Vitamix 5200 Blender",
+      "offer": {
+        "title": "Replacement 64oz Classic Container Only for Vitamix 5200",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 139.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000310"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0312",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-5200",
+      "query": "Vitamix 5200 Blender",
+      "offer": {
+        "title": "Vitamix Explorian E310 Blender 48oz",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 299.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "E310",
+        "rawProductUrl": "https://www.target.com/p/vitamix-explorian-e310-blender-48oz"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0313",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-5200",
+      "query": "Vitamix 5200 Blender",
+      "offer": {
+        "title": "Vitamix Propel 750 Blender 64oz",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 499.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/vitamix-propel-750-blender-64oz"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0314",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-5200",
+      "query": "Vitamix 5200 Blender",
+      "offer": {
+        "title": "Vitamix Ascent A2500 Smart Blender",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 479.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/vitamix-ascent-a2500-smart-blender"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0315",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-5200",
+      "query": "Vitamix 5200 Blender",
+      "offer": {
+        "title": "Vitamix 5200 Professional-Grade Blender 64oz Container, Black - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 377.96,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/vitamix-5200"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "KITC-0316",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-5200",
+      "query": "Vitamix 5200 Blender",
+      "offer": {
+        "title": "Vitamix 5200 Professional-Grade Blender 64oz Container, Black - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 319.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/vitamix-5200"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "KITC-0317",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-5200",
+      "query": "Vitamix 5200 Blender",
+      "offer": {
+        "title": "Vitamix 5200 Professional-Grade Blender 64oz Container, Black",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 544.45,
+        "shippingUsd": 0,
+        "originalPriceUsd": 780.93,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 516.95,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/vitamix-5200"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "KITC-0318",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-5200",
+      "query": "Vitamix 5200 Blender",
+      "offer": {
+        "title": "Vitamix 5200 Professional-Grade Blender 64oz Container, Black - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 175.97,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000317"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "KITC-0319",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-5200",
+      "query": "Vitamix 5200 Blender",
+      "offer": {
+        "title": "Vitamix 5200 Mega Bundle with Dry Grains Container & Recipe Book",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 599.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/vitamix-5200-mega-bundle-with-dry-grains-contain"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "KITC-0320",
+      "category": "kitchen-appliances",
+      "familyId": "vitamix-5200",
+      "query": "Vitamix 5200 Blender",
+      "offer": {
+        "title": "Vitamix FoodCycler FC-50 Electric Food Waste Composter",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 399.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/vitamix-foodcycler-fc-50-electric-food-waste-com"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "KITC-0321",
+      "category": "kitchen-appliances",
+      "familyId": "instant-pot-duo-6qt",
+      "query": "Instant Pot Duo 6-Qt DUO60",
+      "offer": {
+        "title": "Instant Pot Duo 7-in-1 Electric Pressure Cooker 6-Qt DUO60 Stainless Steel",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 79.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/instant-pot-duo-7-in-1-electric-pressure-cooker-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "KITC-0322",
+      "category": "kitchen-appliances",
+      "familyId": "instant-pot-duo-6qt",
+      "query": "Instant Pot Duo 7-in-1 6-Qt",
+      "offer": {
+        "title": "Instant Pot DUO60 6-Quart 7-in-1 Multi-Cooker Slow Cooker & Rice Cooker",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 89.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/instant-pot-duo60-6-quart-7-in-1-multi-cooker-sl"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "KITC-0323",
+      "category": "kitchen-appliances",
+      "familyId": "instant-pot-duo-6qt",
+      "query": "Instant Pot Duo 6-Qt DUO60 refurbished",
+      "offer": {
+        "title": "Instant Pot Duo 6-Qt DUO60 - Factory Refurbished",
+        "merchant": "Instant Pot Official Outlet",
+        "merchantDomain": "instant-pot.com",
+        "itemPriceUsd": 54.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.instant-pot.com/p/instant-pot-duo-6qt"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "KITC-0324",
+      "category": "kitchen-appliances",
+      "familyId": "instant-pot-duo-6qt",
+      "query": "Instant Pot Duo 6-Qt DUO60",
+      "offer": {
+        "title": "Silicone Sealing Ring 3-Pack Replacement for Instant Pot Duo 6-Qt",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 12.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000323"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0325",
+      "category": "kitchen-appliances",
+      "familyId": "instant-pot-duo-6qt",
+      "query": "Instant Pot Duo 6-Qt DUO60",
+      "offer": {
+        "title": "Tempered Glass Lid & Steam Rack Accessory for Instant Pot DUO60",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 18.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000324"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0326",
+      "category": "kitchen-appliances",
+      "familyId": "instant-pot-duo-6qt",
+      "query": "Instant Pot Duo 6-Qt DUO60",
+      "offer": {
+        "title": "Instant Pot Duo 7-in-1 Electric Pressure Cooker 6-Qt DUO60 Stainless Steel",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 14.4,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/instant-pot-duo-6qt"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "KITC-0327",
+      "category": "kitchen-appliances",
+      "familyId": "instant-pot-duo-6qt",
+      "query": "Instant Pot Duo 6-Qt DUO60",
+      "offer": {
+        "title": "Instant Pot Duo 7-in-1 Electric Pressure Cooker 8-Qt DUO80",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 119.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "DUO80",
+        "rawProductUrl": "https://www.ebay.com/itm/20000326?_skw=Instant%20Pot%20Duo%206-Qt%20DUO60"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0328",
+      "category": "kitchen-appliances",
+      "familyId": "instant-pot-duo-6qt",
+      "query": "Instant Pot Duo 6-Qt DUO60",
+      "offer": {
+        "title": "Instant Pot Duo Mini 3-Qt Pressure Cooker DUO30",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 69.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "DUO30",
+        "rawProductUrl": "https://www.walmart.com/ip/instant-pot-duo-mini-3-qt-pressure-cooker-duo30"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0329",
+      "category": "kitchen-appliances",
+      "familyId": "instant-pot-duo-6qt",
+      "query": "Instant Pot Duo 6-Qt DUO60",
+      "offer": {
+        "title": "Instant Pot Duo Plus 9-in-1 6-Qt Pressure Cooker",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 129.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/instant-pot-duo-plus-9-in-1-6-qt-pressure-cooker"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0330",
+      "category": "kitchen-appliances",
+      "familyId": "instant-pot-duo-6qt",
+      "query": "Instant Pot Duo 6-Qt DUO60",
+      "offer": {
+        "title": "Instant Pot Duo 7-in-1 Electric Pressure Cooker 6-Qt DUO60 Stainless Steel - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 67.19,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/instant-pot-duo-6qt"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "KITC-0331",
+      "category": "kitchen-appliances",
+      "familyId": "instant-pot-duo-6qt",
+      "query": "Instant Pot Duo 6-Qt DUO60",
+      "offer": {
+        "title": "Instant Pot Duo 7-in-1 Electric Pressure Cooker 6-Qt DUO60 Stainless Steel - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 54.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/instant-pot-duo-6qt"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "KITC-0332",
+      "category": "kitchen-appliances",
+      "familyId": "instant-pot-duo-6qt",
+      "query": "Instant Pot Duo 6-Qt DUO60 refurbished",
+      "offer": {
+        "title": "Instant Pot Duo 6-Qt DUO60 - Factory Refurbished (Save 45% off MSRP!)",
+        "merchant": "Instant Pot Outlet",
+        "merchantDomain": "instant-pot.com",
+        "itemPriceUsd": 54.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 99.99,
+        "claimedDiscountPct": 45,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.instant-pot.com/deal/instant-pot-duo-6qt"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "KITC-0333",
+      "category": "kitchen-appliances",
+      "familyId": "instant-pot-duo-6qt",
+      "query": "Instant Pot Duo 6-Qt DUO60",
+      "offer": {
+        "title": "Instant Pot Duo 6-Qt DUO60 Starter Bundle with Egg Rack & Glass Lid",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 124.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/instant-pot-duo-6-qt-duo60-starter-bundle-with-e"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "KITC-0334",
+      "category": "kitchen-appliances",
+      "familyId": "instant-pot-duo-6qt",
+      "query": "Instant Pot Duo 6-Qt DUO60",
+      "offer": {
+        "title": "Instant Vortex Plus 6-Qt ClearCook Air Fryer",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 99.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/instant-vortex-plus-6-qt-clearcook-air-fryer"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "KITC-0335",
+      "category": "kitchen-appliances",
+      "familyId": "breville-smart-oven-bov900bss",
+      "query": "Breville Smart Oven Air Fryer Pro BOV900BSS",
+      "offer": {
+        "title": "Breville Smart Oven Air Fryer Pro BOV900BSS Brushed Stainless Steel",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 319.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/breville-smart-oven-air-fryer-pro-bov900bss-brus"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "KITC-0336",
+      "category": "kitchen-appliances",
+      "familyId": "breville-smart-oven-bov900bss",
+      "query": "Breville BOV900BSS",
+      "offer": {
+        "title": "Breville BOV900BSS Convection Countertop Smart Oven Air Fryer Pro",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 329.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/breville-bov900bss-convection-countertop-smart-o"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "KITC-0337",
+      "category": "kitchen-appliances",
+      "familyId": "breville-smart-oven-bov900bss",
+      "query": "Breville Smart Oven Air Fryer Pro BOV900BSS refurbished",
+      "offer": {
+        "title": "Breville Smart Oven Air Fryer Pro BOV900BSS - Breville Certified Remanufactured",
+        "merchant": "Breville Official Outlet",
+        "merchantDomain": "breville.com",
+        "itemPriceUsd": 239.95,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.breville.com/p/breville-smart-oven-bov900bss"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "KITC-0338",
+      "category": "kitchen-appliances",
+      "familyId": "breville-smart-oven-bov900bss",
+      "query": "Breville Smart Oven Air Fryer Pro BOV900BSS",
+      "offer": {
+        "title": "Replacement Crumb Tray and Air Fry Basket Only for Breville BOV900BSS",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 34.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000337"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0339",
+      "category": "kitchen-appliances",
+      "familyId": "breville-smart-oven-bov900bss",
+      "query": "Breville Smart Oven Air Fryer Pro BOV900BSS",
+      "offer": {
+        "title": "13-Inch Non-Stick Pizza Pan Replacement for Breville Smart Oven BOV900BSS",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000338"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "KITC-0340",
+      "category": "kitchen-appliances",
+      "familyId": "breville-smart-oven-bov900bss",
+      "query": "Breville Smart Oven Air Fryer Pro BOV900BSS",
+      "offer": {
+        "title": "Breville Smart Oven Air Fryer BOV860BSS (Compact)",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 349.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "BOV860BSS",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/breville-smart-oven-air-fryer-bov860bss-compact"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0341",
+      "category": "kitchen-appliances",
+      "familyId": "breville-smart-oven-bov900bss",
+      "query": "Breville Smart Oven Air Fryer Pro BOV900BSS",
+      "offer": {
+        "title": "Breville Smart Oven Pro Convection Toaster Oven BOV845BSS",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 279.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "BOV845BSS",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/breville-smart-oven-pro-convection-toaster-oven-"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0342",
+      "category": "kitchen-appliances",
+      "familyId": "breville-smart-oven-bov900bss",
+      "query": "Breville Smart Oven Air Fryer Pro BOV900BSS",
+      "offer": {
+        "title": "Breville Mini Smart Oven BOV450XL",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 159.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "BOV450XL",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/breville-mini-smart-oven-bov450xl"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "KITC-0343",
+      "category": "kitchen-appliances",
+      "familyId": "breville-smart-oven-bov900bss",
+      "query": "Breville Smart Oven Air Fryer Pro BOV900BSS",
+      "offer": {
+        "title": "Breville Smart Oven Air Fryer Pro BOV900BSS Brushed Stainless Steel - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 268.76,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/breville-smart-oven-bov900bss"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "KITC-0344",
+      "category": "kitchen-appliances",
+      "familyId": "breville-smart-oven-bov900bss",
+      "query": "Breville Smart Oven Air Fryer Pro BOV900BSS",
+      "offer": {
+        "title": "Breville Smart Oven Air Fryer Pro BOV900BSS Brushed Stainless Steel - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 239.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/breville-smart-oven-bov900bss"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "KITC-0345",
+      "category": "kitchen-appliances",
+      "familyId": "breville-smart-oven-bov900bss",
+      "query": "Breville Smart Oven Air Fryer Pro BOV900BSS",
+      "offer": {
+        "title": "Breville Smart Oven Air Fryer Pro BOV900BSS Brushed Stainless Steel",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 395.95,
+        "shippingUsd": 0,
+        "originalPriceUsd": 567.93,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 375.95,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/breville-smart-oven-bov900bss"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "KITC-0346",
+      "category": "kitchen-appliances",
+      "familyId": "breville-smart-oven-bov900bss",
+      "query": "Breville Smart Oven Air Fryer Pro BOV900BSS",
+      "offer": {
+        "title": "Breville Smart Oven Air Fryer Pro BOV900BSS Brushed Stainless Steel - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 131.97,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000345"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "KITC-0347",
+      "category": "kitchen-appliances",
+      "familyId": "breville-smart-oven-bov900bss",
+      "query": "Breville Smart Oven Air Fryer Pro BOV900BSS",
+      "offer": {
+        "title": "Breville Smart Oven Air Fryer Pro BOV900BSS Deluxe Bundle with Bamboo Cutting Board",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 449.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/breville-smart-oven-air-fryer-pro-bov900bss-delu"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "KITC-0348",
+      "category": "kitchen-appliances",
+      "familyId": "breville-smart-oven-bov900bss",
+      "query": "Breville Smart Oven Air Fryer Pro BOV900BSS",
+      "offer": {
+        "title": "Breville Barista Express Espresso Machine BES870XL",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 699.95,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/breville-barista-express-espresso-machine-bes870"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    }
+  ]
+}

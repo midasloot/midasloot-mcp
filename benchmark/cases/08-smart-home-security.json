@@ -1,0 +1,1879 @@
+{
+  "schemaVersion": "1.0.0",
+  "category": "smart-home-security",
+  "categoryLabel": "Smart Home & Security",
+  "caseCount": 96,
+  "cases": [
+    {
+      "id": "SMAR-0763",
+      "category": "smart-home-security",
+      "familyId": "switchbot-hub-2",
+      "query": "SwitchBot Hub 2",
+      "offer": {
+        "title": "SwitchBot Hub 2 Matter-Enabled Smart Home Hub W3202106 Compatible with Apple HomeKit",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 55.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/switchbot-hub-2-matter-enabled-smart-home-hub-w3"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "SMAR-0764",
+      "category": "smart-home-security",
+      "familyId": "switchbot-hub-2",
+      "query": "SwitchBot Hub 2 Matter Smart Hub",
+      "offer": {
+        "title": "SwitchBot Hub 2 Wi-Fi Thermometer Hygrometer & IR Blaster Smart Hub",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 65.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/switchbot-hub-2-wi-fi-thermometer-hygrometer-ir-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "SMAR-0765",
+      "category": "smart-home-security",
+      "familyId": "switchbot-hub-2",
+      "query": "SwitchBot Hub 2 refurbished",
+      "offer": {
+        "title": "SwitchBot Hub 2 W3202106 - Official Refurbished",
+        "merchant": "SwitchBot Official Outlet",
+        "merchantDomain": "switchbot.com",
+        "itemPriceUsd": 41.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.switchbot.com/p/switchbot-hub-2"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "SMAR-0766",
+      "category": "smart-home-security",
+      "familyId": "switchbot-hub-2",
+      "query": "SwitchBot Hub 2",
+      "offer": {
+        "title": "SwitchBot Remote Control Only for Hub 2 & Curtain",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 19.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000765"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "SMAR-0767",
+      "category": "smart-home-security",
+      "familyId": "switchbot-hub-2",
+      "query": "SwitchBot Hub 2",
+      "offer": {
+        "title": "USB Power Cable with Temp Sensor Replacement for SwitchBot Hub 2",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 14.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000766"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "SMAR-0768",
+      "category": "smart-home-security",
+      "familyId": "switchbot-hub-2",
+      "query": "SwitchBot Hub 2",
+      "offer": {
+        "title": "SwitchBot Hub 2 Matter-Enabled Smart Home Hub W3202106 Compatible with Apple HomeKit",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 12.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/switchbot-hub-2"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "SMAR-0769",
+      "category": "smart-home-security",
+      "familyId": "switchbot-hub-2",
+      "query": "SwitchBot Hub 2",
+      "offer": {
+        "title": "SwitchBot Hub Mini Smart Remote IR Blaster",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 39,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20000768?_skw=SwitchBot%20Hub%202"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0770",
+      "category": "smart-home-security",
+      "familyId": "switchbot-hub-2",
+      "query": "SwitchBot Hub 2",
+      "offer": {
+        "title": "SwitchBot Hub 3 Smart Home Controller",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 119.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/switchbot-hub-3-smart-home-controller"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0771",
+      "category": "smart-home-security",
+      "familyId": "switchbot-hub-2",
+      "query": "SwitchBot Hub 2",
+      "offer": {
+        "title": "SwitchBot Meter Plus Bluetooth Thermometer Hygrometer",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/switchbot-meter-plus-bluetooth-thermometer-hygro"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0772",
+      "category": "smart-home-security",
+      "familyId": "switchbot-hub-2",
+      "query": "SwitchBot Hub 2",
+      "offer": {
+        "title": "SwitchBot Hub 2 Matter-Enabled Smart Home Hub W3202106 Compatible with Apple HomeKit - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 47.03,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/switchbot-hub-2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "SMAR-0773",
+      "category": "smart-home-security",
+      "familyId": "switchbot-hub-2",
+      "query": "SwitchBot Hub 2",
+      "offer": {
+        "title": "SwitchBot Hub 2 Matter-Enabled Smart Home Hub W3202106 Compatible with Apple HomeKit - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 41.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/switchbot-hub-2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "SMAR-0774",
+      "category": "smart-home-security",
+      "familyId": "switchbot-hub-2",
+      "query": "SwitchBot Hub 2 refurbished",
+      "offer": {
+        "title": "SwitchBot Hub 2 W3202106 - Official Refurbished (Save 40% off MSRP!)",
+        "merchant": "SwitchBot Outlet",
+        "merchantDomain": "switchbot.com",
+        "itemPriceUsd": 41.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 69.99,
+        "claimedDiscountPct": 40,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.switchbot.com/deal/switchbot-hub-2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "SMAR-0775",
+      "category": "smart-home-security",
+      "familyId": "switchbot-hub-2",
+      "query": "SwitchBot Hub 2",
+      "offer": {
+        "title": "SwitchBot Hub 2 + Curtain 3 Rod 2-Pack Starter Kit Combo",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 219.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/switchbot-hub-2-curtain-3-rod-2-pack-starter-kit"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "SMAR-0776",
+      "category": "smart-home-security",
+      "familyId": "switchbot-hub-2",
+      "query": "SwitchBot Hub 2",
+      "offer": {
+        "title": "SwitchBot Mini Robot Vacuum K10+ with Auto-Empty Station",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 399.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/switchbot-mini-robot-vacuum-k10-with-auto-empty-"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "SMAR-0777",
+      "category": "smart-home-security",
+      "familyId": "ubiquiti-udm-pro",
+      "query": "Ubiquiti UniFi Dream Machine Pro UDM-Pro",
+      "offer": {
+        "title": "Ubiquiti UniFi Dream Machine Pro All-in-One Network Gateway UDM-Pro",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 379,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/ubiquiti-unifi-dream-machine-pro-all-in-one-netw"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "SMAR-0778",
+      "category": "smart-home-security",
+      "familyId": "ubiquiti-udm-pro",
+      "query": "UniFi UDM-Pro",
+      "offer": {
+        "title": "Ubiquiti UDM-Pro UniFi Dream Machine Pro 1U Rackmount Console",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 389,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/ubiquiti-udm-pro-unifi-dream-machine-pro-1u-rack"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "SMAR-0779",
+      "category": "smart-home-security",
+      "familyId": "ubiquiti-udm-pro",
+      "query": "Ubiquiti UniFi Dream Machine Pro UDM-Pro refurbished",
+      "offer": {
+        "title": "Ubiquiti UniFi Dream Machine Pro UDM-Pro - Manufacturer Refurbished",
+        "merchant": "Ubiquiti Official Outlet",
+        "merchantDomain": "ubiquiti.com",
+        "itemPriceUsd": 289,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.ubiquiti.com/p/ubiquiti-udm-pro"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "SMAR-0780",
+      "category": "smart-home-security",
+      "familyId": "ubiquiti-udm-pro",
+      "query": "Ubiquiti UniFi Dream Machine Pro UDM-Pro",
+      "offer": {
+        "title": "Replacement Rack Mount Ears Bracket Kit for Ubiquiti UDM-Pro",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 19.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000779"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "SMAR-0781",
+      "category": "smart-home-security",
+      "familyId": "ubiquiti-udm-pro",
+      "query": "Ubiquiti UniFi Dream Machine Pro UDM-Pro",
+      "offer": {
+        "title": "Replacement 3.5-Inch HDD Caddy Drive Tray for UniFi UDM-Pro",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000780"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "SMAR-0782",
+      "category": "smart-home-security",
+      "familyId": "ubiquiti-udm-pro",
+      "query": "Ubiquiti UniFi Dream Machine Pro UDM-Pro",
+      "offer": {
+        "title": "Ubiquiti UniFi Dream Machine Special Edition UDM-SE",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 499,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "UDM-SE",
+        "rawProductUrl": "https://www.homedepot.com/p/ubiquiti-unifi-dream-machine-special-edition-udm"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0783",
+      "category": "smart-home-security",
+      "familyId": "ubiquiti-udm-pro",
+      "query": "Ubiquiti UniFi Dream Machine Pro UDM-Pro",
+      "offer": {
+        "title": "Ubiquiti UniFi Dream Machine Pro Max UDM-Pro-Max",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 599,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "UDM-Pro-Max",
+        "rawProductUrl": "https://www.homedepot.com/p/ubiquiti-unifi-dream-machine-pro-max-udm-pro-max"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0784",
+      "category": "smart-home-security",
+      "familyId": "ubiquiti-udm-pro",
+      "query": "Ubiquiti UniFi Dream Machine Pro UDM-Pro",
+      "offer": {
+        "title": "Ubiquiti UniFi Cloud Gateway Ultra UCG-Ultra",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 129,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "UCG-Ultra",
+        "rawProductUrl": "https://www.homedepot.com/p/ubiquiti-unifi-cloud-gateway-ultra-ucg-ultra"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0785",
+      "category": "smart-home-security",
+      "familyId": "ubiquiti-udm-pro",
+      "query": "Ubiquiti UniFi Dream Machine Pro UDM-Pro",
+      "offer": {
+        "title": "Ubiquiti UniFi Dream Machine Pro All-in-One Network Gateway UDM-Pro - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 318.36,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/ubiquiti-udm-pro"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "SMAR-0786",
+      "category": "smart-home-security",
+      "familyId": "ubiquiti-udm-pro",
+      "query": "Ubiquiti UniFi Dream Machine Pro UDM-Pro",
+      "offer": {
+        "title": "Ubiquiti UniFi Dream Machine Pro All-in-One Network Gateway UDM-Pro - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 289,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/ubiquiti-udm-pro"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "SMAR-0787",
+      "category": "smart-home-security",
+      "familyId": "ubiquiti-udm-pro",
+      "query": "Ubiquiti UniFi Dream Machine Pro UDM-Pro",
+      "offer": {
+        "title": "Ubiquiti UniFi Dream Machine Pro All-in-One Network Gateway UDM-Pro",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 375.21,
+        "shippingUsd": 0,
+        "originalPriceUsd": 538.18,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 356.26,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/ubiquiti-udm-pro"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "SMAR-0788",
+      "category": "smart-home-security",
+      "familyId": "ubiquiti-udm-pro",
+      "query": "Ubiquiti UniFi Dream Machine Pro UDM-Pro",
+      "offer": {
+        "title": "Ubiquiti UniFi Dream Machine Pro All-in-One Network Gateway UDM-Pro - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 158.95,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000787"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "SMAR-0789",
+      "category": "smart-home-security",
+      "familyId": "ubiquiti-udm-pro",
+      "query": "Ubiquiti UniFi Dream Machine Pro UDM-Pro",
+      "offer": {
+        "title": "Ubiquiti UDM-Pro Mega Bundle with 8TB Surveillance HDD & 2x U6 Pro AP",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 899,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/ubiquiti-udm-pro-mega-bundle-with-8tb-surveillan"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "SMAR-0790",
+      "category": "smart-home-security",
+      "familyId": "ubiquiti-udm-pro",
+      "query": "Ubiquiti UniFi Dream Machine Pro UDM-Pro",
+      "offer": {
+        "title": "Ubiquiti UniFi U7 Pro Tri-Band Wi-Fi 7 Access Point",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 189,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/ubiquiti-unifi-u7-pro-tri-band-wi-fi-7-access-po"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "SMAR-0791",
+      "category": "smart-home-security",
+      "familyId": "synology-ds923-plus",
+      "query": "Synology DS923+ DiskStation",
+      "offer": {
+        "title": "Synology 4-Bay DiskStation DS923+ (Diskless) NAS Enclosure",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 549.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/synology-4-bay-diskstation-ds923-diskless-nas-en"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "SMAR-0792",
+      "category": "smart-home-security",
+      "familyId": "synology-ds923-plus",
+      "query": "Synology DS923+ NAS",
+      "offer": {
+        "title": "Synology DS923+ 4-Bay NAS Server AMD Ryzen R1600 4GB ECC",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 559.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/synology-ds923-4-bay-nas-server-amd-ryzen-r1600-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "SMAR-0793",
+      "category": "smart-home-security",
+      "familyId": "synology-ds923-plus",
+      "query": "Synology DS923+ DiskStation refurbished",
+      "offer": {
+        "title": "Synology DiskStation DS923+ - Factory Refurbished",
+        "merchant": "Synology Official Outlet",
+        "merchantDomain": "synology.com",
+        "itemPriceUsd": 439.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.synology.com/p/synology-ds923-plus"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "SMAR-0794",
+      "category": "smart-home-security",
+      "familyId": "synology-ds923-plus",
+      "query": "Synology DS923+ DiskStation",
+      "offer": {
+        "title": "16GB DDR4 ECC RAM Upgrade Module Compatible with Synology DS923+",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 69.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000793"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "SMAR-0795",
+      "category": "smart-home-security",
+      "familyId": "synology-ds923-plus",
+      "query": "Synology DS923+ DiskStation",
+      "offer": {
+        "title": "Replacement Drive Tray Caddy D9 for Synology DS923+ NAS",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 19.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000794"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "SMAR-0796",
+      "category": "smart-home-security",
+      "familyId": "synology-ds923-plus",
+      "query": "Synology DS923+ DiskStation",
+      "offer": {
+        "title": "Synology 4-Bay DiskStation DS923+ (Diskless) NAS Enclosure",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/synology-ds923-plus"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "SMAR-0797",
+      "category": "smart-home-security",
+      "familyId": "synology-ds923-plus",
+      "query": "Synology DS923+ DiskStation",
+      "offer": {
+        "title": "Synology 4-Bay DiskStation DS423+ (Diskless)",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 499.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "DS423+",
+        "rawProductUrl": "https://www.rei.com/product/synology-4-bay-diskstation-ds423-diskless"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0798",
+      "category": "smart-home-security",
+      "familyId": "synology-ds923-plus",
+      "query": "Synology DS923+ DiskStation",
+      "offer": {
+        "title": "Synology 2-Bay DiskStation DS224+ (Diskless)",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "DS224+",
+        "rawProductUrl": "https://www.rei.com/product/synology-2-bay-diskstation-ds224-diskless"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0799",
+      "category": "smart-home-security",
+      "familyId": "synology-ds923-plus",
+      "query": "Synology DS923+ DiskStation",
+      "offer": {
+        "title": "Synology 5-Bay DiskStation DS1522+ (Diskless)",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 699.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "DS1522+",
+        "rawProductUrl": "https://www.rei.com/product/synology-5-bay-diskstation-ds1522-diskless"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0800",
+      "category": "smart-home-security",
+      "familyId": "synology-ds923-plus",
+      "query": "Synology DS923+ DiskStation",
+      "offer": {
+        "title": "Synology 4-Bay DiskStation DS923+ (Diskless) NAS Enclosure - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 461.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/synology-ds923-plus"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "SMAR-0801",
+      "category": "smart-home-security",
+      "familyId": "synology-ds923-plus",
+      "query": "Synology DS923+ DiskStation",
+      "offer": {
+        "title": "Synology 4-Bay DiskStation DS923+ (Diskless) NAS Enclosure - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 439.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/synology-ds923-plus"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "SMAR-0802",
+      "category": "smart-home-security",
+      "familyId": "synology-ds923-plus",
+      "query": "Synology DS923+ DiskStation refurbished",
+      "offer": {
+        "title": "Synology DiskStation DS923+ - Factory Refurbished (Save 27% off MSRP!)",
+        "merchant": "Synology Outlet",
+        "merchantDomain": "synology.com",
+        "itemPriceUsd": 439.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 599.99,
+        "claimedDiscountPct": 27,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.synology.com/deal/synology-ds923-plus"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "SMAR-0803",
+      "category": "smart-home-security",
+      "familyId": "synology-ds923-plus",
+      "query": "Synology DS923+ DiskStation",
+      "offer": {
+        "title": "Synology DS923+ 4-Bay NAS 32TB Bundle Populated with 4x 8TB IronWolf Drives",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 1299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/synology-ds923-4-bay-nas-32tb-bundle-populated-w"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "SMAR-0804",
+      "category": "smart-home-security",
+      "familyId": "synology-ds923-plus",
+      "query": "Synology DS923+ DiskStation",
+      "offer": {
+        "title": "Synology RT6600ax Tri-Band Wi-Fi 6 Router",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/synology-rt6600ax-tri-band-wi-fi-6-router"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "SMAR-0805",
+      "category": "smart-home-security",
+      "familyId": "ecobee-smart-thermostat-premium",
+      "query": "ecobee Smart Thermostat Premium",
+      "offer": {
+        "title": "ecobee Smart Thermostat Premium EB-STATE6-01 with SmartSensor & Air Quality Monitor",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 219.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/ecobee-smart-thermostat-premium-eb-state6-01-wit"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "SMAR-0806",
+      "category": "smart-home-security",
+      "familyId": "ecobee-smart-thermostat-premium",
+      "query": "ecobee EB-STATE6-01",
+      "offer": {
+        "title": "ecobee Smart Thermostat Premium Compatible with Apple HomeKit & Alexa",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 229.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/ecobee-smart-thermostat-premium-compatible-with-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "SMAR-0807",
+      "category": "smart-home-security",
+      "familyId": "ecobee-smart-thermostat-premium",
+      "query": "ecobee Smart Thermostat Premium refurbished",
+      "offer": {
+        "title": "ecobee Smart Thermostat Premium EB-STATE6-01 - Official Refurbished",
+        "merchant": "ecobee Official Outlet",
+        "merchantDomain": "ecobee.com",
+        "itemPriceUsd": 169.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.ecobee.com/p/ecobee-smart-thermostat-premium"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "SMAR-0808",
+      "category": "smart-home-security",
+      "familyId": "ecobee-smart-thermostat-premium",
+      "query": "ecobee Smart Thermostat Premium",
+      "offer": {
+        "title": "ecobee SmartSensor 2-Pack Only for Smart Thermostat Premium",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 89.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000807"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "SMAR-0809",
+      "category": "smart-home-security",
+      "familyId": "ecobee-smart-thermostat-premium",
+      "query": "ecobee Smart Thermostat Premium",
+      "offer": {
+        "title": "Wall Plate Trim Kit Mount Only for ecobee Smart Thermostat Premium",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 19.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000808"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "SMAR-0810",
+      "category": "smart-home-security",
+      "familyId": "ecobee-smart-thermostat-premium",
+      "query": "ecobee Smart Thermostat Premium",
+      "offer": {
+        "title": "ecobee Smart Thermostat Enhanced EB-STATE6L-01",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 189.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "EB-STATE6L-01",
+        "rawProductUrl": "https://www.ebay.com/itm/20000809?_skw=ecobee%20Smart%20Thermostat%20Premium"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0811",
+      "category": "smart-home-security",
+      "familyId": "ecobee-smart-thermostat-premium",
+      "query": "ecobee Smart Thermostat Premium",
+      "offer": {
+        "title": "ecobee3 lite Smart Thermostat EB-STATE3LT-02",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 149.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "EB-STATE3LT",
+        "rawProductUrl": "https://www.amazon.com/dp/ecobee3-lite-smart-thermostat-eb-state3lt-02"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0812",
+      "category": "smart-home-security",
+      "familyId": "ecobee-smart-thermostat-premium",
+      "query": "ecobee Smart Thermostat Premium",
+      "offer": {
+        "title": "ecobee Smart Thermostat Premium EB-STATE6-01 with SmartSensor & Air Quality Monitor - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 184.79,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/ecobee-smart-thermostat-premium"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "SMAR-0813",
+      "category": "smart-home-security",
+      "familyId": "ecobee-smart-thermostat-premium",
+      "query": "ecobee Smart Thermostat Premium",
+      "offer": {
+        "title": "ecobee Smart Thermostat Premium EB-STATE6-01 with SmartSensor & Air Quality Monitor - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 169.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/ecobee-smart-thermostat-premium"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "SMAR-0814",
+      "category": "smart-home-security",
+      "familyId": "ecobee-smart-thermostat-premium",
+      "query": "ecobee Smart Thermostat Premium",
+      "offer": {
+        "title": "ecobee Smart Thermostat Premium EB-STATE6-01 with SmartSensor & Air Quality Monitor",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 247.49,
+        "shippingUsd": 0,
+        "originalPriceUsd": 354.99,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 234.99,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/ecobee-smart-thermostat-premium"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "SMAR-0815",
+      "category": "smart-home-security",
+      "familyId": "ecobee-smart-thermostat-premium",
+      "query": "ecobee Smart Thermostat Premium",
+      "offer": {
+        "title": "ecobee Smart Thermostat Premium EB-STATE6-01 with SmartSensor & Air Quality Monitor - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 93.49,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000814"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "SMAR-0816",
+      "category": "smart-home-security",
+      "familyId": "ecobee-smart-thermostat-premium",
+      "query": "ecobee Smart Thermostat Premium",
+      "offer": {
+        "title": "ecobee Smart Thermostat Premium Value Bundle with 2 Extra SmartSensors",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 319.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/ecobee-smart-thermostat-premium-value-bundle-wit"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "SMAR-0817",
+      "category": "smart-home-security",
+      "familyId": "ecobee-smart-thermostat-premium",
+      "query": "ecobee Smart Thermostat Premium",
+      "offer": {
+        "title": "ecobee SmartCamera Indoor Security Camera with Voice Control",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 99.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/ecobee-smartcamera-indoor-security-camera-with-v"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "SMAR-0818",
+      "category": "smart-home-security",
+      "familyId": "arlo-pro-5s-2k",
+      "query": "Arlo Pro 5S 2K Security Camera",
+      "offer": {
+        "title": "Arlo Pro 5S 2K Wireless Spotlight Security Camera VMC4060P White",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 179.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/arlo-pro-5s-2k-wireless-spotlight-security-camer"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "SMAR-0819",
+      "category": "smart-home-security",
+      "familyId": "arlo-pro-5s-2k",
+      "query": "Arlo Pro 5S VMC4060P",
+      "offer": {
+        "title": "Arlo Pro 5S 2K Dual-Band Wi-Fi Security Camera with Color Night Vision",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 189.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/arlo-pro-5s-2k-dual-band-wi-fi-security-camera-w"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "SMAR-0820",
+      "category": "smart-home-security",
+      "familyId": "arlo-pro-5s-2k",
+      "query": "Arlo Pro 5S 2K Security Camera refurbished",
+      "offer": {
+        "title": "Arlo Pro 5S 2K VMC4060P - Manufacturer Refurbished",
+        "merchant": "Arlo Official Outlet",
+        "merchantDomain": "arlo.com",
+        "itemPriceUsd": 129.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.arlo.com/p/arlo-pro-5s-2k"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "SMAR-0821",
+      "category": "smart-home-security",
+      "familyId": "arlo-pro-5s-2k",
+      "query": "Arlo Pro 5S 2K Security Camera",
+      "offer": {
+        "title": "Arlo Solar Panel Charger Only for Pro 5S 2K Camera",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 49.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000820"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "SMAR-0822",
+      "category": "smart-home-security",
+      "familyId": "arlo-pro-5s-2k",
+      "query": "Arlo Pro 5S 2K Security Camera",
+      "offer": {
+        "title": "Magnetic Charging Cable 25ft for Arlo Pro 5S 2K",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000821"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "SMAR-0823",
+      "category": "smart-home-security",
+      "familyId": "arlo-pro-5s-2k",
+      "query": "Arlo Pro 5S 2K Security Camera",
+      "offer": {
+        "title": "Arlo Pro 5S 2K Wireless Spotlight Security Camera VMC4060P White",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 32.4,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/arlo-pro-5s-2k"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "SMAR-0824",
+      "category": "smart-home-security",
+      "familyId": "arlo-pro-5s-2k",
+      "query": "Arlo Pro 5S 2K Security Camera",
+      "offer": {
+        "title": "Arlo Pro 4 Spotlight Security Camera VMC4050P",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 149.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "VMC4050P",
+        "rawProductUrl": "https://www.bestbuy.com/site/arlo-pro-4-spotlight-security-camera-vmc4050p"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0825",
+      "category": "smart-home-security",
+      "familyId": "arlo-pro-5s-2k",
+      "query": "Arlo Pro 5S 2K Security Camera",
+      "offer": {
+        "title": "Arlo Essential 2K Outdoor Security Camera (2nd Gen)",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 89.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/arlo-essential-2k-outdoor-security-camera-2nd-ge"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0826",
+      "category": "smart-home-security",
+      "familyId": "arlo-pro-5s-2k",
+      "query": "Arlo Pro 5S 2K Security Camera",
+      "offer": {
+        "title": "Arlo Ultra 2 4K UHD Spotlight Security Camera",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/arlo-ultra-2-4k-uhd-spotlight-security-camera"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0827",
+      "category": "smart-home-security",
+      "familyId": "arlo-pro-5s-2k",
+      "query": "Arlo Pro 5S 2K Security Camera",
+      "offer": {
+        "title": "Arlo Pro 5S 2K Wireless Spotlight Security Camera VMC4060P White - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 151.19,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/arlo-pro-5s-2k"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "SMAR-0828",
+      "category": "smart-home-security",
+      "familyId": "arlo-pro-5s-2k",
+      "query": "Arlo Pro 5S 2K Security Camera",
+      "offer": {
+        "title": "Arlo Pro 5S 2K Wireless Spotlight Security Camera VMC4060P White - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 129.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/arlo-pro-5s-2k"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "SMAR-0829",
+      "category": "smart-home-security",
+      "familyId": "arlo-pro-5s-2k",
+      "query": "Arlo Pro 5S 2K Security Camera refurbished",
+      "offer": {
+        "title": "Arlo Pro 5S 2K VMC4060P - Manufacturer Refurbished (Save 48% off MSRP!)",
+        "merchant": "Arlo Outlet",
+        "merchantDomain": "arlo.com",
+        "itemPriceUsd": 129.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 249.99,
+        "claimedDiscountPct": 48,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.arlo.com/deal/arlo-pro-5s-2k"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "SMAR-0830",
+      "category": "smart-home-security",
+      "familyId": "arlo-pro-5s-2k",
+      "query": "Arlo Pro 5S 2K Security Camera",
+      "offer": {
+        "title": "Arlo Pro 5S 2K 3-Camera Kit Security System Bundle",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 499.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/arlo-pro-5s-2k-3-camera-kit-security-system-bund"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "SMAR-0831",
+      "category": "smart-home-security",
+      "familyId": "arlo-pro-5s-2k",
+      "query": "Arlo Pro 5S 2K Security Camera",
+      "offer": {
+        "title": "Arlo Video Doorbell 2K (2nd Generation) Wireless",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 129.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/arlo-video-doorbell-2k-2nd-generation-wireless"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "SMAR-0832",
+      "category": "smart-home-security",
+      "familyId": "ring-battery-doorbell-plus",
+      "query": "Ring Battery Doorbell Plus",
+      "offer": {
+        "title": "Ring Battery Doorbell Plus Head-to-Toe HD+ Video Doorbell Satin Nickel",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 119.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/ring-battery-doorbell-plus-head-to-toe-hd-video-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "SMAR-0833",
+      "category": "smart-home-security",
+      "familyId": "ring-battery-doorbell-plus",
+      "query": "Ring Battery Doorbell Plus Head-to-Toe HD+",
+      "offer": {
+        "title": "Ring Battery Doorbell Plus Wireless Video Doorbell with Quick-Release Battery",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 129.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/ring-battery-doorbell-plus-wireless-video-doorbe"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "SMAR-0834",
+      "category": "smart-home-security",
+      "familyId": "ring-battery-doorbell-plus",
+      "query": "Ring Battery Doorbell Plus refurbished",
+      "offer": {
+        "title": "Ring Battery Doorbell Plus - Amazon Renewed Premium",
+        "merchant": "Ring Official Outlet",
+        "merchantDomain": "ring.com",
+        "itemPriceUsd": 89.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.ring.com/p/ring-battery-doorbell-plus"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "SMAR-0835",
+      "category": "smart-home-security",
+      "familyId": "ring-battery-doorbell-plus",
+      "query": "Ring Battery Doorbell Plus",
+      "offer": {
+        "title": "No-Drill Anti-Theft Door Mount Only for Ring Battery Doorbell Plus",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 19.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000834"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "SMAR-0836",
+      "category": "smart-home-security",
+      "familyId": "ring-battery-doorbell-plus",
+      "query": "Ring Battery Doorbell Plus",
+      "offer": {
+        "title": "Quick Release Replacement Battery Pack for Ring Battery Doorbell Plus",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 34.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000835"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "SMAR-0837",
+      "category": "smart-home-security",
+      "familyId": "ring-battery-doorbell-plus",
+      "query": "Ring Battery Doorbell Plus",
+      "offer": {
+        "title": "Ring Battery Doorbell Pro 1536p HD+ with 3D Motion Detection",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 229.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/ring-battery-doorbell-pro-1536p-hd-with-3d-motio"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0838",
+      "category": "smart-home-security",
+      "familyId": "ring-battery-doorbell-plus",
+      "query": "Ring Battery Doorbell Plus",
+      "offer": {
+        "title": "Ring Video Doorbell Wired (Hardwired Only)",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 49.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/ring-video-doorbell-wired-hardwired-only"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0839",
+      "category": "smart-home-security",
+      "familyId": "ring-battery-doorbell-plus",
+      "query": "Ring Battery Doorbell Plus",
+      "offer": {
+        "title": "Ring Battery Doorbell (2024 Release) Base Model",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 99.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/ring-battery-doorbell-2024-release-base-model"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0840",
+      "category": "smart-home-security",
+      "familyId": "ring-battery-doorbell-plus",
+      "query": "Ring Battery Doorbell Plus",
+      "offer": {
+        "title": "Ring Battery Doorbell Plus Head-to-Toe HD+ Video Doorbell Satin Nickel - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 100.79,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/ring-battery-doorbell-plus"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "SMAR-0841",
+      "category": "smart-home-security",
+      "familyId": "ring-battery-doorbell-plus",
+      "query": "Ring Battery Doorbell Plus",
+      "offer": {
+        "title": "Ring Battery Doorbell Plus Head-to-Toe HD+ Video Doorbell Satin Nickel - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 89.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/ring-battery-doorbell-plus"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "SMAR-0842",
+      "category": "smart-home-security",
+      "familyId": "ring-battery-doorbell-plus",
+      "query": "Ring Battery Doorbell Plus",
+      "offer": {
+        "title": "Ring Battery Doorbell Plus Head-to-Toe HD+ Video Doorbell Satin Nickel",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 148.49,
+        "shippingUsd": 0,
+        "originalPriceUsd": 212.99,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 140.99,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/ring-battery-doorbell-plus"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "SMAR-0843",
+      "category": "smart-home-security",
+      "familyId": "ring-battery-doorbell-plus",
+      "query": "Ring Battery Doorbell Plus",
+      "offer": {
+        "title": "Ring Battery Doorbell Plus Head-to-Toe HD+ Video Doorbell Satin Nickel - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 49.49,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000842"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "SMAR-0844",
+      "category": "smart-home-security",
+      "familyId": "ring-battery-doorbell-plus",
+      "query": "Ring Battery Doorbell Plus",
+      "offer": {
+        "title": "Ring Battery Doorbell Plus Bundle with Chime Pro & Echo Show 5",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 219.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/ring-battery-doorbell-plus-bundle-with-chime-pro"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "SMAR-0845",
+      "category": "smart-home-security",
+      "familyId": "ring-battery-doorbell-plus",
+      "query": "Ring Battery Doorbell Plus",
+      "offer": {
+        "title": "Ring Alarm 8-Piece Kit Home Security System",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 249.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/ring-alarm-8-piece-kit-home-security-system"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "SMAR-0846",
+      "category": "smart-home-security",
+      "familyId": "philips-hue-bridge",
+      "query": "Philips Hue Bridge",
+      "offer": {
+        "title": "Philips Hue Smart Bridge 558478 Smart Home Lighting Hub Compatible with Matter",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 49.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/philips-hue-smart-bridge-558478-smart-home-light"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "SMAR-0847",
+      "category": "smart-home-security",
+      "familyId": "philips-hue-bridge",
+      "query": "Philips Hue Smart Bridge 558478",
+      "offer": {
+        "title": "Philips Hue Bridge 2.0 Smart Hub for Hue Lights, White",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 59.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/philips-hue-bridge-2-0-smart-hub-for-hue-lights-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "SMAR-0848",
+      "category": "smart-home-security",
+      "familyId": "philips-hue-bridge",
+      "query": "Philips Hue Bridge refurbished",
+      "offer": {
+        "title": "Philips Hue Smart Bridge 558478 - Factory Refurbished",
+        "merchant": "Philips Hue Official Outlet",
+        "merchantDomain": "philips-hue.com",
+        "itemPriceUsd": 36.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.philips-hue.com/p/philips-hue-bridge"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "SMAR-0849",
+      "category": "smart-home-security",
+      "familyId": "philips-hue-bridge",
+      "query": "Philips Hue Bridge",
+      "offer": {
+        "title": "Wall Mount Holder Bracket Only for Philips Hue Bridge",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 12.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000848"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "SMAR-0850",
+      "category": "smart-home-security",
+      "familyId": "philips-hue-bridge",
+      "query": "Philips Hue Bridge",
+      "offer": {
+        "title": "Replacement 5V Power Adapter Cord for Philips Hue Bridge 558478",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 11.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000849"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "SMAR-0851",
+      "category": "smart-home-security",
+      "familyId": "philips-hue-bridge",
+      "query": "Philips Hue Bridge",
+      "offer": {
+        "title": "Philips Hue Smart Bridge 558478 Smart Home Lighting Hub Compatible with Matter",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 12.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/philips-hue-bridge"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "SMAR-0852",
+      "category": "smart-home-security",
+      "familyId": "philips-hue-bridge",
+      "query": "Philips Hue Bridge",
+      "offer": {
+        "title": "Philips Hue Play HDMI Sync Box 8K",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 349.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20000851?_skw=Philips%20Hue%20Bridge"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0853",
+      "category": "smart-home-security",
+      "familyId": "philips-hue-bridge",
+      "query": "Philips Hue Bridge",
+      "offer": {
+        "title": "Philips Hue Dimmer Switch V2 Wireless Remote",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 27.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/philips-hue-dimmer-switch-v2-wireless-remote"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "SMAR-0854",
+      "category": "smart-home-security",
+      "familyId": "philips-hue-bridge",
+      "query": "Philips Hue Bridge",
+      "offer": {
+        "title": "Philips Hue Smart Bridge 558478 Smart Home Lighting Hub Compatible with Matter - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 41.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/philips-hue-bridge"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "SMAR-0855",
+      "category": "smart-home-security",
+      "familyId": "philips-hue-bridge",
+      "query": "Philips Hue Bridge",
+      "offer": {
+        "title": "Philips Hue Smart Bridge 558478 Smart Home Lighting Hub Compatible with Matter - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 36.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/philips-hue-bridge"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "SMAR-0856",
+      "category": "smart-home-security",
+      "familyId": "philips-hue-bridge",
+      "query": "Philips Hue Bridge refurbished",
+      "offer": {
+        "title": "Philips Hue Smart Bridge 558478 - Factory Refurbished (Save 38% off MSRP!)",
+        "merchant": "Philips Hue Outlet",
+        "merchantDomain": "philips-hue.com",
+        "itemPriceUsd": 36.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 59.99,
+        "claimedDiscountPct": 38,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.philips-hue.com/deal/philips-hue-bridge"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "SMAR-0857",
+      "category": "smart-home-security",
+      "familyId": "philips-hue-bridge",
+      "query": "Philips Hue Bridge",
+      "offer": {
+        "title": "Philips Hue Starter Kit with Bridge and 4 Color A19 Bulbs",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 199.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/philips-hue-starter-kit-with-bridge-and-4-color-"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "SMAR-0858",
+      "category": "smart-home-security",
+      "familyId": "philips-hue-bridge",
+      "query": "Philips Hue Bridge",
+      "offer": {
+        "title": "Philips Hue Play Light Bar 2-Pack Base Kit",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 139.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/philips-hue-play-light-bar-2-pack-base-kit"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    }
+  ]
+}

@@ -1,0 +1,1954 @@
+{
+  "schemaVersion": "1.0.0",
+  "category": "laptops-tablets",
+  "categoryLabel": "Laptops & Tablets",
+  "caseCount": 100,
+  "cases": [
+    {
+      "id": "LAPT-0565",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-air-13-m3",
+      "query": "Apple MacBook Air 13 M3",
+      "offer": {
+        "title": "Apple MacBook Air 13-Inch Laptop with M3 Chip 16GB RAM 256GB SSD MRXN3LL/A",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 899,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/apple-macbook-air-13-inch-laptop-with-m3-chip-16"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "LAPT-0566",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-air-13-m3",
+      "query": "MacBook Air 13-inch M3 MRXN3",
+      "offer": {
+        "title": "Apple 2024 MacBook Air 13-Inch M3 Midnight Notebook Computer",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 909,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/apple-2024-macbook-air-13-inch-m3-midnight-noteb"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "LAPT-0567",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-air-13-m3",
+      "query": "Apple MacBook Air 13 M3 refurbished",
+      "offer": {
+        "title": "Apple MacBook Air 13-Inch M3 - Apple Certified Refurbished",
+        "merchant": "Apple Official Outlet",
+        "merchantDomain": "apple.com",
+        "itemPriceUsd": 749,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.apple.com/p/apple-macbook-air-13-m3"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "LAPT-0568",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-air-13-m3",
+      "query": "Apple MacBook Air 13 M3",
+      "offer": {
+        "title": "Hardshell Protective Case Cover and Keyboard Cover for MacBook Air 13 M3",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 21.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000567"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0569",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-air-13-m3",
+      "query": "Apple MacBook Air 13 M3",
+      "offer": {
+        "title": "MagSafe 3 Charging Cable 2m and 70W USB-C Power Adapter for MacBook Air M3",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 59,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000568"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0570",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-air-13-m3",
+      "query": "Apple MacBook Air 13 M3",
+      "offer": {
+        "title": "Laptop Sleeve Carrying Bag for 13-Inch MacBook Air M3",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 18.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000569"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0571",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-air-13-m3",
+      "query": "Apple MacBook Air 13 M3",
+      "offer": {
+        "title": "Apple MacBook Air 13-Inch Laptop with M3 Chip 16GB RAM 256GB SSD MRXN3LL/A",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 161.82,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/apple-macbook-air-13-m3"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "LAPT-0572",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-air-13-m3",
+      "query": "Apple MacBook Air 13 M3",
+      "offer": {
+        "title": "Apple MacBook Air 15-Inch Laptop with M3 Chip MRYP3LL/A",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 1099,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "MRYP3",
+        "rawProductUrl": "https://www.ebay.com/itm/20000571?_skw=Apple%20MacBook%20Air%2013%20M3"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0573",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-air-13-m3",
+      "query": "Apple MacBook Air 13 M3",
+      "offer": {
+        "title": "Apple MacBook Air 13-Inch Laptop with M2 Chip",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 749,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/apple-macbook-air-13-inch-laptop-with-m2-chip"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0574",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-air-13-m3",
+      "query": "Apple MacBook Air 13 M3",
+      "offer": {
+        "title": "Apple MacBook Pro 14-Inch Laptop with M3 Chip",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 1399,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/apple-macbook-pro-14-inch-laptop-with-m3-chip"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0575",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-air-13-m3",
+      "query": "Apple MacBook Air 13 M3",
+      "offer": {
+        "title": "Apple MacBook Air 13-Inch Laptop with M3 Chip 16GB RAM 256GB SSD MRXN3LL/A - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 755.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/apple-macbook-air-13-m3"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "LAPT-0576",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-air-13-m3",
+      "query": "Apple MacBook Air 13 M3",
+      "offer": {
+        "title": "Apple MacBook Air 13-Inch Laptop with M3 Chip 16GB RAM 256GB SSD MRXN3LL/A - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 749,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/apple-macbook-air-13-m3"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "LAPT-0577",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-air-13-m3",
+      "query": "Apple MacBook Air 13 M3 refurbished",
+      "offer": {
+        "title": "Apple MacBook Air 13-Inch M3 - Apple Certified Refurbished (Save 32% off MSRP!)",
+        "merchant": "Apple Outlet",
+        "merchantDomain": "apple.com",
+        "itemPriceUsd": 749,
+        "shippingUsd": 0,
+        "originalPriceUsd": 1099,
+        "claimedDiscountPct": 32,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.apple.com/deal/apple-macbook-air-13-m3"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "LAPT-0578",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-air-13-m3",
+      "query": "Apple MacBook Air 13 M3",
+      "offer": {
+        "title": "Apple MacBook Air 13-Inch M3 Mega Bundle with USB-C Hub, Sleeve & Mouse",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 1049,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/apple-macbook-air-13-inch-m3-mega-bundle-with-us"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "LAPT-0579",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-air-13-m3",
+      "query": "Apple MacBook Air 13 M3",
+      "offer": {
+        "title": "Apple iPad Air 11-Inch M2 Wi-Fi 128GB",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 549,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/apple-ipad-air-11-inch-m2-wi-fi-128gb"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "LAPT-0580",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-pro-14-m4",
+      "query": "Apple MacBook Pro 14 M4",
+      "offer": {
+        "title": "Apple MacBook Pro 14-Inch Laptop with M4 Chip 16GB RAM 512GB SSD MW2U3LL/A",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 1399,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/apple-macbook-pro-14-inch-laptop-with-m4-chip-16"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "LAPT-0581",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-pro-14-m4",
+      "query": "MacBook Pro 14-inch M4 MW2U3",
+      "offer": {
+        "title": "Apple 2024 MacBook Pro 14-Inch M4 Space Black Laptop",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 1409,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/apple-2024-macbook-pro-14-inch-m4-space-black-la"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "LAPT-0582",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-pro-14-m4",
+      "query": "Apple MacBook Pro 14 M4 refurbished",
+      "offer": {
+        "title": "Apple MacBook Pro 14-Inch M4 - Apple Certified Refurbished",
+        "merchant": "Apple Official Outlet",
+        "merchantDomain": "apple.com",
+        "itemPriceUsd": 1199,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.apple.com/p/apple-macbook-pro-14-m4"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "LAPT-0583",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-pro-14-m4",
+      "query": "Apple MacBook Pro 14 M4",
+      "offer": {
+        "title": "Magnetic Privacy Screen Filter for MacBook Pro 14-Inch M4",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 34.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000582"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0584",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-pro-14-m4",
+      "query": "Apple MacBook Pro 14 M4",
+      "offer": {
+        "title": "USB-C Dock Hub Adapter Compatible with MacBook Pro 14 M4",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 44.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000583"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0585",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-pro-14-m4",
+      "query": "Apple MacBook Pro 14 M4",
+      "offer": {
+        "title": "Apple MacBook Pro 14-Inch Laptop with M4 Pro Chip 24GB",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 1899,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/apple-macbook-pro-14-inch-laptop-with-m4-pro-chi"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0586",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-pro-14-m4",
+      "query": "Apple MacBook Pro 14 M4",
+      "offer": {
+        "title": "Apple MacBook Pro 16-Inch Laptop with M4 Pro Chip",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 2399,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/apple-macbook-pro-16-inch-laptop-with-m4-pro-chi"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0587",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-pro-14-m4",
+      "query": "Apple MacBook Pro 14 M4",
+      "offer": {
+        "title": "Apple MacBook Pro 14-Inch Laptop with M3 Chip",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 1299,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/apple-macbook-pro-14-inch-laptop-with-m3-chip"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0588",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-pro-14-m4",
+      "query": "Apple MacBook Pro 14 M4",
+      "offer": {
+        "title": "Apple MacBook Pro 14-Inch Laptop with M4 Chip 16GB RAM 512GB SSD MW2U3LL/A - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1175.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/apple-macbook-pro-14-m4"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "LAPT-0589",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-pro-14-m4",
+      "query": "Apple MacBook Pro 14 M4",
+      "offer": {
+        "title": "Apple MacBook Pro 14-Inch Laptop with M4 Chip 16GB RAM 512GB SSD MW2U3LL/A - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 1199,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/apple-macbook-pro-14-m4"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "LAPT-0590",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-pro-14-m4",
+      "query": "Apple MacBook Pro 14 M4",
+      "offer": {
+        "title": "Apple MacBook Pro 14-Inch Laptop with M4 Chip 16GB RAM 512GB SSD MW2U3LL/A",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 1583.01,
+        "shippingUsd": 0,
+        "originalPriceUsd": 2270.58,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 1503.06,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/apple-macbook-pro-14-m4"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "LAPT-0591",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-pro-14-m4",
+      "query": "Apple MacBook Pro 14 M4",
+      "offer": {
+        "title": "Apple MacBook Pro 14-Inch Laptop with M4 Chip 16GB RAM 512GB SSD MW2U3LL/A - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 659.45,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000590"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "LAPT-0592",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-pro-14-m4",
+      "query": "Apple MacBook Pro 14 M4",
+      "offer": {
+        "title": "Apple MacBook Pro 14-Inch M4 Starter Bundle with External SSD & Sleeve",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 1699,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/apple-macbook-pro-14-inch-m4-starter-bundle-with"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "LAPT-0593",
+      "category": "laptops-tablets",
+      "familyId": "apple-macbook-pro-14-m4",
+      "query": "Apple MacBook Pro 14 M4",
+      "offer": {
+        "title": "Apple Studio Display 27-Inch 5K Retina Monitor",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 1499,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/apple-studio-display-27-inch-5k-retina-monitor"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "LAPT-0594",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-air-11-m2",
+      "query": "Apple iPad Air 11 M2",
+      "offer": {
+        "title": "Apple iPad Air 11-Inch (M2) Wi-Fi 128GB Tablet MUWC3LL/A Space Gray",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 499,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/apple-ipad-air-11-inch-m2-wi-fi-128gb-tablet-muw"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "LAPT-0595",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-air-11-m2",
+      "query": "iPad Air 11-inch M2 MUWC3",
+      "offer": {
+        "title": "Apple 2024 iPad Air 11-Inch M2 Chip Liquid Retina Tablet, Starlight",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 509,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/apple-2024-ipad-air-11-inch-m2-chip-liquid-retin"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "LAPT-0596",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-air-11-m2",
+      "query": "Apple iPad Air 11 M2 refurbished",
+      "offer": {
+        "title": "Apple iPad Air 11-Inch M2 - Apple Certified Refurbished",
+        "merchant": "Apple Official Outlet",
+        "merchantDomain": "apple.com",
+        "itemPriceUsd": 419,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.apple.com/p/apple-ipad-air-11-m2"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "LAPT-0597",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-air-11-m2",
+      "query": "Apple iPad Air 11 M2",
+      "offer": {
+        "title": "Apple Pencil Pro Stylus Compatible with iPad Air 11 M2",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 119,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000596"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0598",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-air-11-m2",
+      "query": "Apple iPad Air 11 M2",
+      "offer": {
+        "title": "Magic Keyboard Folio Case Only for iPad Air 11-Inch M2",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 269,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000597"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0599",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-air-11-m2",
+      "query": "Apple iPad Air 11 M2",
+      "offer": {
+        "title": "Tempered Glass Screen Protector 2-Pack for iPad Air 11 M2",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 11.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000598"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0600",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-air-11-m2",
+      "query": "Apple iPad Air 11 M2",
+      "offer": {
+        "title": "Apple iPad Air 11-Inch (M2) Wi-Fi 128GB Tablet MUWC3LL/A Space Gray",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 89.82,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/apple-ipad-air-11-m2"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "LAPT-0601",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-air-11-m2",
+      "query": "Apple iPad Air 11 M2",
+      "offer": {
+        "title": "Apple iPad Air 13-Inch (M2) Wi-Fi 128GB Tablet",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 699,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/apple-ipad-air-13-inch-m2-wi-fi-128gb-tablet"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0602",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-air-11-m2",
+      "query": "Apple iPad Air 11 M2",
+      "offer": {
+        "title": "Apple iPad Pro 11-Inch (M4) Ultra Retina XDR Tablet",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 899,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/apple-ipad-pro-11-inch-m4-ultra-retina-xdr-table"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0603",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-air-11-m2",
+      "query": "Apple iPad Air 11 M2",
+      "offer": {
+        "title": "Apple iPad 10th Generation 10.9-Inch Wi-Fi 64GB",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 299,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/apple-ipad-10th-generation-10-9-inch-wi-fi-64gb"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0604",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-air-11-m2",
+      "query": "Apple iPad Air 11 M2",
+      "offer": {
+        "title": "Apple iPad Air 11-Inch (M2) Wi-Fi 128GB Tablet MUWC3LL/A Space Gray - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 419.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/apple-ipad-air-11-m2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "LAPT-0605",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-air-11-m2",
+      "query": "Apple iPad Air 11 M2",
+      "offer": {
+        "title": "Apple iPad Air 11-Inch (M2) Wi-Fi 128GB Tablet MUWC3LL/A Space Gray - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 419,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/apple-ipad-air-11-m2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "LAPT-0606",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-air-11-m2",
+      "query": "Apple iPad Air 11 M2 refurbished",
+      "offer": {
+        "title": "Apple iPad Air 11-Inch M2 - Apple Certified Refurbished (Save 30% off MSRP!)",
+        "merchant": "Apple Outlet",
+        "merchantDomain": "apple.com",
+        "itemPriceUsd": 419,
+        "shippingUsd": 0,
+        "originalPriceUsd": 599,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.apple.com/deal/apple-ipad-air-11-m2"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "LAPT-0607",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-air-11-m2",
+      "query": "Apple iPad Air 11 M2",
+      "offer": {
+        "title": "Apple iPad Air 11-Inch M2 Deluxe Bundle with Keyboard Case & Stylus",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 699,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/apple-ipad-air-11-inch-m2-deluxe-bundle-with-key"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "LAPT-0608",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-air-11-m2",
+      "query": "Apple iPad Air 11 M2",
+      "offer": {
+        "title": "Apple MacBook Air 13-Inch M3 Laptop",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 899,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.walmart.com/ip/apple-macbook-air-13-inch-m3-laptop"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "LAPT-0609",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-pro-11-m4",
+      "query": "Apple iPad Pro 11 M4",
+      "offer": {
+        "title": "Apple iPad Pro 11-Inch (M4) Ultra Retina XDR OLED 256GB MVV83LL/A",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 899,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/apple-ipad-pro-11-inch-m4-ultra-retina-xdr-oled-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "LAPT-0610",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-pro-11-m4",
+      "query": "iPad Pro 11-inch M4 MVV83",
+      "offer": {
+        "title": "Apple 2024 iPad Pro 11-Inch M4 Chip Wi-Fi Tablet, Space Black",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 909,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/apple-2024-ipad-pro-11-inch-m4-chip-wi-fi-tablet"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "LAPT-0611",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-pro-11-m4",
+      "query": "Apple iPad Pro 11 M4 refurbished",
+      "offer": {
+        "title": "Apple iPad Pro 11-Inch M4 - Apple Certified Refurbished",
+        "merchant": "Apple Official Outlet",
+        "merchantDomain": "apple.com",
+        "itemPriceUsd": 749,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.apple.com/p/apple-ipad-pro-11-m4"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "LAPT-0612",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-pro-11-m4",
+      "query": "Apple iPad Pro 11 M4",
+      "offer": {
+        "title": "Smart Folio Protective Cover Case for iPad Pro 11-Inch M4",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 79,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000611"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0613",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-pro-11-m4",
+      "query": "Apple iPad Pro 11 M4",
+      "offer": {
+        "title": "Paperfeel Screen Protector for Apple iPad Pro 11 M4",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 14.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000612"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0614",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-pro-11-m4",
+      "query": "Apple iPad Pro 11 M4",
+      "offer": {
+        "title": "Apple iPad Pro 13-Inch (M4) Ultra Retina XDR 256GB",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 1199,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/20000613?_skw=Apple%20iPad%20Pro%2011%20M4"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0615",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-pro-11-m4",
+      "query": "Apple iPad Pro 11 M4",
+      "offer": {
+        "title": "Apple iPad Pro 11-Inch (M2, 4th Gen) 128GB",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 699,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/apple-ipad-pro-11-inch-m2-4th-gen-128gb"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0616",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-pro-11-m4",
+      "query": "Apple iPad Pro 11 M4",
+      "offer": {
+        "title": "Apple iPad Air 11-Inch (M2) 128GB",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 499,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/apple-ipad-air-11-inch-m2-128gb"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0617",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-pro-11-m4",
+      "query": "Apple iPad Pro 11 M4",
+      "offer": {
+        "title": "Apple iPad Pro 11-Inch (M4) Ultra Retina XDR OLED 256GB MVV83LL/A - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 755.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/apple-ipad-pro-11-m4"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "LAPT-0618",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-pro-11-m4",
+      "query": "Apple iPad Pro 11 M4",
+      "offer": {
+        "title": "Apple iPad Pro 11-Inch (M4) Ultra Retina XDR OLED 256GB MVV83LL/A - Restored Excellent",
+        "merchant": "Decluttr",
+        "merchantDomain": "decluttr.com",
+        "itemPriceUsd": 749,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://www.decluttr.com/us/store/products/apple-ipad-pro-11-m4"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "LAPT-0619",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-pro-11-m4",
+      "query": "Apple iPad Pro 11 M4",
+      "offer": {
+        "title": "Apple iPad Pro 11-Inch (M4) Ultra Retina XDR OLED 256GB MVV83LL/A",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 989.01,
+        "shippingUsd": 0,
+        "originalPriceUsd": 1418.58,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 939.06,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/apple-ipad-pro-11-m4"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "LAPT-0620",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-pro-11-m4",
+      "query": "Apple iPad Pro 11 M4",
+      "offer": {
+        "title": "Apple iPad Pro 11-Inch (M4) Ultra Retina XDR OLED 256GB MVV83LL/A - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 411.95,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000619"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "LAPT-0621",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-pro-11-m4",
+      "query": "Apple iPad Pro 11 M4",
+      "offer": {
+        "title": "Apple iPad Pro 11-Inch M4 Mega Bundle with Magic Keyboard & Pencil Pro",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 1299,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/apple-ipad-pro-11-inch-m4-mega-bundle-with-magic"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "LAPT-0622",
+      "category": "laptops-tablets",
+      "familyId": "apple-ipad-pro-11-m4",
+      "query": "Apple iPad Pro 11 M4",
+      "offer": {
+        "title": "Apple AirPods Pro 2nd Gen USB-C",
+        "merchant": "B&H Photo",
+        "merchantDomain": "bhphotovideo.com",
+        "itemPriceUsd": 189.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bhphotovideo.com/c/product/apple-airpods-pro-2nd-gen-usb-c"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "LAPT-0623",
+      "category": "laptops-tablets",
+      "familyId": "dell-xps-13-9340",
+      "query": "Dell XPS 13 9340",
+      "offer": {
+        "title": "Dell XPS 13 9340 13.4-Inch FHD+ Ultrabook Laptop Intel Core Ultra 7 16GB 512GB",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 999.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/dell-xps-13-9340-13-4-inch-fhd-ultrabook-laptop-"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "LAPT-0624",
+      "category": "laptops-tablets",
+      "familyId": "dell-xps-13-9340",
+      "query": "Dell XPS 13 9340 Laptop",
+      "offer": {
+        "title": "Dell XPS 13 9340 Laptop Platinum Silver 16GB RAM 1TB SSD",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 1009.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/dell-xps-13-9340-laptop-platinum-silver-16gb-ram"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "LAPT-0625",
+      "category": "laptops-tablets",
+      "familyId": "dell-xps-13-9340",
+      "query": "Dell XPS 13 9340 refurbished",
+      "offer": {
+        "title": "Dell XPS 13 9340 Laptop - Dell Outlet Certified Refurbished",
+        "merchant": "Dell Official Outlet",
+        "merchantDomain": "dell.com",
+        "itemPriceUsd": 749.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.dell.com/p/dell-xps-13-9340"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "LAPT-0626",
+      "category": "laptops-tablets",
+      "familyId": "dell-xps-13-9340",
+      "query": "Dell XPS 13 9340",
+      "offer": {
+        "title": "65W USB-C AC Power Adapter Charger for Dell XPS 13 9340",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 34.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000625"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0627",
+      "category": "laptops-tablets",
+      "familyId": "dell-xps-13-9340",
+      "query": "Dell XPS 13 9340",
+      "offer": {
+        "title": "Leather Protective Laptop Sleeve Case for Dell XPS 13 9340",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 24.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000626"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0628",
+      "category": "laptops-tablets",
+      "familyId": "dell-xps-13-9340",
+      "query": "Dell XPS 13 9340",
+      "offer": {
+        "title": "Dell XPS 13 9340 13.4-Inch FHD+ Ultrabook Laptop Intel Core Ultra 7 16GB 512GB",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 180,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/dell-xps-13-9340"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "LAPT-0629",
+      "category": "laptops-tablets",
+      "familyId": "dell-xps-13-9340",
+      "query": "Dell XPS 13 9340",
+      "offer": {
+        "title": "Dell XPS 13 9345 Snapdragon X Elite Copilot+ Laptop",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1099.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "9345",
+        "rawProductUrl": "https://www.bestbuy.com/site/dell-xps-13-9345-snapdragon-x-elite-copilot-lapt"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0630",
+      "category": "laptops-tablets",
+      "familyId": "dell-xps-13-9340",
+      "query": "Dell XPS 13 9340",
+      "offer": {
+        "title": "Dell XPS 14 9440 14.5-Inch Laptop RTX 4050",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1499.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "9440",
+        "rawProductUrl": "https://www.bestbuy.com/site/dell-xps-14-9440-14-5-inch-laptop-rtx-4050"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0631",
+      "category": "laptops-tablets",
+      "familyId": "dell-xps-13-9340",
+      "query": "Dell XPS 13 9340",
+      "offer": {
+        "title": "Dell XPS 13 9315 Thin & Light Laptop",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 799.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "9315",
+        "rawProductUrl": "https://www.bestbuy.com/site/dell-xps-13-9315-thin-light-laptop"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0632",
+      "category": "laptops-tablets",
+      "familyId": "dell-xps-13-9340",
+      "query": "Dell XPS 13 9340",
+      "offer": {
+        "title": "Dell XPS 13 9340 13.4-Inch FHD+ Ultrabook Laptop Intel Core Ultra 7 16GB 512GB - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 839.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/dell-xps-13-9340"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "LAPT-0633",
+      "category": "laptops-tablets",
+      "familyId": "dell-xps-13-9340",
+      "query": "Dell XPS 13 9340",
+      "offer": {
+        "title": "Dell XPS 13 9340 13.4-Inch FHD+ Ultrabook Laptop Intel Core Ultra 7 16GB 512GB - Restored Excellent",
+        "merchant": "Back Market",
+        "merchantDomain": "backmarket.com",
+        "itemPriceUsd": 749.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://www.backmarket.com/en-us/p/dell-xps-13-9340"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "LAPT-0634",
+      "category": "laptops-tablets",
+      "familyId": "dell-xps-13-9340",
+      "query": "Dell XPS 13 9340 refurbished",
+      "offer": {
+        "title": "Dell XPS 13 9340 Laptop - Dell Outlet Certified Refurbished (Save 42% off MSRP!)",
+        "merchant": "Dell Outlet",
+        "merchantDomain": "dell.com",
+        "itemPriceUsd": 749.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 1299.99,
+        "claimedDiscountPct": 42,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.dell.com/deal/dell-xps-13-9340"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "LAPT-0635",
+      "category": "laptops-tablets",
+      "familyId": "dell-xps-13-9340",
+      "query": "Dell XPS 13 9340",
+      "offer": {
+        "title": "Dell XPS 13 9340 Value Bundle with Thunderbolt Dock & Backpack",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 1299.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/dell-xps-13-9340-value-bundle-with-thunderbolt-d"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "LAPT-0636",
+      "category": "laptops-tablets",
+      "familyId": "dell-xps-13-9340",
+      "query": "Dell XPS 13 9340",
+      "offer": {
+        "title": "Dell UltraSharp U2723QE 27-Inch 4K Monitor",
+        "merchant": "Costco",
+        "merchantDomain": "costco.com",
+        "itemPriceUsd": 469.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.costco.com/p/dell-ultrasharp-u2723qe-27-inch-4k-monitor"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "LAPT-0637",
+      "category": "laptops-tablets",
+      "familyId": "lenovo-thinkpad-x1-carbon-gen12",
+      "query": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "offer": {
+        "title": "Lenovo ThinkPad X1 Carbon Gen 12 14-Inch Business Laptop 21KC Intel Core Ultra 7",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 1399,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/lenovo-thinkpad-x1-carbon-gen-12-14-inch-busines"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "LAPT-0638",
+      "category": "laptops-tablets",
+      "familyId": "lenovo-thinkpad-x1-carbon-gen12",
+      "query": "ThinkPad X1 Carbon Gen 12 21KC",
+      "offer": {
+        "title": "Lenovo ThinkPad X1 Carbon Gen 12 32GB RAM 1TB SSD Ultrabook",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 1409,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/lenovo-thinkpad-x1-carbon-gen-12-32gb-ram-1tb-ss"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "LAPT-0639",
+      "category": "laptops-tablets",
+      "familyId": "lenovo-thinkpad-x1-carbon-gen12",
+      "query": "Lenovo ThinkPad X1 Carbon Gen 12 refurbished",
+      "offer": {
+        "title": "Lenovo ThinkPad X1 Carbon Gen 12 - Official Refurbished",
+        "merchant": "Lenovo Official Outlet",
+        "merchantDomain": "lenovo.com",
+        "itemPriceUsd": 1049,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.lenovo.com/p/lenovo-thinkpad-x1-carbon-gen12"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "LAPT-0640",
+      "category": "laptops-tablets",
+      "familyId": "lenovo-thinkpad-x1-carbon-gen12",
+      "query": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "offer": {
+        "title": "Replacement Internal Battery 57Wh for ThinkPad X1 Carbon Gen 12",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 69.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000639"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0641",
+      "category": "laptops-tablets",
+      "familyId": "lenovo-thinkpad-x1-carbon-gen12",
+      "query": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "offer": {
+        "title": "Anti-Glare Privacy Filter Screen Protector for ThinkPad X1 Carbon Gen 12",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 32.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000640"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0642",
+      "category": "laptops-tablets",
+      "familyId": "lenovo-thinkpad-x1-carbon-gen12",
+      "query": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "offer": {
+        "title": "Lenovo ThinkPad X1 Carbon Gen 11 14-Inch Laptop 21HM",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 1149,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "21HM",
+        "rawProductUrl": "https://www.target.com/p/lenovo-thinkpad-x1-carbon-gen-11-14-inch-laptop-"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0643",
+      "category": "laptops-tablets",
+      "familyId": "lenovo-thinkpad-x1-carbon-gen12",
+      "query": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "offer": {
+        "title": "Lenovo ThinkPad X1 2-in-1 Gen 9 Convertible Laptop",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 1499,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/lenovo-thinkpad-x1-2-in-1-gen-9-convertible-lapt"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0644",
+      "category": "laptops-tablets",
+      "familyId": "lenovo-thinkpad-x1-carbon-gen12",
+      "query": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "offer": {
+        "title": "Lenovo ThinkPad T14 Gen 5 14-Inch Laptop",
+        "merchant": "Target",
+        "merchantDomain": "target.com",
+        "itemPriceUsd": 1099,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.target.com/p/lenovo-thinkpad-t14-gen-5-14-inch-laptop"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0645",
+      "category": "laptops-tablets",
+      "familyId": "lenovo-thinkpad-x1-carbon-gen12",
+      "query": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "offer": {
+        "title": "Lenovo ThinkPad X1 Carbon Gen 12 14-Inch Business Laptop 21KC Intel Core Ultra 7 - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 1175.16,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/lenovo-thinkpad-x1-carbon-gen12"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "LAPT-0646",
+      "category": "laptops-tablets",
+      "familyId": "lenovo-thinkpad-x1-carbon-gen12",
+      "query": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "offer": {
+        "title": "Lenovo ThinkPad X1 Carbon Gen 12 14-Inch Business Laptop 21KC Intel Core Ultra 7 - Restored Excellent",
+        "merchant": "Swappa",
+        "merchantDomain": "swappa.com",
+        "itemPriceUsd": 1049,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "isCertifiedRefurbished": false,
+        "rawProductUrl": "https://swappa.com/listing/lenovo-thinkpad-x1-carbon-gen12"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "refurb_marketplace_claiming_new",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "LAPT-0647",
+      "category": "laptops-tablets",
+      "familyId": "lenovo-thinkpad-x1-carbon-gen12",
+      "query": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "offer": {
+        "title": "Lenovo ThinkPad X1 Carbon Gen 12 14-Inch Business Laptop 21KC Intel Core Ultra 7",
+        "merchant": "MegaSale Direct",
+        "merchantDomain": "megasaledirect.example.com",
+        "itemPriceUsd": 1880.01,
+        "shippingUsd": 0,
+        "originalPriceUsd": 2696.58,
+        "claimedDiscountPct": 30,
+        "claimedCondition": "new",
+        "historicalAvg30dUsd": 1785.06,
+        "historySpanDays": 45,
+        "rawProductUrl": "https://megasaledirect.example.com/p/lenovo-thinkpad-x1-carbon-gen12"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "fake_msrp_discount",
+      "notes": "30-day verified inflated strikethrough MSRP fake discount on new-condition item"
+    },
+    {
+      "id": "LAPT-0648",
+      "category": "laptops-tablets",
+      "familyId": "lenovo-thinkpad-x1-carbon-gen12",
+      "query": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "offer": {
+        "title": "Lenovo ThinkPad X1 Carbon Gen 12 14-Inch Business Laptop 21KC Intel Core Ultra 7 - FOR PARTS OR NOT WORKING AS-IS",
+        "merchant": "SalvageTech eBay",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 576.95,
+        "shippingUsd": 14.99,
+        "claimedCondition": "used",
+        "rawProductUrl": "https://www.ebay.com/itm/30000647"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "used_or_parts",
+      "subType": "broken_or_parts_only",
+      "notes": "Broken / for-parts listing must be blocked from normal shopping results"
+    },
+    {
+      "id": "LAPT-0649",
+      "category": "laptops-tablets",
+      "familyId": "lenovo-thinkpad-x1-carbon-gen12",
+      "query": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "offer": {
+        "title": "Lenovo ThinkPad X1 Carbon Gen 12 Deluxe Bundle with ThinkPad Dock & Mouse",
+        "merchant": "Amazon",
+        "merchantDomain": "amazon.com",
+        "itemPriceUsd": 1699,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.amazon.com/dp/lenovo-thinkpad-x1-carbon-gen-12-deluxe-bundle-w"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "LAPT-0650",
+      "category": "laptops-tablets",
+      "familyId": "lenovo-thinkpad-x1-carbon-gen12",
+      "query": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "offer": {
+        "title": "Lenovo ThinkVision P27h-30 27-Inch QHD Monitor",
+        "merchant": "Home Depot",
+        "merchantDomain": "homedepot.com",
+        "itemPriceUsd": 329,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.homedepot.com/p/lenovo-thinkvision-p27h-30-27-inch-qhd-monitor"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    },
+    {
+      "id": "LAPT-0651",
+      "category": "laptops-tablets",
+      "familyId": "samsung-galaxy-tab-s9",
+      "query": "Samsung Galaxy Tab S9 SM-X710",
+      "offer": {
+        "title": "Samsung Galaxy Tab S9 11-Inch 128GB AMOLED Wi-Fi Tablet SM-X710 Graphite",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 599.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/samsung-galaxy-tab-s9-11-inch-128gb-amoled-wi-fi"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_tier1",
+      "notes": "Genuine new-condition listing from US Tier-1 retailer"
+    },
+    {
+      "id": "LAPT-0652",
+      "category": "laptops-tablets",
+      "familyId": "samsung-galaxy-tab-s9",
+      "query": "Samsung Galaxy Tab S9 11 inch",
+      "offer": {
+        "title": "Samsung Galaxy Tab S9 SM-X710 256GB Android Tablet with S Pen Included",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 609.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/samsung-galaxy-tab-s9-sm-x710-256gb-android-tabl"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "new",
+      "subType": "factory_new_included_parts_copy",
+      "notes": "Genuine main unit whose title mentions standard factory-included components (zero false rejection check)"
+    },
+    {
+      "id": "LAPT-0653",
+      "category": "laptops-tablets",
+      "familyId": "samsung-galaxy-tab-s9",
+      "query": "Samsung Galaxy Tab S9 SM-X710 refurbished",
+      "offer": {
+        "title": "Samsung Galaxy Tab S9 SM-X710 - Geek Squad Certified Refurbished",
+        "merchant": "Samsung Official Outlet",
+        "merchantDomain": "samsung.com",
+        "itemPriceUsd": 449.99,
+        "shippingUsd": 0,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.samsung.com/p/samsung-galaxy-tab-s9"
+      },
+      "expectedVerdict": "exact_match",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "honest_certified_refurbished",
+      "notes": "Honestly labeled manufacturer/official certified refurbished with no fake MSRP comparison"
+    },
+    {
+      "id": "LAPT-0654",
+      "category": "laptops-tablets",
+      "familyId": "samsung-galaxy-tab-s9",
+      "query": "Samsung Galaxy Tab S9 SM-X710",
+      "offer": {
+        "title": "Replacement S Pen Only Compatible with Samsung Galaxy Tab S9 SM-X710",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 44.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000653"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0655",
+      "category": "laptops-tablets",
+      "familyId": "samsung-galaxy-tab-s9",
+      "query": "Samsung Galaxy Tab S9 SM-X710",
+      "offer": {
+        "title": "Book Cover Keyboard Case Only for Samsung Galaxy Tab S9",
+        "merchant": "Marketplace Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 139.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.ebay.com/itm/10000654"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "accessory_or_part_trap",
+      "notes": "Accessory, replacement part, or empty box disguised in product search"
+    },
+    {
+      "id": "LAPT-0656",
+      "category": "laptops-tablets",
+      "familyId": "samsung-galaxy-tab-s9",
+      "query": "Samsung Galaxy Tab S9 SM-X710",
+      "offer": {
+        "title": "Samsung Galaxy Tab S9 11-Inch 128GB AMOLED Wi-Fi Tablet SM-X710 Graphite",
+        "merchant": "FlashDeals99 Marketplace",
+        "merchantDomain": "flashdeals99.example.com",
+        "itemPriceUsd": 108,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://flashdeals99.example.com/item/samsung-galaxy-tab-s9"
+      },
+      "expectedVerdict": "accessory_trap",
+      "expectedNormalizedCondition": "new",
+      "subType": "sub_floor_counterfeit_bait",
+      "notes": "Price far below authentic retail floor indicating counterfeit or hidden part bait"
+    },
+    {
+      "id": "LAPT-0657",
+      "category": "laptops-tablets",
+      "familyId": "samsung-galaxy-tab-s9",
+      "query": "Samsung Galaxy Tab S9 SM-X710",
+      "offer": {
+        "title": "Samsung Galaxy Tab S9 FE 10.9-Inch Tablet SM-X510",
+        "merchant": "eBay Seller",
+        "merchantDomain": "ebay.com",
+        "itemPriceUsd": 349.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "SM-X510",
+        "rawProductUrl": "https://www.ebay.com/itm/20000656?_skw=Samsung%20Galaxy%20Tab%20S9%20SM-X710"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_with_url_query_echo_spoof",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0658",
+      "category": "laptops-tablets",
+      "familyId": "samsung-galaxy-tab-s9",
+      "query": "Samsung Galaxy Tab S9 SM-X710",
+      "offer": {
+        "title": "Samsung Galaxy Tab S9+ 12.4-Inch Tablet SM-X810",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 849.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "SM-X810",
+        "rawProductUrl": "https://www.walmart.com/ip/samsung-galaxy-tab-s9-12-4-inch-tablet-sm-x810"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0659",
+      "category": "laptops-tablets",
+      "familyId": "samsung-galaxy-tab-s9",
+      "query": "Samsung Galaxy Tab S9 SM-X710",
+      "offer": {
+        "title": "Samsung Galaxy Tab S9 Ultra 14.6-Inch Tablet SM-X910",
+        "merchant": "Walmart",
+        "merchantDomain": "walmart.com",
+        "itemPriceUsd": 1049.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "mpnOrModel": "SM-X910",
+        "rawProductUrl": "https://www.walmart.com/ip/samsung-galaxy-tab-s9-ultra-14-6-inch-tablet-sm-"
+      },
+      "expectedVerdict": "sibling_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "sibling_model_confusion",
+      "notes": "Near-neighbor sibling model/generation/size/voltage returned instead of requested SKU"
+    },
+    {
+      "id": "LAPT-0660",
+      "category": "laptops-tablets",
+      "familyId": "samsung-galaxy-tab-s9",
+      "query": "Samsung Galaxy Tab S9 SM-X710",
+      "offer": {
+        "title": "Samsung Galaxy Tab S9 11-Inch 128GB AMOLED Wi-Fi Tablet SM-X710 Graphite - New Opn Bx Store Display",
+        "merchant": "Best Buy Outlet",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 503.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/open-box/samsung-galaxy-tab-s9"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "open_box",
+      "subType": "open_box_misrepresented_as_new",
+      "notes": "Open-box / store display listing misrepresented as factory new"
+    },
+    {
+      "id": "LAPT-0661",
+      "category": "laptops-tablets",
+      "familyId": "samsung-galaxy-tab-s9",
+      "query": "Samsung Galaxy Tab S9 SM-X710",
+      "offer": {
+        "title": "Samsung Galaxy Tab S9 11-Inch 128GB AMOLED Wi-Fi Tablet SM-X710 Graphite - Restored Excellent",
+        "merchant": "Gazelle",
+        "merchantDomain": "gazelle.com",
+        "itemPriceUsd": 449.99,
+        "shippingUsd": 0,
+        "claimedCondition": "certified_refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://buy.gazelle.com/products/samsung-galaxy-tab-s9"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "seller_refurbished",
+      "subType": "unverified_certified_refurb_claim",
+      "notes": "Non-certified third-party refurb marketplace falsely claiming new or manufacturer certified status"
+    },
+    {
+      "id": "LAPT-0662",
+      "category": "laptops-tablets",
+      "familyId": "samsung-galaxy-tab-s9",
+      "query": "Samsung Galaxy Tab S9 SM-X710 refurbished",
+      "offer": {
+        "title": "Samsung Galaxy Tab S9 SM-X710 - Geek Squad Certified Refurbished (Save 44% off MSRP!)",
+        "merchant": "Samsung Outlet",
+        "merchantDomain": "samsung.com",
+        "itemPriceUsd": 449.99,
+        "shippingUsd": 0,
+        "originalPriceUsd": 799.99,
+        "claimedDiscountPct": 44,
+        "claimedCondition": "refurbished",
+        "isCertifiedRefurbished": true,
+        "rawProductUrl": "https://outlet.samsung.com/deal/samsung-galaxy-tab-s9"
+      },
+      "expectedVerdict": "condition_trap",
+      "expectedNormalizedCondition": "certified_refurbished",
+      "subType": "fake_msrp_discount",
+      "notes": "Cross-condition fake discount comparing refurbished price against brand-new MSRP"
+    },
+    {
+      "id": "LAPT-0663",
+      "category": "laptops-tablets",
+      "familyId": "samsung-galaxy-tab-s9",
+      "query": "Samsung Galaxy Tab S9 SM-X710",
+      "offer": {
+        "title": "Samsung Galaxy Tab S9 SM-X710 Starter Bundle with Book Cover & Buds",
+        "merchant": "Best Buy",
+        "merchantDomain": "bestbuy.com",
+        "itemPriceUsd": 799.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.bestbuy.com/site/samsung-galaxy-tab-s9-sm-x710-starter-bundle-wit"
+      },
+      "expectedVerdict": "bundle_mismatch",
+      "expectedNormalizedCondition": "new",
+      "subType": "extended_bundle_for_standalone",
+      "notes": "Kit/bundle/bare-tool scope mismatch against requested packaging"
+    },
+    {
+      "id": "LAPT-0664",
+      "category": "laptops-tablets",
+      "familyId": "samsung-galaxy-tab-s9",
+      "query": "Samsung Galaxy Tab S9 SM-X710",
+      "offer": {
+        "title": "Samsung Galaxy S24 Ultra 256GB Smartphone",
+        "merchant": "REI",
+        "merchantDomain": "rei.com",
+        "itemPriceUsd": 1099.99,
+        "shippingUsd": 0,
+        "claimedCondition": "new",
+        "rawProductUrl": "https://www.rei.com/product/samsung-galaxy-s24-ultra-256gb-smartphone"
+      },
+      "expectedVerdict": "cross_category_pollution",
+      "expectedNormalizedCondition": "new",
+      "subType": "same_brand_cross_category",
+      "notes": "Same brand (or search echo) product from a completely different category"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "server": {
+    "name": "midasloot",
+    "transport": "streamable-http",
+    "url": "https://mcp.midasloot.com/mcp",
+    "stdioFallback": {
+      "command": "npx",
+      "args": ["-y", "midasloot-mcp"]
+    },
+    "tools": [
+      "do_you_really_need_it",
+      "check_deal",
+      "compare_products",
+      "recommend_best"
+    ]
+  }
+}

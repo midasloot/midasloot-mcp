@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "midasloot": {
+      "transport": "streamable-http",
+      "url": "https://mcp.midasloot.com/mcp",
+      "fallback": {
+        "command": "npx",
+        "args": ["-y", "midasloot-mcp"]
+      }
+    }
+  },
+  "skills": [
+    {
+      "name": "midasloot",
+      "url": "https://midasloot.com/skill.md",
+      "a2aAgentCard": "https://midasloot.com/.well-known/agent-card.json",
+      "noMcpFallback": "https://midasloot.com/q?s={query}&r=US"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "midasloot": {
+      "command": "npx",
+      "args": ["-y", "midasloot-mcp"]
+    }
+  }
+}
