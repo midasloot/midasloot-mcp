@@ -5,6 +5,11 @@ on:
     tags:
       - "v*"
   workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Optional existing v* tag to attach GitHub Release binaries to"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -55,14 +60,14 @@ jobs:
             run_tests: true
             extra_target: ""
             extra_artifact: ""
-          - name: macos-arm64-and-x86_64
-            os: macos-latest
-            target: aarch64-apple-darwin
-            artifact: midasloot-macos-arm64
+          - name: macos-x86_64-and-arm64
+            os: macos-15-intel
+            target: x86_64-apple-darwin
+            artifact: midasloot-macos-x86_64
             bin_name: midasloot
             run_tests: true
-            extra_target: x86_64-apple-darwin
-            extra_artifact: midasloot-macos-x86_64
+            extra_target: aarch64-apple-darwin
+            extra_artifact: midasloot-macos-arm64
           - name: linux-x86_64-musl
             os: ubuntu-latest
             target: x86_64-unknown-linux-musl
@@ -136,7 +141,7 @@ jobs:
 
   publish-native-release:
     needs: [verify-and-publish, build-native-cli]
-    if: startsWith(github.ref, 'refs/tags/v')
+    if: startsWith(github.ref, 'refs/tags/v') || inputs.release_tag != ''
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -155,8 +160,9 @@ jobs:
       - name: Publish GitHub Release assets
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_TAG: ${{ inputs.release_tag }}
         run: |
-          TAG="${GITHUB_REF_NAME}"
+          TAG="${INPUT_TAG:-${GITHUB_REF_NAME}}"
           if gh release view "${TAG}" >/dev/null 2>&1; then
             gh release upload "${TAG}" dist-native/midasloot-* dist-native/SHA256SUMS --clobber
           else
