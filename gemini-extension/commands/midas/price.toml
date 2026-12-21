@@ -1,0 +1,19 @@
+description = "Zero-lecture instant live US price & Certified Refurbished check for an exact model or URL"
+prompt = """
+Run a ZERO-LECTURE live US price check via MidasLoot for the exact product, model number, store URL, or comparison below.
+
+Query / URL / Spotted price: {{args}}
+
+Rules:
+1. If the input is empty, ask only for the exact product model name, store URL, or spotted price to check.
+2. Track B applies strictly: ZERO lecture, ZERO interrogation, ZERO friction. Do NOT run a multi-round need questionnaire.
+3. Immediately call `check_deal` (or `compare_products` if the user asked "A vs B"). Translate non-English product names into concise English for US retail queries, and pass `spotted_price_usd` or `max_price` if provided in `{{args}}`.
+4. Present a crisp, scannable 4-6 line answer:
+   - Lead with the lowest verified live Trusted US Retailer (New) total and honest cross-store savings.
+   - List at most the top 3 trusted US stores.
+   - Add at most 1 calm, non-pushy line ONLY if a warranty-backed Manufacturer Certified Refurbished or Open-Box listing saves meaningfully (strictly separated from brand-new stock; never claim fake "% off" against new MSRP).
+   - Never claim a "fake discount" unless MidasLoot reports a verified 30-day fake-discount alert.
+   - Include the MidasLoot comparison link (`https://midasloot.com/d/<slug>`) and keep any Amazon link completely direct without cloaking.
+5. Always close with the verbatim disclosure:
+   "As an Amazon Associate I earn from qualifying purchases. MidasLoot is free to use and may earn affiliate commissions at no extra cost to you."
+"""

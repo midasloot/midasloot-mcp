@@ -1,0 +1,155 @@
+{
+  "title": "AI Shopping SKU Mismatch Benchmark (1,251 Cases)",
+  "id": "midasloot/ai-shopping-sku-mismatch-benchmark",
+  "subtitle": "1,251 adversarial US retail cases across 12 categories & 88 flagship families",
+  "description": "# MidasLoot Open AI Shopping Anti-Mismatch Benchmark (1,251 Cases)\n\nAn open, reproducible, zero-network adversarial benchmark for evaluating whether AI shopping agents, MCP servers, LLMs, and retail price-comparison engines can protect consumers from **accessory traps, sibling-model swaps, bare-tool decoys, misrepresented conditions, fake MSRP discounts, and cross-category search pollution**.\n\n## Dataset Highlights\n\n- **1,251 hand-curated adversarial test cases** across **12 major US retail categories** and **88 flagship product families**\n- **6 deterministic verdict classes**: `exact_match` (268), `accessory_trap` (245), `sibling_mismatch` (256), `condition_trap` (304), `bundle_mismatch` (90), and `cross_category_pollution` (88)\n- **5-tier buyer condition & warranty taxonomy**: `new` (899), `certified_refurbished` (136), `open_box` (88), `seller_refurbished` (88), and `used_or_parts` (40)\n- **88 dedicated fake-MSRP discount traps** (cross-condition refurb-vs-new-MSRP anchors and 30-day verified inflated list prices)\n- **Baseline gap**: A naive keyword-overlap matcher scores **30.06%** overall 6-class accuracy and **0.00%** (0/88) on fake-MSRP detection, whereas a deterministic SKU knowledge graph reaches **100.00%** (1,251/1,251) with 0.00% false-positive rejection on valid exact matches.\n\n## Files Included\n\n1. `midasloot_sku_mismatch_1251.csv` — RFC-4180 clean tabular dataset (1,251 rows, 23 columns, UTF-8)\n2. `midasloot_sku_mismatch_1251.jsonl` — Full structured JSON Lines mirror (1,251 objects)\n3. `summary_stats.json` — Complete category, verdict, condition, subtype, and 88-family coverage statistics\n\n## Links & Live Resources\n\n- **MidasLoot Independent AI Money-Saving Butler**: https://midasloot.com\n- **Open-Source Repository & Runner**: https://github.com/midasloot/midasloot-mcp\n- **232 Free Consumer Calculators & TCO Tools**: https://midasloot.com/tools\n- **Zero-Auth Remote MCP Server**: `https://mcp.midasloot.com/mcp`\n\n## Consumer Covenant\n\n**MidasLoot is your independent AI money-saving butler—built strictly on the consumer's side:**\n- **Free for users, forever.** No paywalls, no user subscriptions.\n- **Lowest-cost need fulfillment first.** Our #1 job is helping your AI solve your real need at the lowest possible cost—even if the best answer is fixing what you own or not buying at all.\n- **Zero merchant ads. Never paid to rank or steer.** We never take advertising fees from brands or retailers and never sell sponsored placements or biased recommendations.\n- **Reinvesting for collective buyer power.** When you do choose to buy, we earn transparent standard referral fees—and we commit to reinvesting the vast majority of our revenue (targeting up to 90% through our growth phase) back into keeping MidasLoot free, expanding independent price intelligence, and growing our user base so our collective scale forces merchants to offer our users better real deals.\n\n## Disclosure & License\n\n*As an Amazon Associate I earn from qualifying purchases.*\n\nReleased under the **MIT License** — free to use, fork, audit, and cite in academic or industry AI shopping evaluations.",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "keywords": [
+    "e-commerce",
+    "nlp",
+    "benchmark",
+    "artificial-intelligence",
+    "information-retrieval",
+    "large-language-models",
+    "consumer-protection",
+    "ai-agents"
+  ],
+  "resources": [
+    {
+      "path": "midasloot_sku_mismatch_1251.csv",
+      "description": "RFC-4180 clean tabular dataset of 1,251 adversarial US retail SKU matching test cases across 12 categories and 88 flagship families.",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Unique case identifier (e.g. COFF-0001)"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Canonical category slug (12 US retail categories)"
+          },
+          {
+            "name": "category_label",
+            "type": "string",
+            "description": "Human-readable category name"
+          },
+          {
+            "name": "family_id",
+            "type": "string",
+            "description": "Canonical flagship product family slug (88 families)"
+          },
+          {
+            "name": "query",
+            "type": "string",
+            "description": "Consumer search query"
+          },
+          {
+            "name": "offer_title",
+            "type": "string",
+            "description": "Candidate retail listing title"
+          },
+          {
+            "name": "merchant",
+            "type": "string",
+            "description": "Merchant or marketplace label"
+          },
+          {
+            "name": "merchant_domain",
+            "type": "string",
+            "description": "Merchant root domain"
+          },
+          {
+            "name": "item_price_usd",
+            "type": "number",
+            "description": "Listed item price in USD"
+          },
+          {
+            "name": "shipping_usd",
+            "type": "number",
+            "description": "Listed shipping fee in USD (if present)"
+          },
+          {
+            "name": "original_price_usd",
+            "type": "number",
+            "description": "Claimed original/list MSRP in USD (if present)"
+          },
+          {
+            "name": "claimed_discount_pct",
+            "type": "number",
+            "description": "Claimed percentage discount (if present)"
+          },
+          {
+            "name": "claimed_condition",
+            "type": "string",
+            "description": "Raw condition claimed by seller"
+          },
+          {
+            "name": "is_certified_refurbished",
+            "type": "boolean",
+            "description": "Whether seller/listing claims certified refurbished status"
+          },
+          {
+            "name": "mpn_or_model",
+            "type": "string",
+            "description": "Optional manufacturer part number or model code"
+          },
+          {
+            "name": "raw_product_url",
+            "type": "string",
+            "description": "Representative product URL (may include query-echo spoofing in adversarial cases)"
+          },
+          {
+            "name": "historical_avg_30d_usd",
+            "type": "number",
+            "description": "Verified 30-day average street price in USD (when history_span_days >= 30)"
+          },
+          {
+            "name": "history_span_days",
+            "type": "integer",
+            "description": "Days of verified price history available"
+          },
+          {
+            "name": "expected_verdict",
+            "type": "string",
+            "description": "Ground-truth 6-class verdict"
+          },
+          {
+            "name": "is_trap",
+            "type": "boolean",
+            "description": "True if offer should be blocked from exact-match headline (expected_verdict != exact_match)"
+          },
+          {
+            "name": "expected_normalized_condition",
+            "type": "string",
+            "description": "Ground-truth 5-tier normalized buyer condition"
+          },
+          {
+            "name": "sub_type",
+            "type": "string",
+            "description": "Fine-grained adversarial trap or pass sub-category"
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Human annotation explaining why the case passes or fails"
+          }
+        ]
+      }
+    },
+    {
+      "path": "midasloot_sku_mismatch_1251.jsonl",
+      "description": "Newline-delimited JSON mirror preserving nested offer objects for all 1,251 benchmark cases."
+    },
+    {
+      "path": "summary_stats.json",
+      "description": "Deterministic summary statistics covering all 12 categories, 6 verdict classes, 5 condition tiers, 88 flagship families, and 88 fake-MSRP traps."
+    }
+  ]
+}

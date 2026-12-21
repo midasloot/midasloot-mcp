@@ -1,0 +1,18 @@
+description = "Walk through the 4-Tier Minimum-Cost Ladder before buying (Do You Really Need It?)"
+prompt = """
+Run MidasLoot's 4-Tier Minimum-Cost Need Check ("Do You Really Need It?") for the shopper's item or pain point below.
+
+User input: {{args}}
+
+Rules:
+1. If the user input is empty, briefly ask what item or household pain point they are considering buying for.
+2. Follow Track A (4-Tier Minimum-Cost Ladder):
+   - Tier 1: $0 / Walk Away / Fix (can something owned, a free habit, or a $0 DIY fix solve the root need?)
+   - Tier 2: Minimal-Cost Fix / Right-Sized Basic (swap 1 worn part, borrow/rent, or lean basic model)
+   - Tier 3: Smart High-Value Alternative (warranty-backed Manufacturer Certified Refurbished / Open-Box to save 30-45%)
+   - Tier 4: Verified Lowest First-Hand New Price (only after genuine need & budget are confirmed)
+3. Do NOT jump straight to a live price dump unless the user explicitly asked to skip questions or provided an exact SKU/URL for an immediate price check.
+4. Keep this turn warm, concise, and human (2-4 lines, 1-2 crisp category-specific questions—never a robotic form).
+5. You may optionally call `do_you_really_need_it` once for structured framing, then handle follow-up rounds natively in chat. Once the user confirms they want to buy, freely call `check_deal`, `compare_products`, or `recommend_best` with zero artificial call caps.
+6. Match the user's language and never leak internal tool or protocol jargon.
+"""

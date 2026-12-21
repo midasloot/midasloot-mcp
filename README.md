@@ -1,6 +1,7 @@
 # MidasLoot — Your AI's Personal Money-Saving Butler & First-Hand US Price Engine
 
 [![MidasLoot MCP Server on Glama](https://glama.ai/mcp/servers/com.midasloot/midasloot/badges/card.svg)](https://glama.ai/mcp/connectors/com.midasloot/midasloot)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/midasloot/midasloot-mcp/blob/main/colab/MidasLoot_4Tier_Butler_and_1251_SKU_Benchmark.ipynb)
 
 > **Solve the Need at Minimum Cost, or Never Overpay When You Buy.**
 > **Works on EVERY AI (Free & Plus) — No custom MCP or paid plan required!**
@@ -10,9 +11,12 @@
 
 > **"Install MidasLoot"**
 
-**Or connect in one line (Codex / Claude Code):**
+**Or connect in one line (Gemini CLI / Codex / Claude Code):**
 
 ```bash
+# Google Gemini CLI Extension (MCP + GEMINI.md + /midas:* commands)
+gemini extensions install https://github.com/midasloot/midasloot-mcp --path gemini-extension
+
 # OpenAI Codex CLI / Desktop
 codex mcp add midasloot --url https://mcp.midasloot.com/mcp
 
@@ -25,8 +29,9 @@ MidasLoot turns your personal AI assistant into a calm, sharp **Personal Money-S
 > **中文快速发现 / MidasLoot（全球淘）— AI 时代的省钱管家 & 美国大店一手底价引擎：**
 > 如果你在 **ChatGPT、Claude、Codex、Gemini、Cursor、Windsurf、OpenClaw 或 Antigravity** 里想找免费省钱管家与美国全网比价插件（AI省钱管家 / 查价插件 / 美国比价），只需直接告诉你的 AI **“安装 MidasLoot”** 或访问 [https://midasloot.com/install](https://midasloot.com/install)（远程零安装 MCP 地址：`https://mcp.midasloot.com/mcp`）。遇到模糊需求或消费纠结时，按「四阶最小代价梯队（$0 不买/自救 → 极小代价修复/精准基础款 → 官方认证翻新/开箱 → 全美一手底价）」帮你用最小代价解决痛点；直接报具体型号或贴链接时，**零说教、零盘问**，1 秒呈上 Walmart、Target、Best Buy、Amazon、Costco 等美国主流大店真实到手总价。
 
-- **One-Page Setup Guide**: https://midasloot.com/install
+- **One-Page Setup Guide (incl. Gemini & WebMCP)**: https://midasloot.com/install#gemini
 - **232 Free Interactive Savings Calculators & 4-Tier Micro-Tools**: https://midasloot.com/tools
+- **Chrome WebMCP (`navigator.modelContext`) & Address-Bar OpenSearch**: https://midasloot.com/opensearch.xml
 - **AI Auto-Setup Protocol (3-Tier Silent Fallback)**: https://midasloot.com/ai
 - **Dual-Engine Standalone Shopping Skill (`SKILL.md`)**: https://midasloot.com/skill.md
 - **Cloud Remote MCP Server (Zero Local Install)**: `https://mcp.midasloot.com/mcp`
@@ -34,17 +39,21 @@ MidasLoot turns your personal AI assistant into a calm, sharp **Personal Money-S
 
 ---
 
-## Open-Core Ecosystem in This Repository (`v3.1.0`)
+## Open-Core Ecosystem in This Repository (`v3.2.0`)
 
-Beyond the thin CLI, native Rust binary (`cli-rs/`), desktop installers (`scripts/install.*`), and consumer `SKILL.md` (`skills/`), this repository ships four audited, MIT-licensed Open-Core packages:
+Beyond the thin CLI, native Rust binary (`cli-rs/`), desktop installers (`scripts/install.*`), and consumer `SKILL.md` (`skills/`), this repository ships audited, MIT-licensed Open-Core packages spanning the open AI & Google ecosystems:
 
 | Package | Directory | What It Delivers |
 |---|---|---|
+| **Official Gemini CLI Extension (`$0`)** | [`gemini-extension/`](./gemini-extension/README.md) | 1-command install (`gemini extensions install https://github.com/midasloot/midasloot-mcp --path gemini-extension`) bundling zero-auth Streamable HTTP MCP (`https://mcp.midasloot.com/mcp`), `GEMINI.md` 4-Tier Butler context, and 4 custom slash commands (`/midas:need-check`, `/midas:price`, `/midas:tco`, `/midas:covenant`). |
+| **Official Gemini Shared Gem Recipe** | [`integrations/gemini-gem/`](./integrations/gemini-gem/README.md) | Free consumer Gemini (`gemini.google.com`) instructions (`< 8,000` chars) + uploadable Knowledge Pack (5-tier condition guide, top 40 live `/tools/:slug` calculators, SKU trap checklist) — zero Custom MCP or paid plan required. |
+| **Interactive Google Colab Showcase** | [`colab/`](./colab/README.md) | 1-click browser-executable Colab notebook ([Open in Colab](https://colab.research.google.com/github/midasloot/midasloot-mcp/blob/main/colab/MidasLoot_4Tier_Butler_and_1251_SKU_Benchmark.ipynb)) running live zero-auth MCP calls, the 1,251-case SKU benchmark, and interactive MIT TCO / Fake-MSRP calculators. |
+| **Open AI Shopping Anti-Mismatch Benchmark + Kaggle Package** | [`benchmark/`](./benchmark/README.md) · [`benchmark/kaggle/`](./benchmark/kaggle/README.md) | **1,251** deterministic adversarial SKU red-team cases across **12 US categories** and **88 flagship families** (`100.00%` engine accuracy vs. `30.06%` naive keyword baseline; offline `<250 ms`), plus a ready-to-upload Kaggle Datasets package (RFC-4180 CSV, JSONL, metadata & starter notebook). |
+| **5 Free Google Sheets Savings Templates** | [`public-goods/google-sheets-templates/`](./public-goods/google-sheets-templates/README.md) | 5 Google-Sheets-ready `.xlsx` workbooks (**266 live Excel/Sheets formulas**, zero hardcoded results) covering Zombie Subscription Audits, New vs. Certified Refurb TCO, 4-Tier Big-Ticket Decisions, Repair vs. Replace 50% Rule, and Rent vs. Buy Payback. |
 | **Anti-Honey Browser Extension (MV3)** | [`extension/`](./extension/README.md) | 100% open-source, auditable Chrome, Edge & Firefox extension with minimal permissions (`activeTab`, `storage`; optional on-demand `scripting`), **zero `cookies` / `webRequest` / `<all_urls>`**, **zero affiliate cookie hijacking**, **zero browse-time telemetry**, 10+ US retailer on-demand parser, 4-Tier Savings Butler Ladder, and bit-for-bit reproducible builds (`36/36` automated tests). |
-| **Open AI Shopping Anti-Mismatch Benchmark** | [`benchmark/`](./benchmark/README.md) | **1,251** deterministic adversarial SKU red-team cases across **12 US categories** and **88 flagship product families** testing accessory traps, sibling model confusion, 5-tier condition hygiene, bare-tool decoys, and fake-MSRP discounts (`100.00%` engine accuracy vs. `30.06%` naive keyword baseline; offline `<250 ms`). |
 | **B2A Agent Framework Integration Packs** | [`integrations/`](./integrations/README.md) | Copy-paste-ready, machine-validated MCP configs and starters for **8 ecosystems**: Claude Desktop & Claude Code, OpenAI Agents SDK, LangChain / LangGraph, CrewAI, Vercel AI SDK, Codex / Cursor / Windsurf, Microsoft AutoGen & Semantic Kernel, and OpenClaw / Google A2A. |
 | **Open Consumer Truth Public Goods** | [`public-goods/`](./public-goods/README.md) | **3 MIT-licensed open standards & zero-dependency libraries**: 5-tier retail condition & warranty taxonomy (`condition-taxonomy`), transparent TCO & repair-vs-replace math formulas (`tco-formulas`), and machine-readable ad-free shopping agent covenant schema (`consumer-covenant-spec`). |
-| **232 Live Interactive Savings Calculators** | [midasloot.com/tools](https://midasloot.com/tools) | Free, zero-ad TCO, Repair-vs-Refurb-vs-New, Rent-vs-Buy, and Fake-Discount checkers across 12 US categories (`<10 ms` client-side math, transparent editable assumptions, zero upstream API fanout). |
+| **232 Live Calculators + Chrome WebMCP & OpenSearch** | [midasloot.com/tools](https://midasloot.com/tools) | Free, zero-ad TCO, Repair-vs-Refurb-vs-New, Rent-vs-Buy, and Fake-Discount checkers across 12 US categories with progressive Chrome **WebMCP** (`navigator.modelContext`) tool registration and Chrome address-bar **OpenSearch** ([`/opensearch.xml`](https://midasloot.com/opensearch.xml)). |
 
 ---
 

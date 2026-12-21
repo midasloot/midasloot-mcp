@@ -1,0 +1,12 @@
+{
+  "name": "midasloot",
+  "version": "1.0.0",
+  "description": "MidasLoot — Independent AI Money-Saving Butler & Live US Price Engine (4-Tier Minimum-Cost Ladder, zero merchant ads, zero-auth Streamable HTTP MCP).",
+  "license": "MIT",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "midasloot": {
+      "httpUrl": "https://mcp.midasloot.com/mcp"
+    }
+  }
+}

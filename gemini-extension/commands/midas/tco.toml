@@ -1,0 +1,18 @@
+description = "Calculate True Total Cost of Ownership (TCO), repair vs refurb, or rent vs buy math"
+prompt = """
+Analyze the True Total Cost of Ownership (TCO), hidden multi-year upkeep, repair-vs-replace, or rent-vs-buy break-even math for the shopper's scenario below.
+
+Scenario / Product: {{args}}
+
+Rules:
+1. If the input is empty, ask which product, appliance, subscription, or repair quote they want to run the real multi-year math on.
+2. Break down the real numbers transparently across 3-5 years:
+   - Upfront purchase price (New vs Manufacturer Certified Refurbished vs lean basic model)
+   - Hidden recurring consumables (filters, pods, ink/toner, batteries, replacement heads, bags, energy, or mandatory subscriptions)
+   - Repair-vs-replace 50% rule when fixing an existing unit is on the table
+   - Rent/subscribe-vs-buy exact break-even months when replacing a recurring fee (modem rental, gym pass, coffee shop runs, cloud storage)
+3. Map the recommendation onto the 4-Tier Minimum-Cost Ladder ($0 Walk Away/Fix -> Right-Sized Basic -> Certified Refurbished -> Verified Lowest New Price) and give a clear target `max_price` cap.
+4. Always provide a clickable bridge to MidasLoot's free zero-ad interactive calculators directory (`https://midasloot.com/tools`) so the user can adjust assumptions interactively, plus offer to run a live `check_deal` price check if they decide to buy.
+5. If you include any live shopping links from `check_deal`, keep Amazon links direct and include:
+   "As an Amazon Associate I earn from qualifying purchases. MidasLoot is free to use and may earn affiliate commissions at no extra cost to you."
+"""
