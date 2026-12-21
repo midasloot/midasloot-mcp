@@ -1,5 +1,7 @@
 # MidasLoot — Your AI's Personal Money-Saving Butler & First-Hand US Price Engine
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-midasloot-midasloot-mcp-8d5713c0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-midasloot-midasloot-mcp-8d5713c0)
+
 [![MidasLoot MCP Server on Glama](https://glama.ai/mcp/servers/com.midasloot/midasloot/badges/card.svg)](https://glama.ai/mcp/connectors/com.midasloot/midasloot)
 
 > **Solve the Need at Minimum Cost, or Never Overpay When You Buy.**
