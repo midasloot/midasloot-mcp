@@ -32,7 +32,13 @@ jobs:
       - name: Publish npm package (midasloot-mcp)
         if: startsWith(github.ref, 'refs/tags/v')
         working-directory: ./cli
-        run: npm publish --provenance --access public
+        run: |
+          PKG_VER="$(node -p "require('./package.json').version")"
+          if npm view "midasloot-mcp@${PKG_VER}" version --registry=https://registry.npmjs.org >/dev/null 2>&1; then
+            echo "midasloot-mcp@${PKG_VER} is already published on npm; skipping duplicate publish."
+          else
+            npm publish --provenance --access public
+          fi
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
@@ -47,24 +53,24 @@ jobs:
             artifact: midasloot-windows-x86_64.exe
             bin_name: midasloot.exe
             run_tests: true
-          - name: macos-arm64
+            extra_target: ""
+            extra_artifact: ""
+          - name: macos-arm64-and-x86_64
             os: macos-latest
             target: aarch64-apple-darwin
             artifact: midasloot-macos-arm64
             bin_name: midasloot
             run_tests: true
-          - name: macos-x86_64
-            os: macos-latest
-            target: x86_64-apple-darwin
-            artifact: midasloot-macos-x86_64
-            bin_name: midasloot
-            run_tests: false
+            extra_target: x86_64-apple-darwin
+            extra_artifact: midasloot-macos-x86_64
           - name: linux-x86_64-musl
             os: ubuntu-latest
             target: x86_64-unknown-linux-musl
             artifact: midasloot-linux-x86_64-musl
             bin_name: midasloot
             run_tests: true
+            extra_target: ""
+            extra_artifact: ""
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
@@ -73,11 +79,15 @@ jobs:
         if: matrix.target == 'x86_64-unknown-linux-musl'
         run: sudo apt-get update && sudo apt-get install -y musl-tools
 
-      - name: Install Rust target
+      - name: Install Rust targets
         run: |
           rustup update stable --no-self-update
           rustup default stable
           rustup target add ${{ matrix.target }}
+          if [ -n "${{ matrix.extra_target }}" ]; then
+            rustup target add ${{ matrix.extra_target }}
+          fi
+        shell: bash
 
       - name: Run Rust unit tests
         if: matrix.run_tests
@@ -86,28 +96,42 @@ jobs:
           CC_x86_64_unknown_linux_musl: musl-gcc
         run: cargo test --locked --target ${{ matrix.target }}
 
-      - name: Build stripped release binary
+      - name: Build stripped release binaries
         working-directory: ./cli-rs
+        shell: bash
         env:
           CC_x86_64_unknown_linux_musl: musl-gcc
-        run: cargo build --release --locked --target ${{ matrix.target }}
+        run: |
+          cargo build --release --locked --target ${{ matrix.target }}
+          if [ -n "${{ matrix.extra_target }}" ]; then
+            cargo build --release --locked --target ${{ matrix.extra_target }}
+          fi
 
-      - name: Stage binary and enforce <= 6 MB size budget
+      - name: Stage binaries and enforce <= 6 MB size budget
         shell: bash
         run: |
           mkdir -p dist-native
-          cp "cli-rs/target/${{ matrix.target }}/release/${{ matrix.bin_name }}" "dist-native/${{ matrix.artifact }}"
-          size=$(wc -c < "dist-native/${{ matrix.artifact }}")
-          echo "${{ matrix.artifact }} size: ${size} bytes"
-          if [ "${size}" -gt 6291456 ]; then
-            echo "Binary exceeded 6 MB budget (${size} bytes)" >&2
-            exit 1
+          stage_one() {
+            local tgt="$1"
+            local art="$2"
+            cp "cli-rs/target/${tgt}/release/${{ matrix.bin_name }}" "dist-native/${art}"
+            local size
+            size=$(wc -c < "dist-native/${art}")
+            echo "${art} size: ${size} bytes"
+            if [ "${size}" -gt 6291456 ]; then
+              echo "Binary exceeded 6 MB budget (${size} bytes)" >&2
+              exit 1
+            fi
+          }
+          stage_one "${{ matrix.target }}" "${{ matrix.artifact }}"
+          if [ -n "${{ matrix.extra_target }}" ]; then
+            stage_one "${{ matrix.extra_target }}" "${{ matrix.extra_artifact }}"
           fi
 
       - uses: actions/upload-artifact@v4
         with:
-          name: ${{ matrix.artifact }}
-          path: dist-native/${{ matrix.artifact }}
+          name: native-${{ matrix.name }}
+          path: dist-native/*
           if-no-files-found: error
 
   publish-native-release:

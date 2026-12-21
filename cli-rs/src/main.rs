@@ -28,7 +28,8 @@ fn should_run_mcp_stdio(argv0: Option<&str>, args: &[String]) -> bool {
     }
 
     if let Some(bin) = argv0 {
-        let stem = Path::new(bin)
+        let base = bin.rsplit(['/', '\\']).next().unwrap_or(bin);
+        let stem = Path::new(base)
             .file_stem()
             .and_then(|s| s.to_str())
             .unwrap_or("")
